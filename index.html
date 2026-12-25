@@ -29,11 +29,13 @@ table{border-collapse:collapse;width:100%}td,th{padding:4px 6px;border-bottom:1p
 <div id="msg" role="status" style="padding:6px 20px;color:var(--warn)"></div>
 <main>
 <section><h2>베팅 설정</h2>
+<label>최소 폴 수</label><select id="min_legs" class="full"><option value="1">1폴</option><option value="2" selected>2폴</option><option value="3">3폴</option></select>
 <label>최대 폴 수</label><select id="max_legs" class="full"><option value="1">1폴</option><option value="2">2폴</option><option value="3" selected>3폴</option></select>
+<label class="row"><input type="checkbox" id="fav_only" checked>정배만 (경기에서 배당이 가장 낮은 쪽)</label>
 <label>조합 배당 (최소 ~ 최대)</label><div style="display:flex;gap:6px"><input type="number" id="odds_min" value="2" step="0.1" min="1.1" class="full"><input type="number" id="odds_max" value="3" step="0.1" min="1.1" class="full"></div>
 <label>픽 방식</label><select id="mode" class="full"><option value="safe">안정형: 적중 확률 우선</option><option value="value">가치형: 기대값 우선</option></select>
 <label>모델 반영 비율: <span id="wv"></span></label><input type="range" id="model_weight" min="0" max="100" step="10" value="50" class="full">
-<label>최소 기대값 (%) · 이보다 낮으면 패스</label><input type="number" id="min_ev" value="-8" step="1" class="full">
+<label>최소 기대값 (%) · 이보다 낮으면 패스</label><input type="number" id="min_ev" value="-20" step="1" class="full">
 <label>슬립당 금액 (원, 최대 100,000)</label><input type="number" id="stake" value="5000" step="1000" min="100" max="100000" class="full">
 <label>리그</label><div id="leagues"></div>
 <label class="row"><input type="checkbox" id="allow_stale">낡은 데이터 경기도 포함</label>
@@ -62,7 +64,7 @@ async function start(){const m=await api('/api/meta');
  fetch('updated.json',{cache:'no-store'}).then(r=>r.json()).then(u=>{const bad=u.log.filter(x=>x.includes('실패'));say(`마지막 자동 갱신: ${new Date(u.at).toLocaleString('ko-KR')}`+(bad.length?' · '+bad.join(' / '):''))}).catch(()=>{});$('date').value=$('date').value||m.default;
  $('last').textContent='결과 반영일 '+Object.entries(m.last).map(([k,v])=>k+' '+v.slice(5)).join(' · ');
  $('leagues').innerHTML=Object.entries(m.leagues).map(([k,v])=>`<label class="row"><input type="checkbox" value="${k}" checked>${v}</label>`).join('');
- try{Object.entries(JSON.parse(localStorage.getItem('cfg')||'{}')).forEach(([k,v])=>{$(k)&&($(k).value=v)})}catch(e){}
+ try{Object.entries(JSON.parse(localStorage.getItem('cfg2')||'{}')).forEach(([k,v])=>{$(k)&&($(k).value=v)})}catch(e){}
  showW();load()}
 function showW(){$('wv').textContent=$('model_weight').value+'% (나머지는 시장 배당)'}
 $('model_weight').oninput=showW;$('mode').onchange=()=>{$('model_weight').value=$('mode').value==='value'?100:50;showW()};
@@ -81,11 +83,11 @@ async function squad(team){const s=await api(`/api/squad?team=${encodeURICompone
  `</table></div><p class="tag">평점은 같은 리그·포지션 안의 상대 순위이며 참고용입니다. 승부 확률 계산에는 아직 반영하지 않습니다. 결장 표시는 마지막 갱신 시점 기준입니다.</p>`;dlg.showModal()}
 $('go').onclick=async()=>{try{
  const odds={};document.querySelectorAll('.match').forEach(el=>{const v=[...el.querySelectorAll('input')].map(i=>i.value?+i.value:null);if(v.some(x=>x))odds[el.dataset.id]=v});
- const cfg={};['max_legs','odds_min','odds_max','mode','model_weight','stake','min_ev'].forEach(k=>cfg[k]=$(k).value);
- try{localStorage.setItem('cfg',JSON.stringify(cfg))}catch(e){}
+ const cfg={};['min_legs','max_legs','odds_min','odds_max','mode','model_weight','stake','min_ev'].forEach(k=>cfg[k]=$(k).value);
+ try{localStorage.setItem('cfg2',JSON.stringify(cfg))}catch(e){}
  if(+cfg.odds_min>+cfg.odds_max)return say('최소 배당이 최대 배당보다 큽니다.');
  const stake=Math.min(Math.max(+cfg.stake||0,0),100000);
- const r=await api('/api/picks',{date:$('date').value,odds,settings:{...cfg,model_weight:cfg.model_weight/100,allow_stale:$('allow_stale').checked,leagues:[...document.querySelectorAll('#leagues input:checked')].map(i=>i.value)}});
+ const r=await api('/api/picks',{date:$('date').value,odds,settings:{...cfg,fav_only:$('fav_only').checked,model_weight:cfg.model_weight/100,allow_stale:$('allow_stale').checked,leagues:[...document.querySelectorAll('#leagues input:checked')].map(i=>i.value)}});
  $('slips').className='';
  $('slips').innerHTML=(r.slips.map((s,n)=>`<div class="slip ${n?'':'first'}"><div class="big">${n+1}순위 · ${s.odds.toFixed(2)}배 · ${s.legs.length}폴 ${s.won==null?'':s.won?'<span class="pos">적중</span>':'<span class="neg">실패</span>'}</div>
  ${s.legs.map(l=>`<p><b>${esc(l.label)}</b><br>${l.side} @ ${l.odds} <span class="tag">${l.league} · 모델 ${pct(l.model)} / 시장 ${pct(l.market)}</span> <span class="tag warn">${esc(l.warn)}</span></p>`).join('')}

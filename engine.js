@@ -84,7 +84,7 @@ function day(date){
     else{m.p=probs(x.m,m.home,m.away);if((T(date)-T(x.last))/DAY>21)m.warn=`데이터 낡음(${x.last}까지)`}
     m.form=[form(m.home,date),form(m.away,date)];return m}).sort((a,b)=>(a.div+a.time).localeCompare(b.div+b.time));
 }
-function bestSlips(cands,maxLegs,lo,hi,mode,minEv,top=3){
+function bestSlips(cands,maxLegs,lo,hi,mode,minEv,top=3,minLegs=1){
   const c=cands.filter(x=>x.odds>=1.1&&x.odds<=hi), out=[], used=new Set();
   while(out.length<top){
     let pool=c.filter(x=>!used.has(x.match));
@@ -92,7 +92,7 @@ function bestSlips(cands,maxLegs,lo,hi,mode,minEv,top=3){
     pool=pool.filter(x=>keep.has(x));
     let best=null;
     const walk=(start,legs,odds,p)=>{
-      if(legs.length&&odds>=lo&&odds<=hi&&p*odds-1>=minEv){const key=mode==='safe'?[p,p*odds]:[p*odds,p];
+      if(legs.length>=minLegs&&odds>=lo&&odds<=hi&&p*odds-1>=minEv){const key=mode==='safe'?[p,p*odds]:[p*odds,p];
         if(!best||key[0]>best.key[0]||(key[0]===best.key[0]&&key[1]>best.key[1]))best={key,legs:[...legs],odds,p}}
       if(legs.length===maxLegs)return;
       for(let i=start;i<pool.length;i++){const x=pool[i];if(odds*x.odds>hi||legs.some(l=>l.match===x.match))continue;
@@ -106,17 +106,17 @@ function bestSlips(cands,maxLegs,lo,hi,mode,minEv,top=3){
 function picks({date,odds,settings:s}){
   const mine=Object.assign(store.get('odds',{}),odds);store.set('odds',mine);
   const legs=Math.min(Math.max(+s.max_legs,1),3), mode=s.mode==='value'?'value':'safe', w=Math.min(Math.max(+s.model_weight,0),1);
-  let floor=(s.min_ev===''?-8:+s.min_ev)/100; if(mode==='value')floor=Math.max(floor,0);
+  let floor=(s.min_ev===''?-20:+s.min_ev)/100; if(mode==='value')floor=Math.max(floor,0);
   const c=[];let skipped=0;
   for(const m of day(date)){
     if(!s.leagues.includes(m.div))continue;
     if(!m.odds.every(v=>v>1)||!m.p||(m.warn&&!s.allow_stale)){skipped++;continue}
     const mk=devig(m.odds);
-    for(let k=0;k<3;k++)c.push({match:m.id,pick:k,odds:m.odds[k],p:w*m.p[k]+(1-w)*mk[k],label:`${m.home} vs ${m.away}`,side:['홈승','무','원정승'][k],league:m.league,model:m.p[k],market:mk[k],result:m.result,warn:m.warn});
+    for(let k=0;k<3;k++)if(!s.fav_only||m.odds[k]===Math.min(...m.odds))c.push({match:m.id,pick:k,odds:m.odds[k],p:w*m.p[k]+(1-w)*mk[k],label:`${m.home} vs ${m.away}`,side:['홈승','무','원정승'][k],league:m.league,model:m.p[k],market:mk[k],result:m.result,warn:m.warn});
   }
-  const slips=bestSlips(c,legs,+s.odds_min,+s.odds_max,mode,floor);
+  const slips=bestSlips(c,legs,+s.odds_min,+s.odds_max,mode,floor,3,Math.min(+s.min_legs||1,legs));
   for(const sl of slips)sl.won=sl.legs.some(l=>!l.result)?null:sl.legs.every(l=>(l.result[0]>l.result[1]?0:l.result[0]===l.result[1]?1:2)===l.pick);
-  return{slips,skipped,used:c.length/3};
+  return{slips,skipped,used:new Set(c.map(x=>x.match)).size};
 }
 // 선수: [date,team,name,pos,minutes,goals,assists,xg,xa,shots,key_passes,saves,xgc,bps,def,threat,creativity,status,news]
 const NUM=['minutes','goals','assists','xg','xa','shots','key_passes','saves','xgc','bps','def_actions','threat','creativity'];
