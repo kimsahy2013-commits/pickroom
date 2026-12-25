@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>PICK ROOM</title>
+<meta name="claude:search" content="PICK ROOM is a football match pick tool for five European leagues. Choose a date, enter odds, set fold and odds limits, and see suggested combinations with team form and player ratings.">
+<style>
+:root{--bg:#141821;--panel:#1d2330;--line:#2d3546;--fg:#e8ecf4;--dim:#8d97ab;--acc:#5ee0a0;--warn:#f0b64a;--bad:#ef6b73}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:14px/1.5 system-ui,"Malgun Gothic",sans-serif}
+header{display:flex;gap:12px;align-items:center;flex-wrap:wrap;padding:12px 20px;border-bottom:1px solid var(--line)}
+h1{font-size:18px;margin:0 auto 0 0;letter-spacing:2px}h2{font-size:14px;margin:0 0 10px;color:var(--dim)}
+main{display:grid;grid-template-columns:250px minmax(0,1fr) 340px;gap:12px;padding:12px}
+@media(max-width:1100px){main{grid-template-columns:1fr}}
+section{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:14px;align-self:start}
+input,select,button{background:var(--bg);color:var(--fg);border:1px solid var(--line);border-radius:5px;padding:6px 8px;font:inherit}
+button{cursor:pointer}button.go{background:var(--acc);color:#0b1a12;font-weight:700;border:0;width:100%;padding:10px}
+label{display:block;margin:10px 0 3px;color:var(--dim);font-size:12px}label.row{display:flex;gap:6px;align-items:center;color:var(--fg);margin:3px 0}
+.full{width:100%}.match{border-top:1px solid var(--line);padding:10px 0}.match:first-of-type{border:0}
+.teams{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.teams button{border:0;background:none;padding:0;font-weight:700;text-decoration:underline dotted}
+.tag{font-size:11px;color:var(--dim)}.warn{color:var(--warn)}
+.odds{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:6px}.odds input{width:100%}.odds div{font-size:11px;color:var(--dim)}
+i.f{display:inline-block;width:16px;height:16px;border-radius:3px;font:700 10px/16px system-ui;text-align:center;font-style:normal;color:#111;margin-right:2px}
+.W{background:var(--acc)}.D{background:var(--dim)}.L{background:var(--bad)}
+.slip{border:1px solid var(--line);border-radius:6px;padding:10px;margin-bottom:10px}.slip.first{border-color:var(--acc)}
+.big{font-size:20px;font-weight:700}.neg{color:var(--bad)}.pos{color:var(--acc)}
+dialog{background:var(--panel);color:var(--fg);border:1px solid var(--line);border-radius:10px;width:min(820px,96vw);max-height:90vh}
+table{border-collapse:collapse;width:100%}td,th{padding:4px 6px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}td:nth-child(2),th:nth-child(2){text-align:left}
+.rt{display:inline-block;min-width:30px;text-align:center;border-radius:4px;font-weight:700;color:#111}
+.spark{display:inline-flex;align-items:flex-end;gap:2px;height:16px}.spark b{width:5px;background:var(--acc);min-height:1px}
+</style></head><body>
+<header><h1>PICK ROOM</h1><span id="last" class="tag"></span><input type="date" id="date"><label style="margin:0">결과·배당 CSV 불러오기 <input type="file" id="csv" accept=".csv" multiple></label></header>
+<div id="msg" role="status" style="padding:6px 20px;color:var(--warn)"></div>
+<main>
+<section><h2>베팅 설정</h2>
+<label class="row"><input type="checkbox" id="fav_only" checked>정배만 (경기에서 배당이 가장 낮은 쪽)</label>
+<label class="row"><input type="checkbox" id="use2" checked>2폴 묶음 (배당 최소 ~ 최대)</label><div style="display:flex;gap:6px"><input type="number" id="odds_min" value="2" step="0.1" min="1.1" class="full"><input type="number" id="odds_max" value="3" step="0.1" min="1.1" class="full"></div>
+<label class="row"><input type="checkbox" id="use3" checked>3폴 묶음 (배당 최소 ~ 최대)</label><div style="display:flex;gap:6px"><input type="number" id="odds3_min" value="3" step="0.1" min="1.1" class="full"><input type="number" id="odds3_max" value="4" step="0.1" min="1.1" class="full"></div>
+<label>픽 방식</label><select id="mode" class="full"><option value="safe">안정형: 적중 확률 우선</option><option value="value">가치형: 기대값 우선</option></select>
+<label>모델 반영 비율: <span id="wv"></span></label><input type="range" id="model_weight" min="0" max="100" step="10" value="50" class="full">
+<label>최소 기대값 (%) · 이보다 낮으면 패스</label><input type="number" id="min_ev" value="-20" step="1" class="full">
+<label>슬립당 금액 (원, 최대 100,000)</label><input type="number" id="stake" value="5000" step="1000" min="100" max="100000" class="full">
+<label>리그</label><div id="leagues"></div>
+<label class="row"><input type="checkbox" id="allow_stale">낡은 데이터 경기도 포함</label>
+<p><button class="go" id="go">픽 뽑기</button></p></section>
+<section><h2>경기와 배당 <span class="tag">배당을 직접 고쳐 넣을 수 있습니다. 팀 이름을 누르면 선수 현황</span></h2><div id="matches"></div></section>
+<section><h2>추천 픽</h2><div id="slips" class="tag">설정을 고른 뒤 "픽 뽑기"를 누르세요.</div></section>
+</main>
+<dialog id="dlg"><p style="text-align:right;margin:0"><button autofocus onclick="dlg.close()">닫기</button></p><div id="squad"></div></dialog>
+<script src="engine.js?v=4"></script>
+<script>
+const $=id=>document.getElementById(id), dlg=$('dlg');
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const pct=x=>(x*100).toFixed(0)+'%';
+let seq=0;
+async function api(url,body){const u=new URL(url,'http://x'), q=u.searchParams;
+ await new Promise(r=>setTimeout(r,20));
+ if(u.pathname==='/api/meta')return meta();if(u.pathname==='/api/day')return day(q.get('date'));
+ if(u.pathname==='/api/squad')return squadData(q.get('team'),q.get('date'));return picks(body)}
+const say=t=>{$('msg').textContent=t};
+const fail=e=>say('오류: '+e.message);
+const dots=f=>f.map(g=>`<i class="f ${g.r}" title="${esc(g.date+' '+(g.home?'홈':'원정')+' '+g.opp+' '+g.score)}">${{W:'승',D:'무',L:'패'}[g.r]}</i>`).join('');
+async function init(){
+ const [a,b,c]=await Promise.all(['matches.json','schedule.json','players.json'].map(f=>fetch(f,{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error(f+' 불러오기 실패');return r.json()})));
+ M=a.filter(r=>r[4]!=null);for(const r of a)if(r[4]==null)FX[r.slice(0,4).join('|')]=[r[8],r[9],r[10]];SCHED=b;PLAYERS=c;mergeRows(store.get('imported',[]));await start()}
+async function start(){const m=await api('/api/meta');
+ fetch('updated.json',{cache:'no-store'}).then(r=>r.json()).then(u=>{const bad=u.log.filter(x=>x.includes('실패'));say(`마지막 자동 갱신: ${new Date(u.at).toLocaleString('ko-KR')}`+(bad.length?' · '+bad.join(' / '):''))}).catch(()=>{});$('date').value=$('date').value||m.default;
+ $('last').textContent='결과 반영일 '+Object.entries(m.last).map(([k,v])=>k+' '+v.slice(5)).join(' · ');
+ $('leagues').innerHTML=Object.entries(m.leagues).map(([k,v])=>`<label class="row"><input type="checkbox" value="${k}" checked>${v}</label>`).join('');
+ try{Object.entries(JSON.parse(localStorage.getItem('cfg3')||'{}')).forEach(([k,v])=>{$(k)&&($(k).value=v)})}catch(e){}
+ showW();load()}
+function showW(){$('wv').textContent=$('model_weight').value+'% (나머지는 시장 배당)'}
+$('model_weight').oninput=showW;$('mode').onchange=()=>{$('model_weight').value=$('mode').value==='value'?100:50;showW()};
+async function load(){const my=++seq,date=$('date').value;$('matches').textContent='불러오는 중…';$('slips').textContent='"픽 뽑기"를 누르세요.';
+ const ms=await api('/api/day?date='+date);if(my!==seq)return;
+ $('matches').innerHTML=ms.map(m=>`<div class="match" data-id="${esc(m.id)}">
+ <div class="tag">${m.league} ${esc(m.time||'')} ${m.result?'· 결과 '+m.result.join('-'):''} <span class="warn">${esc(m.warn)}</span></div>
+ <div class="teams"><button data-team="${esc(m.home)}">${esc(m.home)}</button>${dots(m.form[0])}<span class="tag">vs</span><button data-team="${esc(m.away)}">${esc(m.away)}</button>${dots(m.form[1])}</div>
+ <div class="alt"></div><div class="odds">${['홈승','무','원정승'].map((l,i)=>`<div>${l} · 모델 ${m.p?pct(m.p[i]):'-'}<input type="number" step="0.01" min="1.01" value="${m.odds[i]??''}" aria-label="${l} 배당"></div>`).join('')}</div></div>`).join('')||'이 날짜에는 5대 리그 경기가 없습니다.';
+ DAYM=Object.fromEntries(ms.map(m=>[m.id,m]));document.querySelectorAll('.match').forEach(drawAlt)}
+// 승무패 외 시장: 경기마다 직접 추가
+let DAYM={}, ALT={};try{ALT=JSON.parse(localStorage.getItem('alt')||'{}')}catch(e){}
+const saveAlt=()=>{try{localStorage.setItem('alt',JSON.stringify(ALT))}catch(e){}};
+const optionHTML=(()=>{const g={};for(const o of OPTIONS)(g[o.group]??=[]).push(`<option value="${o.key}">${o.label}</option>`);return Object.entries(g).map(([k,v])=>`<optgroup label="${k}">${v.join('')}</optgroup>`).join('')})();
+function altNote(m,x){const r=market(m.rates,x.key), fair=r.w>0?((1-r.push)/r.w).toFixed(2):'-';
+ return `모델 ${pct(r.w)}${r.push>.001?` (환급 ${pct(r.push)})`:''} · 적정 배당 ${fair}${x.odds>1?` · 기대값 ${((r.w*x.odds+r.push-1)*100).toFixed(1)}%`:''}`}
+function drawAlt(el){const m=DAYM[el.dataset.id], box=el.querySelector('.alt'); if(!m||!m.rates){box.innerHTML='';return}
+ const list=ALT[m.id]||[];
+ box.innerHTML=list.map((x,i)=>`<div class="altrow" data-i="${i}" style="display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin:4px 0"><b>${esc(OPTIONS.find(o=>o.key===x.key)?.label??x.key)}</b><input type="number" step="0.01" min="1.01" placeholder="배당" value="${x.odds??''}" style="width:90px" aria-label="배당"><span class="tag">${altNote(m,x)}</span><button type="button" data-del="${i}">삭제</button></div>`).join('')+
+ `<select class="add" aria-label="다른 시장 추가" style="margin:4px 0"><option value="">+ 언오버·양득·전반·핸디캡 추가</option>${optionHTML}</select>`}
+$('matches').addEventListener('change',e=>{const el=e.target.closest('.match');if(!el)return;const id=el.dataset.id;
+ if(e.target.matches('.add')&&e.target.value){(ALT[id]??=[]).push({key:e.target.value,odds:null});saveAlt();drawAlt(el)}
+ const row=e.target.closest('.altrow');if(row&&e.target.matches('input')){const x=ALT[id][row.dataset.i];x.odds=e.target.value?+e.target.value:null;row.querySelector('.tag').textContent=altNote(DAYM[id],x);saveAlt()}});
+$('matches').addEventListener('click',e=>{const i=e.target.dataset.del;if(i==null)return;const el=e.target.closest('.match');ALT[el.dataset.id].splice(+i,1);saveAlt();drawAlt(el)});
+$('date').onchange=()=>load().catch(fail);
+$('matches').onclick=e=>{const t=e.target.dataset.team;if(t)squad(t).catch(fail)};
+async function squad(team){const s=await api(`/api/squad?team=${encodeURIComponent(team)}&date=${$('date').value}`);
+ const color=r=>r==null?'var(--dim)':r>=70?'var(--acc)':r>=45?'var(--warn)':'var(--bad)';
+ $('squad').innerHTML=`<h2>${esc(team)} · ${esc(s.note)}</h2><div style="overflow:auto"><table><tr><th>평점</th><th>선수</th><th>위치</th><th>출전분</th><th>골</th><th>도움</th><th>xG</th><th>xA</th><th>출전 추이</th></tr>`+
+ s.players.map(p=>`<tr><td><span class="rt" style="background:${color(p.rating)}">${p.rating??'-'}</span></td><td>${esc(p.name)}${p.out?` <span class="neg" title="${esc(p.news)}">✚ 결장 가능</span>`:''}</td><td>${p.pos}</td><td>${p.minutes}</td><td>${p.goals}</td><td>${p.assists}</td><td>${p.xg??'-'}</td><td>${p.xa??'-'}</td><td><span class="spark">${p.trend.map(m=>`<b style="height:${Math.min(m,90)/90*16}px" title="${m}분"></b>`).join('')}</span></td></tr>`).join('')+
+ `</table></div><p class="tag">평점은 같은 리그·포지션 안의 상대 순위이며 참고용입니다. 승부 확률 계산에는 아직 반영하지 않습니다. 결장 표시는 마지막 갱신 시점 기준입니다.</p>`;dlg.showModal()}
+$('go').onclick=async()=>{try{
+ const odds={};document.querySelectorAll('.match').forEach(el=>{const v=[...el.querySelectorAll('.odds input')].map(i=>i.value?+i.value:null);if(v.some(x=>x))odds[el.dataset.id]=v});
+ const cfg={};['odds_min','odds_max','odds3_min','odds3_max','mode','model_weight','stake','min_ev'].forEach(k=>cfg[k]=$(k).value);
+ try{localStorage.setItem('cfg3',JSON.stringify(cfg))}catch(e){}
+ if(+cfg.odds_min>+cfg.odds_max||+cfg.odds3_min>+cfg.odds3_max)return say('최소 배당이 최대 배당보다 큽니다.');
+ const stake=Math.min(Math.max(+cfg.stake||0,0),100000);
+ const r=await api('/api/picks',{date:$('date').value,odds,alt:ALT,settings:{...cfg,fav_only:$('fav_only').checked,use2:$('use2').checked,use3:$('use3').checked,model_weight:cfg.model_weight/100,allow_stale:$('allow_stale').checked,leagues:[...document.querySelectorAll('#leagues input:checked')].map(i=>i.value)}});
+ $('slips').className='';
+ $('slips').innerHTML=(r.slips.map((s,n)=>`<div class="slip ${n?'':'first'}"><div class="big">${s.legs.length}폴 묶음 · ${s.odds.toFixed(2)}배 ${s.won==null?'':s.won?'<span class="pos">적중</span>':'<span class="neg">실패</span>'}</div>
+ ${s.legs.map(l=>`<p><b>${esc(l.label)}</b><br>${l.side} @ ${l.odds} <span class="tag">${l.league} · 모델 ${pct(l.model)}${l.market==null?'':` / 시장 ${pct(l.market)}`}${l.push>.001?` · 환급 ${pct(l.push)}`:''}</span> <span class="tag warn">${esc(l.warn)}</span></p>`).join('')}
+ <div>추정 적중 확률 <b>${pct(s.p)}</b> · 기대값 <b class="${s.ev<0?'neg':'pos'}">${(s.ev*100).toFixed(1)}%</b></div>
+ <div class="tag">${stake.toLocaleString()}원 → 적중 시 ${Math.round(stake*s.odds).toLocaleString()}원 · 장기 평균 손익 ${Math.round(stake*s.ev).toLocaleString()}원</div></div>`).join('')+r.none.map(n=>`<p class="warn">${n}폴 패스: 배당·기대값 조건에 맞는 조합이 없습니다.</p>`).join(''))+
+ `<p class="tag">계산에 쓴 경기 ${r.used}개, 제외 ${r.skipped}개(배당 미입력·낡은 데이터·표본 부족). 과거 검증에서 꾸준한 수익이 확인된 방식은 없습니다.</p>`}catch(e){fail(e)}};
+$('csv').onchange=async e=>{try{let rows=[];for(const f of e.target.files)rows=rows.concat(parseCSV(await f.text()));
+ rows=rows.filter(r=>r[1]>='2026-08-01');const all=store.get('imported',[]).concat(rows);
+ const uniq=[...new Map(all.map(r=>[r.slice(0,4).join('|'),r])).values()];mergeRows(rows);
+ const kept=store.set('imported',uniq);e.target.value='';await start();say(`${rows.length}경기를 반영했습니다.${kept?'':' (이 브라우저에는 저장되지 않아 새로 열면 다시 불러와야 합니다)'}`)}catch(x){fail(x)}};
+init().catch(fail);
+</script></body></html>
