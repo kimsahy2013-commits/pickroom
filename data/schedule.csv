@@ -1,0 +1,1753 @@
+Div,Date,Time,Home,Away
+E0,2026-08-21,20:00,Arsenal,Coventry
+E0,2026-08-22,12:30,Hull,Man United
+E0,2026-08-22,15:00,Ipswich,Sunderland
+E0,2026-08-22,15:00,Nott'm Forest,Leeds
+E0,2026-08-22,15:00,Everton,Crystal Palace
+E0,2026-08-22,17:30,Brentford,Tottenham
+E0,2026-08-23,14:00,Man City,Bournemouth
+E0,2026-08-23,14:00,Brighton,Aston Villa
+E0,2026-08-23,16:30,Newcastle,Liverpool
+E0,2026-08-24,20:00,Fulham,Chelsea
+E0,2026-08-28,20:00,Crystal Palace,Man City
+E0,2026-08-29,12:30,Liverpool,Nott'm Forest
+E0,2026-08-29,15:00,Bournemouth,Everton
+E0,2026-08-29,15:00,Coventry,Hull
+E0,2026-08-29,17:30,Tottenham,Newcastle
+E0,2026-08-30,14:00,Sunderland,Fulham
+E0,2026-08-30,14:00,Chelsea,Brighton
+E0,2026-08-30,14:00,Leeds,Brentford
+E0,2026-08-30,16:30,Man United,Ipswich
+E0,2026-08-31,20:00,Aston Villa,Arsenal
+E0,2026-09-04,20:00,Ipswich,Liverpool
+E0,2026-09-05,12:30,Newcastle,Bournemouth
+E0,2026-09-05,15:00,Nott'm Forest,Tottenham
+E0,2026-09-05,15:00,Man City,Coventry
+E0,2026-09-05,15:00,Brighton,Leeds
+E0,2026-09-05,15:00,Brentford,Sunderland
+E0,2026-09-05,15:00,Fulham,Crystal Palace
+E0,2026-09-05,17:30,Hull,Aston Villa
+E0,2026-09-06,14:00,Everton,Man United
+E0,2026-09-06,16:30,Arsenal,Chelsea
+E0,2026-09-12,15:00,Crystal Palace,Ipswich
+E0,2026-09-12,15:00,Liverpool,Fulham
+E0,2026-09-12,15:00,Aston Villa,Nott'm Forest
+E0,2026-09-12,15:00,Bournemouth,Brentford
+E0,2026-09-12,15:00,Chelsea,Hull
+E0,2026-09-12,17:30,Tottenham,Everton
+E0,2026-09-12,20:00,Sunderland,Arsenal
+E0,2026-09-13,14:00,Coventry,Brighton
+E0,2026-09-13,16:30,Man United,Man City
+E0,2026-09-14,20:00,Leeds,Newcastle
+E0,2026-09-18,20:00,Brentford,Chelsea
+E0,2026-09-19,12:30,Tottenham,Aston Villa
+E0,2026-09-19,15:00,Everton,Ipswich
+E0,2026-09-19,15:00,Brighton,Arsenal
+E0,2026-09-19,15:00,Newcastle,Hull
+E0,2026-09-19,17:30,Nott'm Forest,Coventry
+E0,2026-09-20,14:00,Bournemouth,Liverpool
+E0,2026-09-20,14:00,Leeds,Crystal Palace
+E0,2026-09-20,14:00,Man City,Sunderland
+E0,2026-09-20,16:30,Fulham,Man United
+E0,2026-10-10,12:30,Arsenal,Leeds
+E0,2026-10-10,15:00,Sunderland,Brighton
+E0,2026-10-10,15:00,Chelsea,Bournemouth
+E0,2026-10-10,15:00,Ipswich,Fulham
+E0,2026-10-10,15:00,Aston Villa,Brentford
+E0,2026-10-10,17:30,Man United,Tottenham
+E0,2026-10-11,14:00,Hull,Everton
+E0,2026-10-11,14:00,Crystal Palace,Nott'm Forest
+E0,2026-10-11,16:30,Liverpool,Man City
+E0,2026-10-12,20:00,Coventry,Newcastle
+E0,2026-10-17,12:30,Everton,Chelsea
+E0,2026-10-17,15:00,Fulham,Hull
+E0,2026-10-17,15:00,Man City,Ipswich
+E0,2026-10-17,15:00,Brentford,Liverpool
+E0,2026-10-17,17:30,Newcastle,Aston Villa
+E0,2026-10-18,14:00,Bournemouth,Sunderland
+E0,2026-10-18,14:00,Leeds,Man United
+E0,2026-10-18,14:00,Brighton,Crystal Palace
+E0,2026-10-18,16:30,Nott'm Forest,Arsenal
+E0,2026-10-19,20:00,Tottenham,Coventry
+E0,2026-10-23,20:00,Ipswich,Nott'm Forest
+E0,2026-10-24,12:30,Aston Villa,Man City
+E0,2026-10-24,15:00,Arsenal,Everton
+E0,2026-10-24,15:00,Coventry,Fulham
+E0,2026-10-24,17:30,Chelsea,Tottenham
+E0,2026-10-25,14:00,Liverpool,Brighton
+E0,2026-10-25,14:00,Crystal Palace,Newcastle
+E0,2026-10-25,14:00,Man United,Bournemouth
+E0,2026-10-25,14:00,Hull,Brentford
+E0,2026-10-25,16:30,Sunderland,Leeds
+E0,2026-10-31,12:30,Chelsea,Man United
+E0,2026-10-31,15:00,Man City,Brighton
+E0,2026-10-31,15:00,Bournemouth,Leeds
+E0,2026-10-31,15:00,Coventry,Sunderland
+E0,2026-10-31,15:00,Hull,Ipswich
+E0,2026-10-31,15:00,Brentford,Nott'm Forest
+E0,2026-10-31,17:30,Tottenham,Crystal Palace
+E0,2026-10-31,20:00,Aston Villa,Fulham
+E0,2026-11-01,16:30,Liverpool,Arsenal
+E0,2026-11-02,20:00,Newcastle,Everton
+E0,2026-11-07,15:00,Arsenal,Hull
+E0,2026-11-07,15:00,Nott'm Forest,Man City
+E0,2026-11-07,15:00,Leeds,Tottenham
+E0,2026-11-07,15:00,Fulham,Newcastle
+E0,2026-11-07,15:00,Everton,Coventry
+E0,2026-11-07,15:00,Crystal Palace,Liverpool
+E0,2026-11-07,15:00,Sunderland,Chelsea
+E0,2026-11-07,15:00,Ipswich,Bournemouth
+E0,2026-11-07,15:00,Brighton,Brentford
+E0,2026-11-07,15:00,Man United,Aston Villa
+E0,2026-11-21,15:00,Chelsea,Leeds
+E0,2026-11-21,15:00,Man City,Fulham
+E0,2026-11-21,15:00,Aston Villa,Sunderland
+E0,2026-11-21,15:00,Liverpool,Man United
+E0,2026-11-21,15:00,Hull,Brighton
+E0,2026-11-21,15:00,Bournemouth,Nott'm Forest
+E0,2026-11-21,15:00,Tottenham,Ipswich
+E0,2026-11-21,15:00,Brentford,Everton
+E0,2026-11-21,15:00,Coventry,Crystal Palace
+E0,2026-11-21,15:00,Newcastle,Arsenal
+E0,2026-11-28,15:00,Leeds,Coventry
+E0,2026-11-28,15:00,Ipswich,Aston Villa
+E0,2026-11-28,15:00,Arsenal,Man City
+E0,2026-11-28,15:00,Man United,Brentford
+E0,2026-11-28,15:00,Everton,Liverpool
+E0,2026-11-28,15:00,Fulham,Bournemouth
+E0,2026-11-28,15:00,Nott'm Forest,Chelsea
+E0,2026-11-28,15:00,Brighton,Newcastle
+E0,2026-11-28,15:00,Sunderland,Tottenham
+E0,2026-11-28,15:00,Crystal Palace,Hull
+E0,2026-12-02,20:00,Tottenham,Fulham
+E0,2026-12-02,20:00,Liverpool,Sunderland
+E0,2026-12-02,20:00,Hull,Nott'm Forest
+E0,2026-12-02,20:00,Chelsea,Crystal Palace
+E0,2026-12-02,20:00,Aston Villa,Everton
+E0,2026-12-02,20:00,Brentford,Arsenal
+E0,2026-12-02,20:00,Coventry,Ipswich
+E0,2026-12-02,20:00,Man City,Leeds
+E0,2026-12-02,20:00,Newcastle,Man United
+E0,2026-12-02,20:00,Bournemouth,Brighton
+E0,2026-12-05,15:00,Tottenham,Arsenal
+E0,2026-12-05,15:00,Man United,Coventry
+E0,2026-12-05,15:00,Leeds,Ipswich
+E0,2026-12-05,15:00,Newcastle,Sunderland
+E0,2026-12-05,15:00,Chelsea,Liverpool
+E0,2026-12-05,15:00,Brentford,Man City
+E0,2026-12-05,15:00,Bournemouth,Hull
+E0,2026-12-05,15:00,Aston Villa,Crystal Palace
+E0,2026-12-05,15:00,Nott'm Forest,Brighton
+E0,2026-12-05,15:00,Everton,Fulham
+E0,2026-12-12,15:00,Sunderland,Nott'm Forest
+E0,2026-12-12,15:00,Crystal Palace,Man United
+E0,2026-12-12,15:00,Hull,Tottenham
+E0,2026-12-12,15:00,Brighton,Everton
+E0,2026-12-12,15:00,Ipswich,Newcastle
+E0,2026-12-12,15:00,Coventry,Aston Villa
+E0,2026-12-12,15:00,Arsenal,Bournemouth
+E0,2026-12-12,15:00,Man City,Chelsea
+E0,2026-12-12,15:00,Liverpool,Leeds
+E0,2026-12-12,15:00,Fulham,Brentford
+E0,2026-12-19,15:00,Leeds,Fulham
+E0,2026-12-19,15:00,Brighton,Ipswich
+E0,2026-12-19,15:00,Nott'm Forest,Everton
+E0,2026-12-19,15:00,Brentford,Newcastle
+E0,2026-12-19,15:00,Man City,Hull
+E0,2026-12-19,15:00,Sunderland,Crystal Palace
+E0,2026-12-19,15:00,Bournemouth,Coventry
+E0,2026-12-19,15:00,Arsenal,Man United
+E0,2026-12-19,15:00,Liverpool,Tottenham
+E0,2026-12-19,15:00,Chelsea,Aston Villa
+E0,2026-12-26,12:30,Aston Villa,Leeds
+E0,2026-12-26,15:00,Everton,Sunderland
+E0,2026-12-26,15:00,Fulham,Brighton
+E0,2026-12-26,15:00,Tottenham,Bournemouth
+E0,2026-12-26,15:00,Ipswich,Brentford
+E0,2026-12-26,17:30,Hull,Liverpool
+E0,2026-12-26,20:00,Newcastle,Man City
+E0,2026-12-27,14:00,Coventry,Chelsea
+E0,2026-12-27,16:30,Man United,Nott'm Forest
+E0,2026-12-27,19:00,Crystal Palace,Arsenal
+E0,2026-12-29,19:30,Hull,Leeds
+E0,2026-12-29,19:30,Tottenham,Brighton
+E0,2026-12-29,20:15,Everton,Man City
+E0,2026-12-30,19:30,Fulham,Arsenal
+E0,2026-12-30,19:30,Coventry,Brentford
+E0,2026-12-30,19:30,Newcastle,Nott'm Forest
+E0,2026-12-30,19:30,Man United,Sunderland
+E0,2026-12-30,19:30,Crystal Palace,Bournemouth
+E0,2026-12-30,20:15,Aston Villa,Liverpool
+E0,2026-12-30,20:15,Ipswich,Chelsea
+E0,2027-01-01,20:00,Leeds,Everton
+E0,2027-01-02,12:30,Brighton,Man United
+E0,2027-01-02,15:00,Brentford,Crystal Palace
+E0,2027-01-02,15:00,Arsenal,Ipswich
+E0,2027-01-02,15:00,Sunderland,Hull
+E0,2027-01-02,15:00,Liverpool,Coventry
+E0,2027-01-02,15:00,Nott'm Forest,Fulham
+E0,2027-01-02,17:30,Bournemouth,Aston Villa
+E0,2027-01-03,14:00,Chelsea,Newcastle
+E0,2027-01-03,16:30,Man City,Tottenham
+E0,2027-01-05,19:30,Arsenal,Brentford
+E0,2027-01-05,19:30,Brighton,Bournemouth
+E0,2027-01-05,19:30,Nott'm Forest,Hull
+E0,2027-01-05,19:30,Everton,Aston Villa
+E0,2027-01-05,20:15,Sunderland,Liverpool
+E0,2027-01-06,19:30,Fulham,Tottenham
+E0,2027-01-06,19:30,Crystal Palace,Chelsea
+E0,2027-01-06,19:30,Ipswich,Coventry
+E0,2027-01-06,20:15,Leeds,Man City
+E0,2027-01-07,20:00,Man United,Newcastle
+E0,2027-01-16,15:00,Bournemouth,Ipswich
+E0,2027-01-16,15:00,Man City,Nott'm Forest
+E0,2027-01-16,15:00,Chelsea,Sunderland
+E0,2027-01-16,15:00,Brentford,Brighton
+E0,2027-01-16,15:00,Aston Villa,Man United
+E0,2027-01-16,15:00,Tottenham,Leeds
+E0,2027-01-16,15:00,Coventry,Everton
+E0,2027-01-16,15:00,Liverpool,Crystal Palace
+E0,2027-01-16,15:00,Hull,Arsenal
+E0,2027-01-16,15:00,Newcastle,Fulham
+E0,2027-01-23,15:00,Ipswich,Hull
+E0,2027-01-23,15:00,Everton,Brentford
+E0,2027-01-23,15:00,Sunderland,Coventry
+E0,2027-01-23,15:00,Nott'm Forest,Bournemouth
+E0,2027-01-23,15:00,Arsenal,Newcastle
+E0,2027-01-23,15:00,Leeds,Chelsea
+E0,2027-01-23,15:00,Fulham,Aston Villa
+E0,2027-01-23,15:00,Man United,Liverpool
+E0,2027-01-23,15:00,Brighton,Man City
+E0,2027-01-23,15:00,Crystal Palace,Tottenham
+E0,2027-01-30,15:00,Tottenham,Sunderland
+E0,2027-01-30,15:00,Brentford,Man United
+E0,2027-01-30,15:00,Newcastle,Brighton
+E0,2027-01-30,15:00,Hull,Crystal Palace
+E0,2027-01-30,15:00,Coventry,Leeds
+E0,2027-01-30,15:00,Bournemouth,Fulham
+E0,2027-01-30,15:00,Chelsea,Nott'm Forest
+E0,2027-01-30,15:00,Liverpool,Everton
+E0,2027-01-30,15:00,Man City,Arsenal
+E0,2027-01-30,15:00,Aston Villa,Ipswich
+E0,2027-02-06,15:00,Arsenal,Liverpool
+E0,2027-02-06,15:00,Brighton,Hull
+E0,2027-02-06,15:00,Sunderland,Aston Villa
+E0,2027-02-06,15:00,Crystal Palace,Coventry
+E0,2027-02-06,15:00,Ipswich,Tottenham
+E0,2027-02-06,15:00,Everton,Newcastle
+E0,2027-02-06,15:00,Fulham,Man City
+E0,2027-02-06,15:00,Leeds,Bournemouth
+E0,2027-02-06,15:00,Man United,Chelsea
+E0,2027-02-06,15:00,Nott'm Forest,Brentford
+E0,2027-02-10,20:00,Everton,Leeds
+E0,2027-02-10,20:00,Coventry,Liverpool
+E0,2027-02-10,20:00,Hull,Sunderland
+E0,2027-02-10,20:00,Aston Villa,Bournemouth
+E0,2027-02-10,20:00,Crystal Palace,Brentford
+E0,2027-02-10,20:00,Newcastle,Chelsea
+E0,2027-02-10,20:00,Fulham,Nott'm Forest
+E0,2027-02-10,20:00,Tottenham,Man City
+E0,2027-02-10,20:00,Man United,Brighton
+E0,2027-02-10,20:00,Ipswich,Arsenal
+E0,2027-02-20,15:00,Man City,Newcastle
+E0,2027-02-20,15:00,Bournemouth,Crystal Palace
+E0,2027-02-20,15:00,Brentford,Coventry
+E0,2027-02-20,15:00,Chelsea,Ipswich
+E0,2027-02-20,15:00,Liverpool,Hull
+E0,2027-02-20,15:00,Arsenal,Fulham
+E0,2027-02-20,15:00,Nott'm Forest,Man United
+E0,2027-02-20,15:00,Brighton,Tottenham
+E0,2027-02-20,15:00,Sunderland,Everton
+E0,2027-02-20,15:00,Leeds,Aston Villa
+E0,2027-02-27,15:00,Crystal Palace,Sunderland
+E0,2027-02-27,15:00,Man United,Arsenal
+E0,2027-02-27,15:00,Ipswich,Brighton
+E0,2027-02-27,15:00,Coventry,Bournemouth
+E0,2027-02-27,15:00,Everton,Nott'm Forest
+E0,2027-02-27,15:00,Fulham,Leeds
+E0,2027-02-27,15:00,Aston Villa,Chelsea
+E0,2027-02-27,15:00,Tottenham,Liverpool
+E0,2027-02-27,15:00,Newcastle,Brentford
+E0,2027-02-27,15:00,Hull,Man City
+E0,2027-03-03,20:00,Nott'm Forest,Newcastle
+E0,2027-03-03,20:00,Bournemouth,Tottenham
+E0,2027-03-03,20:00,Man City,Everton
+E0,2027-03-03,20:00,Arsenal,Crystal Palace
+E0,2027-03-03,20:00,Leeds,Hull
+E0,2027-03-03,20:00,Sunderland,Man United
+E0,2027-03-03,20:00,Liverpool,Aston Villa
+E0,2027-03-03,20:00,Brighton,Fulham
+E0,2027-03-03,20:00,Brentford,Ipswich
+E0,2027-03-03,20:00,Chelsea,Coventry
+E0,2027-03-13,15:00,Leeds,Brighton
+E0,2027-03-13,15:00,Tottenham,Nott'm Forest
+E0,2027-03-13,15:00,Crystal Palace,Fulham
+E0,2027-03-13,15:00,Liverpool,Ipswich
+E0,2027-03-13,15:00,Coventry,Man City
+E0,2027-03-13,15:00,Bournemouth,Newcastle
+E0,2027-03-13,15:00,Chelsea,Arsenal
+E0,2027-03-13,15:00,Aston Villa,Hull
+E0,2027-03-13,15:00,Man United,Everton
+E0,2027-03-13,15:00,Sunderland,Brentford
+E0,2027-03-20,15:00,Brentford,Bournemouth
+E0,2027-03-20,15:00,Brighton,Coventry
+E0,2027-03-20,15:00,Man City,Man United
+E0,2027-03-20,15:00,Ipswich,Crystal Palace
+E0,2027-03-20,15:00,Arsenal,Sunderland
+E0,2027-03-20,15:00,Fulham,Liverpool
+E0,2027-03-20,15:00,Hull,Chelsea
+E0,2027-03-20,15:00,Nott'm Forest,Aston Villa
+E0,2027-03-20,15:00,Everton,Tottenham
+E0,2027-03-20,15:00,Newcastle,Leeds
+E0,2027-04-10,15:00,Sunderland,Ipswich
+E0,2027-04-10,15:00,Leeds,Nott'm Forest
+E0,2027-04-10,15:00,Man United,Hull
+E0,2027-04-10,15:00,Chelsea,Fulham
+E0,2027-04-10,15:00,Liverpool,Newcastle
+E0,2027-04-10,15:00,Coventry,Arsenal
+E0,2027-04-10,15:00,Bournemouth,Man City
+E0,2027-04-10,15:00,Crystal Palace,Everton
+E0,2027-04-10,15:00,Tottenham,Brentford
+E0,2027-04-10,15:00,Aston Villa,Brighton
+E0,2027-04-17,15:00,Brighton,Chelsea
+E0,2027-04-17,15:00,Fulham,Sunderland
+E0,2027-04-17,15:00,Brentford,Leeds
+E0,2027-04-17,15:00,Nott'm Forest,Liverpool
+E0,2027-04-17,15:00,Hull,Coventry
+E0,2027-04-17,15:00,Arsenal,Aston Villa
+E0,2027-04-17,15:00,Ipswich,Man United
+E0,2027-04-17,15:00,Man City,Crystal Palace
+E0,2027-04-17,15:00,Newcastle,Tottenham
+E0,2027-04-17,15:00,Everton,Bournemouth
+E0,2027-04-24,15:00,Chelsea,Man City
+E0,2027-04-24,15:00,Bournemouth,Arsenal
+E0,2027-04-24,15:00,Tottenham,Hull
+E0,2027-04-24,15:00,Man United,Crystal Palace
+E0,2027-04-24,15:00,Everton,Brighton
+E0,2027-04-24,15:00,Nott'm Forest,Sunderland
+E0,2027-04-24,15:00,Newcastle,Ipswich
+E0,2027-04-24,15:00,Aston Villa,Coventry
+E0,2027-04-24,15:00,Brentford,Fulham
+E0,2027-04-24,15:00,Leeds,Liverpool
+E0,2027-05-01,15:00,Sunderland,Newcastle
+E0,2027-05-01,15:00,Brighton,Nott'm Forest
+E0,2027-05-01,15:00,Coventry,Man United
+E0,2027-05-01,15:00,Hull,Bournemouth
+E0,2027-05-01,15:00,Man City,Brentford
+E0,2027-05-01,15:00,Fulham,Everton
+E0,2027-05-01,15:00,Liverpool,Chelsea
+E0,2027-05-01,15:00,Arsenal,Tottenham
+E0,2027-05-01,15:00,Crystal Palace,Aston Villa
+E0,2027-05-01,15:00,Ipswich,Leeds
+E0,2027-05-08,15:00,Man City,Liverpool
+E0,2027-05-08,15:00,Leeds,Arsenal
+E0,2027-05-08,15:00,Fulham,Ipswich
+E0,2027-05-08,15:00,Nott'm Forest,Crystal Palace
+E0,2027-05-08,15:00,Brentford,Aston Villa
+E0,2027-05-08,15:00,Newcastle,Coventry
+E0,2027-05-08,15:00,Brighton,Sunderland
+E0,2027-05-08,15:00,Tottenham,Chelsea
+E0,2027-05-08,15:00,Everton,Hull
+E0,2027-05-08,15:00,Bournemouth,Man United
+E0,2027-05-15,15:00,Hull,Fulham
+E0,2027-05-15,15:00,Man United,Leeds
+E0,2027-05-15,15:00,Crystal Palace,Brighton
+E0,2027-05-15,15:00,Aston Villa,Newcastle
+E0,2027-05-15,15:00,Chelsea,Everton
+E0,2027-05-15,15:00,Coventry,Tottenham
+E0,2027-05-15,15:00,Sunderland,Bournemouth
+E0,2027-05-15,15:00,Liverpool,Brentford
+E0,2027-05-15,15:00,Ipswich,Man City
+E0,2027-05-15,15:00,Arsenal,Nott'm Forest
+E0,2027-05-23,15:00,Brentford,Hull
+E0,2027-05-23,15:00,Newcastle,Crystal Palace
+E0,2027-05-23,15:00,Tottenham,Man United
+E0,2027-05-23,15:00,Leeds,Sunderland
+E0,2027-05-23,15:00,Brighton,Liverpool
+E0,2027-05-23,15:00,Nott'm Forest,Ipswich
+E0,2027-05-23,15:00,Bournemouth,Chelsea
+E0,2027-05-23,15:00,Fulham,Coventry
+E0,2027-05-23,15:00,Everton,Arsenal
+E0,2027-05-23,15:00,Man City,Aston Villa
+E0,2027-05-30,16:00,Ipswich,Everton
+E0,2027-05-30,16:00,Arsenal,Brighton
+E0,2027-05-30,16:00,Liverpool,Bournemouth
+E0,2027-05-30,16:00,Coventry,Nott'm Forest
+E0,2027-05-30,16:00,Aston Villa,Tottenham
+E0,2027-05-30,16:00,Hull,Newcastle
+E0,2027-05-30,16:00,Man United,Fulham
+E0,2027-05-30,16:00,Sunderland,Man City
+E0,2027-05-30,16:00,Chelsea,Brentford
+E0,2027-05-30,16:00,Crystal Palace,Leeds
+I1,2026-08-22,18:30,Udinese,Como
+I1,2026-08-22,18:30,Inter,Monza
+I1,2026-08-22,20:45,Genoa,Napoli
+I1,2026-08-22,20:45,Parma,Cagliari
+I1,2026-08-23,18:30,Frosinone,Juventus
+I1,2026-08-23,18:30,Venezia,Lecce
+I1,2026-08-23,20:45,Atalanta,Sassuolo
+I1,2026-08-23,20:45,Torino,Milan
+I1,2026-08-24,18:30,Bologna,Lazio
+I1,2026-08-24,20:45,Roma,Fiorentina
+I1,2026-08-28,20:45,Milan,Venezia
+I1,2026-08-29,18:30,Sassuolo,Torino
+I1,2026-08-29,18:30,Monza,Udinese
+I1,2026-08-29,18:30,Fiorentina,Frosinone
+I1,2026-08-29,20:45,Juventus,Parma
+I1,2026-08-30,18:30,Napoli,Como
+I1,2026-08-30,20:45,Lazio,Genoa
+I1,2026-08-30,20:45,Cagliari,Inter
+I1,2026-08-31,18:30,Lecce,Roma
+I1,2026-08-31,20:45,Atalanta,Bologna
+I1,2026-09-04,20:45,Genoa,Como
+I1,2026-09-05,15:00,Fiorentina,Torino
+I1,2026-09-05,18:00,Inter,Napoli
+I1,2026-09-05,20:45,Roma,Atalanta
+I1,2026-09-06,15:00,Parma,Monza
+I1,2026-09-06,15:00,Frosinone,Venezia
+I1,2026-09-06,18:00,Bologna,Sassuolo
+I1,2026-09-06,20:45,Juventus,Milan
+I1,2026-09-07,18:30,Cagliari,Lecce
+I1,2026-09-07,20:45,Udinese,Lazio
+I1,2026-09-11,20:45,Venezia,Fiorentina
+I1,2026-09-12,15:00,Genoa,Frosinone
+I1,2026-09-12,18:00,Lazio,Milan
+I1,2026-09-12,20:45,Atalanta,Cagliari
+I1,2026-09-13,15:00,Lecce,Monza
+I1,2026-09-13,18:00,Napoli,Bologna
+I1,2026-09-13,20:45,Sassuolo,Juventus
+I1,2026-09-14,18:30,Como,Parma
+I1,2026-09-14,18:30,Torino,Roma
+I1,2026-09-14,20:45,Inter,Udinese
+I1,2026-09-18,20:45,Monza,Sassuolo
+I1,2026-09-19,15:00,Bologna,Torino
+I1,2026-09-19,15:00,Udinese,Cagliari
+I1,2026-09-19,18:00,Roma,Inter
+I1,2026-09-19,20:45,Venezia,Lazio
+I1,2026-09-20,12:30,Fiorentina,Napoli
+I1,2026-09-20,15:00,Frosinone,Como
+I1,2026-09-20,15:00,Parma,Genoa
+I1,2026-09-20,18:00,Juventus,Atalanta
+I1,2026-09-20,20:45,Milan,Lecce
+I1,2026-10-10,15:00,Genoa,Fiorentina
+I1,2026-10-10,18:00,Inter,Parma
+I1,2026-10-10,20:45,Napoli,Frosinone
+I1,2026-10-11,12:30,Como,Roma
+I1,2026-10-11,15:00,Lecce,Bologna
+I1,2026-10-11,15:00,Lazio,Monza
+I1,2026-10-11,18:00,Sassuolo,Milan
+I1,2026-10-11,20:45,Cagliari,Juventus
+I1,2026-10-12,18:30,Atalanta,Venezia
+I1,2026-10-12,20:45,Torino,Udinese
+I1,2026-10-16,20:45,Frosinone,Sassuolo
+I1,2026-10-17,15:00,Venezia,Napoli
+I1,2026-10-17,18:00,Bologna,Inter
+I1,2026-10-17,20:45,Roma,Genoa
+I1,2026-10-18,12:30,Udinese,Lecce
+I1,2026-10-18,15:00,Fiorentina,Como
+I1,2026-10-18,18:00,Milan,Atalanta
+I1,2026-10-18,20:45,Juventus,Lazio
+I1,2026-10-19,18:30,Monza,Cagliari
+I1,2026-10-19,20:45,Parma,Torino
+I1,2026-10-23,20:45,Torino,Monza
+I1,2026-10-24,15:00,Cagliari,Bologna
+I1,2026-10-24,15:00,Como,Sassuolo
+I1,2026-10-24,18:00,Napoli,Roma
+I1,2026-10-24,20:45,Lazio,Parma
+I1,2026-10-25,12:30,Inter,Fiorentina
+I1,2026-10-25,15:00,Atalanta,Frosinone
+I1,2026-10-25,15:00,Genoa,Venezia
+I1,2026-10-25,18:00,Lecce,Juventus
+I1,2026-10-25,20:45,Udinese,Milan
+I1,2026-10-27,18:30,Sassuolo,Lazio
+I1,2026-10-27,20:45,Roma,Cagliari
+I1,2026-10-27,20:45,Torino,Como
+I1,2026-10-28,18:30,Milan,Bologna
+I1,2026-10-28,18:30,Venezia,Inter
+I1,2026-10-28,18:30,Parma,Udinese
+I1,2026-10-28,20:45,Genoa,Juventus
+I1,2026-10-28,20:45,Monza,Napoli
+I1,2026-10-29,18:30,Frosinone,Lecce
+I1,2026-10-29,20:45,Fiorentina,Atalanta
+I1,2026-10-31,15:00,Bologna,Monza
+I1,2026-10-31,18:00,Udinese,Roma
+I1,2026-10-31,20:45,Milan,Inter
+I1,2026-11-01,12:30,Como,Venezia
+I1,2026-11-01,15:00,Frosinone,Torino
+I1,2026-11-01,15:00,Lazio,Cagliari
+I1,2026-11-01,18:00,Lecce,Genoa
+I1,2026-11-01,20:45,Juventus,Napoli
+I1,2026-11-02,18:30,Sassuolo,Fiorentina
+I1,2026-11-02,20:45,Atalanta,Parma
+I1,2026-11-06,20:45,Venezia,Udinese
+I1,2026-11-07,15:00,Torino,Lecce
+I1,2026-11-07,15:00,Cagliari,Frosinone
+I1,2026-11-07,18:00,Parma,Bologna
+I1,2026-11-07,20:45,Roma,Sassuolo
+I1,2026-11-08,12:30,Napoli,Lazio
+I1,2026-11-08,15:00,Genoa,Milan
+I1,2026-11-08,15:00,Monza,Atalanta
+I1,2026-11-08,18:00,Inter,Como
+I1,2026-11-08,20:45,Fiorentina,Juventus
+I1,2026-11-21,15:00,Como,Cagliari
+I1,2026-11-21,15:00,Lazio,Lecce
+I1,2026-11-21,18:00,Parma,Roma
+I1,2026-11-21,20:45,Napoli,Torino
+I1,2026-11-22,12:30,Sassuolo,Genoa
+I1,2026-11-22,15:00,Milan,Frosinone
+I1,2026-11-22,18:00,Bologna,Udinese
+I1,2026-11-22,20:45,Atalanta,Inter
+I1,2026-11-23,18:30,Monza,Fiorentina
+I1,2026-11-23,20:45,Juventus,Venezia
+I1,2026-11-29,,Sassuolo,Napoli
+I1,2026-11-29,,Cagliari,Milan
+I1,2026-11-29,,Como,Juventus
+I1,2026-11-29,,Roma,Monza
+I1,2026-11-29,,Frosinone,Parma
+I1,2026-11-29,,Torino,Lazio
+I1,2026-11-29,,Venezia,Bologna
+I1,2026-11-29,,Lecce,Atalanta
+I1,2026-11-29,,Udinese,Fiorentina
+I1,2026-11-29,,Inter,Genoa
+I1,2026-12-06,,Genoa,Torino
+I1,2026-12-06,,Juventus,Udinese
+I1,2026-12-06,,Frosinone,Inter
+I1,2026-12-06,,Bologna,Roma
+I1,2026-12-06,,Fiorentina,Cagliari
+I1,2026-12-06,,Lazio,Atalanta
+I1,2026-12-06,,Milan,Parma
+I1,2026-12-06,,Venezia,Sassuolo
+I1,2026-12-06,,Monza,Como
+I1,2026-12-06,,Napoli,Lecce
+I1,2026-12-13,,Napoli,Milan
+I1,2026-12-13,,Como,Bologna
+I1,2026-12-13,,Udinese,Frosinone
+I1,2026-12-13,,Lecce,Sassuolo
+I1,2026-12-13,,Parma,Fiorentina
+I1,2026-12-13,,Cagliari,Venezia
+I1,2026-12-13,,Inter,Torino
+I1,2026-12-13,,Juventus,Monza
+I1,2026-12-13,,Atalanta,Genoa
+I1,2026-12-13,,Lazio,Roma
+I1,2026-12-20,,Milan,Como
+I1,2026-12-20,,Sassuolo,Parma
+I1,2026-12-20,,Roma,Juventus
+I1,2026-12-20,,Frosinone,Lazio
+I1,2026-12-20,,Atalanta,Napoli
+I1,2026-12-20,,Fiorentina,Bologna
+I1,2026-12-20,,Genoa,Udinese
+I1,2026-12-20,,Lecce,Inter
+I1,2026-12-20,,Torino,Cagliari
+I1,2026-12-20,,Venezia,Monza
+I1,2027-01-03,,Udinese,Atalanta
+I1,2027-01-03,,Como,Lecce
+I1,2027-01-03,,Roma,Frosinone
+I1,2027-01-03,,Parma,Napoli
+I1,2027-01-03,,Cagliari,Genoa
+I1,2027-01-03,,Torino,Venezia
+I1,2027-01-03,,Monza,Milan
+I1,2027-01-03,,Inter,Sassuolo
+I1,2027-01-03,,Bologna,Juventus
+I1,2027-01-03,,Fiorentina,Lazio
+I1,2027-01-06,,Frosinone,Bologna
+I1,2027-01-06,,Sassuolo,Udinese
+I1,2027-01-06,,Genoa,Monza
+I1,2027-01-06,,Venezia,Roma
+I1,2027-01-06,,Napoli,Cagliari
+I1,2027-01-06,,Milan,Fiorentina
+I1,2027-01-06,,Juventus,Torino
+I1,2027-01-06,,Atalanta,Como
+I1,2027-01-06,,Lazio,Inter
+I1,2027-01-06,,Lecce,Parma
+I1,2027-01-10,,Fiorentina,Lecce
+I1,2027-01-10,,Udinese,Napoli
+I1,2027-01-10,,Torino,Atalanta
+I1,2027-01-10,,Monza,Frosinone
+I1,2027-01-10,,Inter,Juventus
+I1,2027-01-10,,Parma,Venezia
+I1,2027-01-10,,Bologna,Genoa
+I1,2027-01-10,,Cagliari,Sassuolo
+I1,2027-01-10,,Como,Lazio
+I1,2027-01-10,,Roma,Milan
+I1,2027-01-17,,Milan,Torino
+I1,2027-01-17,,Parma,Inter
+I1,2027-01-17,,Juventus,Genoa
+I1,2027-01-17,,Lecce,Udinese
+I1,2027-01-17,,Cagliari,Como
+I1,2027-01-17,,Sassuolo,Monza
+I1,2027-01-17,,Napoli,Fiorentina
+I1,2027-01-17,,Lazio,Bologna
+I1,2027-01-17,,Venezia,Frosinone
+I1,2027-01-17,,Atalanta,Roma
+I1,2027-01-24,,Lecce,Torino
+I1,2027-01-24,,Juventus,Cagliari
+I1,2027-01-24,,Inter,Venezia
+I1,2027-01-24,,Fiorentina,Sassuolo
+I1,2027-01-24,,Frosinone,Milan
+I1,2027-01-24,,Roma,Udinese
+I1,2027-01-24,,Bologna,Atalanta
+I1,2027-01-24,,Genoa,Parma
+I1,2027-01-24,,Como,Napoli
+I1,2027-01-24,,Monza,Lazio
+I1,2027-01-31,,Milan,Juventus
+I1,2027-01-31,,Monza,Roma
+I1,2027-01-31,,Torino,Frosinone
+I1,2027-01-31,,Udinese,Bologna
+I1,2027-01-31,,Sassuolo,Como
+I1,2027-01-31,,Genoa,Lecce
+I1,2027-01-31,,Cagliari,Parma
+I1,2027-01-31,,Atalanta,Fiorentina
+I1,2027-01-31,,Lazio,Venezia
+I1,2027-01-31,,Napoli,Inter
+I1,2027-02-07,,Juventus,Sassuolo
+I1,2027-02-07,,Inter,Cagliari
+I1,2027-02-07,,Como,Monza
+I1,2027-02-07,,Lecce,Napoli
+I1,2027-02-07,,Venezia,Genoa
+I1,2027-02-07,,Roma,Torino
+I1,2027-02-07,,Atalanta,Lazio
+I1,2027-02-07,,Parma,Frosinone
+I1,2027-02-07,,Bologna,Milan
+I1,2027-02-07,,Fiorentina,Udinese
+I1,2027-02-14,,Napoli,Juventus
+I1,2027-02-14,,Monza,Lecce
+I1,2027-02-14,,Torino,Sassuolo
+I1,2027-02-14,,Frosinone,Fiorentina
+I1,2027-02-14,,Bologna,Como
+I1,2027-02-14,,Roma,Parma
+I1,2027-02-14,,Udinese,Venezia
+I1,2027-02-14,,Genoa,Atalanta
+I1,2027-02-14,,Cagliari,Lazio
+I1,2027-02-14,,Inter,Milan
+I1,2027-02-21,,Como,Torino
+I1,2027-02-21,,Atalanta,Monza
+I1,2027-02-21,,Udinese,Parma
+I1,2027-02-21,,Juventus,Bologna
+I1,2027-02-21,,Fiorentina,Inter
+I1,2027-02-21,,Sassuolo,Roma
+I1,2027-02-21,,Milan,Genoa
+I1,2027-02-21,,Venezia,Cagliari
+I1,2027-02-21,,Lecce,Frosinone
+I1,2027-02-21,,Lazio,Napoli
+I1,2027-02-28,,Inter,Atalanta
+I1,2027-02-28,,Cagliari,Udinese
+I1,2027-02-28,,Parma,Sassuolo
+I1,2027-02-28,,Genoa,Lazio
+I1,2027-02-28,,Roma,Venezia
+I1,2027-02-28,,Como,Milan
+I1,2027-02-28,,Torino,Fiorentina
+I1,2027-02-28,,Bologna,Lecce
+I1,2027-02-28,,Monza,Juventus
+I1,2027-02-28,,Frosinone,Napoli
+I1,2027-03-07,,Udinese,Inter
+I1,2027-03-07,,Atalanta,Torino
+I1,2027-03-07,,Napoli,Parma
+I1,2027-03-07,,Lecce,Como
+I1,2027-03-07,,Lazio,Frosinone
+I1,2027-03-07,,Sassuolo,Bologna
+I1,2027-03-07,,Monza,Genoa
+I1,2027-03-07,,Fiorentina,Venezia
+I1,2027-03-07,,Milan,Cagliari
+I1,2027-03-07,,Juventus,Roma
+I1,2027-03-14,,Bologna,Napoli
+I1,2027-03-14,,Cagliari,Fiorentina
+I1,2027-03-14,,Milan,Sassuolo
+I1,2027-03-14,,Genoa,Roma
+I1,2027-03-14,,Parma,Lecce
+I1,2027-03-14,,Torino,Inter
+I1,2027-03-14,,Frosinone,Monza
+I1,2027-03-14,,Como,Udinese
+I1,2027-03-14,,Lazio,Juventus
+I1,2027-03-14,,Venezia,Atalanta
+I1,2027-03-21,,Napoli,Venezia
+I1,2027-03-21,,Udinese,Torino
+I1,2027-03-21,,Juventus,Como
+I1,2027-03-21,,Fiorentina,Genoa
+I1,2027-03-21,,Parma,Lazio
+I1,2027-03-21,,Sassuolo,Cagliari
+I1,2027-03-21,,Monza,Bologna
+I1,2027-03-21,,Inter,Frosinone
+I1,2027-03-21,,Roma,Lecce
+I1,2027-03-21,,Atalanta,Milan
+I1,2027-04-04,,Lecce,Lazio
+I1,2027-04-04,,Cagliari,Napoli
+I1,2027-04-04,,Como,Fiorentina
+I1,2027-04-04,,Sassuolo,Atalanta
+I1,2027-04-04,,Roma,Bologna
+I1,2027-04-04,,Milan,Monza
+I1,2027-04-04,,Genoa,Inter
+I1,2027-04-04,,Torino,Juventus
+I1,2027-04-04,,Venezia,Parma
+I1,2027-04-04,,Frosinone,Udinese
+I1,2027-04-11,,Juventus,Lecce
+I1,2027-04-11,,Napoli,Sassuolo
+I1,2027-04-11,,Fiorentina,Milan
+I1,2027-04-11,,Lazio,Torino
+I1,2027-04-11,,Cagliari,Atalanta
+I1,2027-04-11,,Parma,Como
+I1,2027-04-11,,Bologna,Venezia
+I1,2027-04-11,,Frosinone,Genoa
+I1,2027-04-11,,Inter,Roma
+I1,2027-04-11,,Udinese,Monza
+I1,2027-04-18,,Monza,Inter
+I1,2027-04-18,,Fiorentina,Parma
+I1,2027-04-18,,Roma,Lazio
+I1,2027-04-18,,Como,Frosinone
+I1,2027-04-18,,Sassuolo,Lecce
+I1,2027-04-18,,Bologna,Cagliari
+I1,2027-04-18,,Atalanta,Udinese
+I1,2027-04-18,,Venezia,Juventus
+I1,2027-04-18,,Milan,Napoli
+I1,2027-04-18,,Torino,Genoa
+I1,2027-04-25,,Frosinone,Roma
+I1,2027-04-25,,Cagliari,Monza
+I1,2027-04-25,,Napoli,Udinese
+I1,2027-04-25,,Parma,Atalanta
+I1,2027-04-25,,Lazio,Como
+I1,2027-04-25,,Juventus,Fiorentina
+I1,2027-04-25,,Genoa,Sassuolo
+I1,2027-04-25,,Lecce,Milan
+I1,2027-04-25,,Venezia,Torino
+I1,2027-04-25,,Inter,Bologna
+I1,2027-05-02,,Atalanta,Juventus
+I1,2027-05-02,,Torino,Parma
+I1,2027-05-02,,Milan,Lazio
+I1,2027-05-02,,Udinese,Genoa
+I1,2027-05-02,,Sassuolo,Frosinone
+I1,2027-05-02,,Bologna,Fiorentina
+I1,2027-05-02,,Como,Inter
+I1,2027-05-02,,Monza,Venezia
+I1,2027-05-02,,Lecce,Cagliari
+I1,2027-05-02,,Roma,Napoli
+I1,2027-05-09,,Parma,Milan
+I1,2027-05-09,,Genoa,Cagliari
+I1,2027-05-09,,Lazio,Sassuolo
+I1,2027-05-09,,Napoli,Monza
+I1,2027-05-09,,Inter,Lecce
+I1,2027-05-09,,Venezia,Como
+I1,2027-05-09,,Udinese,Juventus
+I1,2027-05-09,,Torino,Bologna
+I1,2027-05-09,,Frosinone,Atalanta
+I1,2027-05-09,,Fiorentina,Roma
+I1,2027-05-16,,Napoli,Genoa
+I1,2027-05-16,,Lecce,Fiorentina
+I1,2027-05-16,,Lazio,Udinese
+I1,2027-05-16,,Bologna,Frosinone
+I1,2027-05-16,,Como,Atalanta
+I1,2027-05-16,,Juventus,Inter
+I1,2027-05-16,,Sassuolo,Venezia
+I1,2027-05-16,,Monza,Parma
+I1,2027-05-16,,Milan,Roma
+I1,2027-05-16,,Cagliari,Torino
+I1,2027-05-23,,Roma,Como
+I1,2027-05-23,,Parma,Juventus
+I1,2027-05-23,,Torino,Napoli
+I1,2027-05-23,,Atalanta,Lecce
+I1,2027-05-23,,Inter,Lazio
+I1,2027-05-23,,Udinese,Sassuolo
+I1,2027-05-23,,Frosinone,Cagliari
+I1,2027-05-23,,Fiorentina,Monza
+I1,2027-05-23,,Venezia,Milan
+I1,2027-05-23,,Genoa,Bologna
+I1,2027-05-30,,Milan,Udinese
+I1,2027-05-30,,Juventus,Frosinone
+I1,2027-05-30,,Monza,Torino
+I1,2027-05-30,,Sassuolo,Inter
+I1,2027-05-30,,Cagliari,Roma
+I1,2027-05-30,,Lazio,Fiorentina
+I1,2027-05-30,,Como,Genoa
+I1,2027-05-30,,Napoli,Atalanta
+I1,2027-05-30,,Lecce,Venezia
+I1,2027-05-30,,Bologna,Parma
+D1,2026-08-28,20:30,Bayern Munich,Stuttgart
+D1,2026-08-29,15:30,RB Leipzig,M'gladbach
+D1,2026-08-29,15:30,Mainz,Paderborn
+D1,2026-08-29,15:30,Union Berlin,Ein Frankfurt
+D1,2026-08-29,15:30,Elversberg,Leverkusen
+D1,2026-08-29,15:30,FC Koln,Hoffenheim
+D1,2026-08-29,18:30,Dortmund,Hamburg
+D1,2026-08-30,15:30,Freiburg,Werder Bremen
+D1,2026-08-30,17:30,Augsburg,Schalke 04
+D1,2026-09-04,20:30,Stuttgart,FC Koln
+D1,2026-09-05,15:30,Werder Bremen,RB Leipzig
+D1,2026-09-05,15:30,Hoffenheim,Dortmund
+D1,2026-09-05,15:30,Leverkusen,Union Berlin
+D1,2026-09-05,15:30,M'gladbach,Elversberg
+D1,2026-09-05,15:30,Paderborn,Freiburg
+D1,2026-09-05,18:30,Schalke 04,Bayern Munich
+D1,2026-09-06,15:30,Hamburg,Mainz
+D1,2026-09-06,17:30,Ein Frankfurt,Augsburg
+D1,2026-09-11,20:30,Union Berlin,Schalke 04
+D1,2026-09-12,15:30,Hoffenheim,Stuttgart
+D1,2026-09-12,15:30,Dortmund,Paderborn
+D1,2026-09-12,15:30,Augsburg,Leverkusen
+D1,2026-09-12,15:30,Mainz,Ein Frankfurt
+D1,2026-09-12,15:30,Freiburg,M'gladbach
+D1,2026-09-12,18:30,FC Koln,Werder Bremen
+D1,2026-09-13,15:30,RB Leipzig,Hamburg
+D1,2026-09-13,17:30,Elversberg,Bayern Munich
+D1,2026-09-18,20:30,Bayern Munich,Union Berlin
+D1,2026-09-19,15:30,Hamburg,FC Koln
+D1,2026-09-19,15:30,M'gladbach,Mainz
+D1,2026-09-19,15:30,Werder Bremen,Augsburg
+D1,2026-09-19,15:30,Ein Frankfurt,Freiburg
+D1,2026-09-19,18:30,Stuttgart,Dortmund
+D1,2026-09-20,15:30,Leverkusen,RB Leipzig
+D1,2026-09-20,17:30,Schalke 04,Elversberg
+D1,2026-09-20,19:30,Paderborn,Hoffenheim
+D1,2026-10-09,20:30,Dortmund,Werder Bremen
+D1,2026-10-10,15:30,Mainz,Leverkusen
+D1,2026-10-10,15:30,Paderborn,Stuttgart
+D1,2026-10-10,15:30,Union Berlin,Elversberg
+D1,2026-10-10,15:30,Hoffenheim,Hamburg
+D1,2026-10-10,15:30,Augsburg,Bayern Munich
+D1,2026-10-10,18:30,RB Leipzig,Ein Frankfurt
+D1,2026-10-11,15:30,FC Koln,M'gladbach
+D1,2026-10-11,17:30,Freiburg,Schalke 04
+D1,2026-10-16,20:30,Ein Frankfurt,FC Koln
+D1,2026-10-17,15:30,Union Berlin,Dortmund
+D1,2026-10-17,15:30,Hamburg,Stuttgart
+D1,2026-10-17,15:30,Werder Bremen,Paderborn
+D1,2026-10-17,15:30,Elversberg,Augsburg
+D1,2026-10-17,15:30,Schalke 04,Mainz
+D1,2026-10-17,18:30,Bayern Munich,RB Leipzig
+D1,2026-10-18,15:30,Leverkusen,Freiburg
+D1,2026-10-18,17:30,M'gladbach,Hoffenheim
+D1,2026-10-23,20:30,Stuttgart,M'gladbach
+D1,2026-10-24,15:30,Mainz,Werder Bremen
+D1,2026-10-24,15:30,FC Koln,Schalke 04
+D1,2026-10-24,15:30,RB Leipzig,Elversberg
+D1,2026-10-24,15:30,Paderborn,Hamburg
+D1,2026-10-24,15:30,Augsburg,Union Berlin
+D1,2026-10-24,18:30,Dortmund,Ein Frankfurt
+D1,2026-10-25,15:30,Hoffenheim,Leverkusen
+D1,2026-10-25,17:30,Freiburg,Bayern Munich
+D1,2026-10-30,20:30,Elversberg,Mainz
+D1,2026-10-31,15:30,M'gladbach,Paderborn
+D1,2026-10-31,15:30,Schalke 04,RB Leipzig
+D1,2026-10-31,15:30,Augsburg,Freiburg
+D1,2026-10-31,15:30,Werder Bremen,Hoffenheim
+D1,2026-10-31,15:30,Leverkusen,Stuttgart
+D1,2026-10-31,18:30,Bayern Munich,Dortmund
+D1,2026-11-01,15:30,Union Berlin,FC Koln
+D1,2026-11-01,17:30,Ein Frankfurt,Hamburg
+D1,2026-11-06,20:30,Hamburg,M'gladbach
+D1,2026-11-07,15:30,RB Leipzig,Augsburg
+D1,2026-11-07,15:30,Dortmund,Elversberg
+D1,2026-11-07,15:30,Mainz,Bayern Munich
+D1,2026-11-07,15:30,Paderborn,Ein Frankfurt
+D1,2026-11-07,18:30,Stuttgart,Werder Bremen
+D1,2026-11-08,15:30,FC Koln,Leverkusen
+D1,2026-11-08,17:30,Freiburg,Union Berlin
+D1,2026-11-08,19:30,Hoffenheim,Schalke 04
+D1,2026-11-20,20:30,Bayern Munich,FC Koln
+D1,2026-11-21,15:30,Leverkusen,Paderborn
+D1,2026-11-21,15:30,Union Berlin,RB Leipzig
+D1,2026-11-21,15:30,Elversberg,Freiburg
+D1,2026-11-21,15:30,M'gladbach,Dortmund
+D1,2026-11-21,15:30,Ein Frankfurt,Hoffenheim
+D1,2026-11-21,18:30,Schalke 04,Stuttgart
+D1,2026-11-22,15:30,Augsburg,Mainz
+D1,2026-11-22,17:30,Werder Bremen,Hamburg
+D1,2026-11-27,20:30,Werder Bremen,M'gladbach
+D1,2026-11-28,15:30,FC Koln,Elversberg
+D1,2026-11-28,15:30,Mainz,Union Berlin
+D1,2026-11-28,15:30,Paderborn,Schalke 04
+D1,2026-11-28,15:30,Hamburg,Bayern Munich
+D1,2026-11-28,18:30,Stuttgart,Ein Frankfurt
+D1,2026-11-29,15:30,Freiburg,RB Leipzig
+D1,2026-11-29,17:30,Hoffenheim,Augsburg
+D1,2026-11-29,19:30,Dortmund,Leverkusen
+D1,2026-12-05,,Union Berlin,Hamburg
+D1,2026-12-05,,Schalke 04,Dortmund
+D1,2026-12-05,,Leverkusen,M'gladbach
+D1,2026-12-05,,Ein Frankfurt,Werder Bremen
+D1,2026-12-05,,RB Leipzig,Mainz
+D1,2026-12-05,,Elversberg,Stuttgart
+D1,2026-12-05,,Freiburg,Hoffenheim
+D1,2026-12-05,,Bayern Munich,Paderborn
+D1,2026-12-05,,Augsburg,FC Koln
+D1,2026-12-12,,Paderborn,Elversberg
+D1,2026-12-12,,Werder Bremen,Leverkusen
+D1,2026-12-12,,Stuttgart,Union Berlin
+D1,2026-12-12,,Dortmund,Augsburg
+D1,2026-12-12,,Hamburg,Schalke 04
+D1,2026-12-12,,Mainz,Freiburg
+D1,2026-12-12,,FC Koln,RB Leipzig
+D1,2026-12-12,,Hoffenheim,Bayern Munich
+D1,2026-12-12,,M'gladbach,Ein Frankfurt
+D1,2026-12-19,,Schalke 04,M'gladbach
+D1,2026-12-19,,Bayern Munich,Werder Bremen
+D1,2026-12-19,,Elversberg,Hamburg
+D1,2026-12-19,,Leverkusen,Ein Frankfurt
+D1,2026-12-19,,Freiburg,Stuttgart
+D1,2026-12-19,,RB Leipzig,Dortmund
+D1,2026-12-19,,Mainz,FC Koln
+D1,2026-12-19,,Union Berlin,Hoffenheim
+D1,2026-12-19,,Augsburg,Paderborn
+D1,2027-01-09,,Stuttgart,Augsburg
+D1,2027-01-09,,Hamburg,Leverkusen
+D1,2027-01-09,,FC Koln,Freiburg
+D1,2027-01-09,,Ein Frankfurt,Schalke 04
+D1,2027-01-09,,Hoffenheim,Elversberg
+D1,2027-01-09,,M'gladbach,Bayern Munich
+D1,2027-01-09,,Dortmund,Mainz
+D1,2027-01-09,,Werder Bremen,Union Berlin
+D1,2027-01-09,,Paderborn,RB Leipzig
+D1,2027-01-13,,Mainz,Hoffenheim
+D1,2027-01-13,,Freiburg,Hamburg
+D1,2027-01-13,,Schalke 04,Werder Bremen
+D1,2027-01-13,,RB Leipzig,Stuttgart
+D1,2027-01-13,,Union Berlin,Paderborn
+D1,2027-01-13,,Bayern Munich,Leverkusen
+D1,2027-01-13,,Augsburg,M'gladbach
+D1,2027-01-13,,Elversberg,Ein Frankfurt
+D1,2027-01-13,,FC Koln,Dortmund
+D1,2027-01-16,,Werder Bremen,Elversberg
+D1,2027-01-16,,Ein Frankfurt,Bayern Munich
+D1,2027-01-16,,Paderborn,FC Koln
+D1,2027-01-16,,Hoffenheim,RB Leipzig
+D1,2027-01-16,,Leverkusen,Schalke 04
+D1,2027-01-16,,Stuttgart,Mainz
+D1,2027-01-16,,Hamburg,Augsburg
+D1,2027-01-16,,M'gladbach,Union Berlin
+D1,2027-01-16,,Dortmund,Freiburg
+D1,2027-01-23,,Werder Bremen,Freiburg
+D1,2027-01-23,,Hamburg,Dortmund
+D1,2027-01-23,,Paderborn,Mainz
+D1,2027-01-23,,Schalke 04,Augsburg
+D1,2027-01-23,,Hoffenheim,FC Koln
+D1,2027-01-23,,Stuttgart,Bayern Munich
+D1,2027-01-23,,M'gladbach,RB Leipzig
+D1,2027-01-23,,Ein Frankfurt,Union Berlin
+D1,2027-01-23,,Leverkusen,Elversberg
+D1,2027-01-30,,Elversberg,M'gladbach
+D1,2027-01-30,,Augsburg,Ein Frankfurt
+D1,2027-01-30,,Mainz,Hamburg
+D1,2027-01-30,,RB Leipzig,Werder Bremen
+D1,2027-01-30,,FC Koln,Stuttgart
+D1,2027-01-30,,Union Berlin,Leverkusen
+D1,2027-01-30,,Freiburg,Paderborn
+D1,2027-01-30,,Dortmund,Hoffenheim
+D1,2027-01-30,,Bayern Munich,Schalke 04
+D1,2027-02-06,,Ein Frankfurt,Mainz
+D1,2027-02-06,,M'gladbach,Freiburg
+D1,2027-02-06,,Schalke 04,Union Berlin
+D1,2027-02-06,,Hamburg,RB Leipzig
+D1,2027-02-06,,Leverkusen,Augsburg
+D1,2027-02-06,,Werder Bremen,FC Koln
+D1,2027-02-06,,Stuttgart,Hoffenheim
+D1,2027-02-06,,Bayern Munich,Elversberg
+D1,2027-02-06,,Paderborn,Dortmund
+D1,2027-02-13,,FC Koln,Hamburg
+D1,2027-02-13,,Mainz,M'gladbach
+D1,2027-02-13,,Union Berlin,Bayern Munich
+D1,2027-02-13,,Elversberg,Schalke 04
+D1,2027-02-13,,Dortmund,Stuttgart
+D1,2027-02-13,,Hoffenheim,Paderborn
+D1,2027-02-13,,Freiburg,Ein Frankfurt
+D1,2027-02-13,,Augsburg,Werder Bremen
+D1,2027-02-13,,RB Leipzig,Leverkusen
+D1,2027-02-20,,Schalke 04,Freiburg
+D1,2027-02-20,,Stuttgart,Paderborn
+D1,2027-02-20,,M'gladbach,FC Koln
+D1,2027-02-20,,Werder Bremen,Dortmund
+D1,2027-02-20,,Hamburg,Hoffenheim
+D1,2027-02-20,,Leverkusen,Mainz
+D1,2027-02-20,,Ein Frankfurt,RB Leipzig
+D1,2027-02-20,,Bayern Munich,Augsburg
+D1,2027-02-20,,Elversberg,Union Berlin
+D1,2027-02-27,,Stuttgart,Hamburg
+D1,2027-02-27,,FC Koln,Ein Frankfurt
+D1,2027-02-27,,Freiburg,Leverkusen
+D1,2027-02-27,,Augsburg,Elversberg
+D1,2027-02-27,,Mainz,Schalke 04
+D1,2027-02-27,,Hoffenheim,M'gladbach
+D1,2027-02-27,,Paderborn,Werder Bremen
+D1,2027-02-27,,RB Leipzig,Bayern Munich
+D1,2027-02-27,,Dortmund,Union Berlin
+D1,2027-03-03,,Ein Frankfurt,Dortmund
+D1,2027-03-03,,Schalke 04,FC Koln
+D1,2027-03-03,,Leverkusen,Hoffenheim
+D1,2027-03-03,,Bayern Munich,Freiburg
+D1,2027-03-03,,Werder Bremen,Mainz
+D1,2027-03-03,,Union Berlin,Augsburg
+D1,2027-03-03,,Elversberg,RB Leipzig
+D1,2027-03-03,,M'gladbach,Stuttgart
+D1,2027-03-03,,Hamburg,Paderborn
+D1,2027-03-06,,Dortmund,Bayern Munich
+D1,2027-03-06,,Freiburg,Augsburg
+D1,2027-03-06,,Mainz,Elversberg
+D1,2027-03-06,,Hamburg,Ein Frankfurt
+D1,2027-03-06,,Stuttgart,Leverkusen
+D1,2027-03-06,,RB Leipzig,Schalke 04
+D1,2027-03-06,,Paderborn,M'gladbach
+D1,2027-03-06,,FC Koln,Union Berlin
+D1,2027-03-06,,Hoffenheim,Werder Bremen
+D1,2027-03-13,,Union Berlin,Freiburg
+D1,2027-03-13,,Elversberg,Dortmund
+D1,2027-03-13,,Ein Frankfurt,Paderborn
+D1,2027-03-13,,Augsburg,RB Leipzig
+D1,2027-03-13,,M'gladbach,Hamburg
+D1,2027-03-13,,Werder Bremen,Stuttgart
+D1,2027-03-13,,Schalke 04,Hoffenheim
+D1,2027-03-13,,Bayern Munich,Mainz
+D1,2027-03-13,,Leverkusen,FC Koln
+D1,2027-03-20,,FC Koln,Bayern Munich
+D1,2027-03-20,,Hoffenheim,Ein Frankfurt
+D1,2027-03-20,,Dortmund,M'gladbach
+D1,2027-03-20,,Mainz,Augsburg
+D1,2027-03-20,,Stuttgart,Schalke 04
+D1,2027-03-20,,RB Leipzig,Union Berlin
+D1,2027-03-20,,Freiburg,Elversberg
+D1,2027-03-20,,Hamburg,Werder Bremen
+D1,2027-03-20,,Paderborn,Leverkusen
+D1,2027-04-03,,RB Leipzig,Freiburg
+D1,2027-04-03,,Elversberg,FC Koln
+D1,2027-04-03,,Bayern Munich,Hamburg
+D1,2027-04-03,,Augsburg,Hoffenheim
+D1,2027-04-03,,M'gladbach,Werder Bremen
+D1,2027-04-03,,Ein Frankfurt,Stuttgart
+D1,2027-04-03,,Union Berlin,Mainz
+D1,2027-04-03,,Leverkusen,Dortmund
+D1,2027-04-03,,Schalke 04,Paderborn
+D1,2027-04-10,,Stuttgart,Elversberg
+D1,2027-04-10,,Paderborn,Bayern Munich
+D1,2027-04-10,,Hoffenheim,Freiburg
+D1,2027-04-10,,Mainz,RB Leipzig
+D1,2027-04-10,,Werder Bremen,Ein Frankfurt
+D1,2027-04-10,,Dortmund,Schalke 04
+D1,2027-04-10,,Hamburg,Union Berlin
+D1,2027-04-10,,M'gladbach,Leverkusen
+D1,2027-04-10,,FC Koln,Augsburg
+D1,2027-04-17,,Leverkusen,Werder Bremen
+D1,2027-04-17,,Ein Frankfurt,M'gladbach
+D1,2027-04-17,,Union Berlin,Stuttgart
+D1,2027-04-17,,Bayern Munich,Hoffenheim
+D1,2027-04-17,,Schalke 04,Hamburg
+D1,2027-04-17,,Elversberg,Paderborn
+D1,2027-04-17,,Augsburg,Dortmund
+D1,2027-04-17,,Freiburg,Mainz
+D1,2027-04-17,,RB Leipzig,FC Koln
+D1,2027-04-24,,Werder Bremen,Bayern Munich
+D1,2027-04-24,,FC Koln,Mainz
+D1,2027-04-24,,Hamburg,Elversberg
+D1,2027-04-24,,Dortmund,RB Leipzig
+D1,2027-04-24,,Hoffenheim,Union Berlin
+D1,2027-04-24,,Paderborn,Augsburg
+D1,2027-04-24,,Stuttgart,Freiburg
+D1,2027-04-24,,M'gladbach,Schalke 04
+D1,2027-04-24,,Ein Frankfurt,Leverkusen
+D1,2027-05-08,,Schalke 04,Ein Frankfurt
+D1,2027-05-08,,RB Leipzig,Paderborn
+D1,2027-05-08,,Freiburg,FC Koln
+D1,2027-05-08,,Mainz,Dortmund
+D1,2027-05-08,,Augsburg,Stuttgart
+D1,2027-05-08,,Union Berlin,Werder Bremen
+D1,2027-05-08,,Elversberg,Hoffenheim
+D1,2027-05-08,,Leverkusen,Hamburg
+D1,2027-05-08,,Bayern Munich,M'gladbach
+D1,2027-05-15,,Ein Frankfurt,Elversberg
+D1,2027-05-15,,Paderborn,Union Berlin
+D1,2027-05-15,,Stuttgart,RB Leipzig
+D1,2027-05-15,,Dortmund,FC Koln
+D1,2027-05-15,,Hamburg,Freiburg
+D1,2027-05-15,,Leverkusen,Bayern Munich
+D1,2027-05-15,,Werder Bremen,Schalke 04
+D1,2027-05-15,,M'gladbach,Augsburg
+D1,2027-05-15,,Hoffenheim,Mainz
+D1,2027-05-22,15:30,RB Leipzig,Hoffenheim
+D1,2027-05-22,15:30,Union Berlin,M'gladbach
+D1,2027-05-22,15:30,Mainz,Stuttgart
+D1,2027-05-22,15:30,Schalke 04,Leverkusen
+D1,2027-05-22,15:30,Elversberg,Werder Bremen
+D1,2027-05-22,15:30,Bayern Munich,Ein Frankfurt
+D1,2027-05-22,15:30,Augsburg,Hamburg
+D1,2027-05-22,15:30,Freiburg,Dortmund
+D1,2027-05-22,15:30,FC Koln,Paderborn
+F1,2026-08-21,20:45,Marseille,Strasbourg
+F1,2026-08-22,17:15,Lens,Auxerre
+F1,2026-08-22,20:45,Le Mans,Brest
+F1,2026-08-22,20:45,Troyes,Paris FC
+F1,2026-08-22,20:45,Nice,Lorient
+F1,2026-08-22,20:45,Toulouse,Lyon
+F1,2026-08-23,15:00,Angers,Lille
+F1,2026-08-23,17:15,Le Havre,Monaco
+F1,2026-08-23,20:45,Rennes,Paris SG
+F1,2026-08-28,20:45,Lille,Paris SG
+F1,2026-08-29,17:15,Strasbourg,Lens
+F1,2026-08-29,20:45,Lorient,Troyes
+F1,2026-08-29,20:45,Lyon,Le Havre
+F1,2026-08-29,20:45,Auxerre,Angers
+F1,2026-08-29,20:45,Brest,Toulouse
+F1,2026-08-30,15:00,Paris FC,Nice
+F1,2026-08-30,17:15,Rennes,Le Mans
+F1,2026-08-30,20:45,Monaco,Marseille
+F1,2026-09-03,20:45,Toulouse,Lille
+F1,2026-09-04,19:00,Lyon,Auxerre
+F1,2026-09-04,21:05,Paris SG,Monaco
+F1,2026-09-05,17:15,Lens,Lorient
+F1,2026-09-05,20:45,Le Havre,Brest
+F1,2026-09-05,20:45,Nice,Le Mans
+F1,2026-09-06,15:00,Troyes,Strasbourg
+F1,2026-09-06,17:15,Angers,Rennes
+F1,2026-09-06,20:45,Marseille,Paris FC
+F1,2026-09-11,20:45,Rennes,Marseille
+F1,2026-09-12,17:15,Strasbourg,Monaco
+F1,2026-09-12,20:45,Lorient,Toulouse
+F1,2026-09-12,20:45,Auxerre,Nice
+F1,2026-09-12,20:45,Le Havre,Angers
+F1,2026-09-12,20:45,Paris FC,Lyon
+F1,2026-09-13,15:00,Lille,Troyes
+F1,2026-09-13,17:15,Le Mans,Lens
+F1,2026-09-13,20:45,Brest,Paris SG
+F1,2026-09-18,20:45,Monaco,Lens
+F1,2026-09-19,17:15,Paris FC,Strasbourg
+F1,2026-09-19,20:45,Le Mans,Lorient
+F1,2026-09-19,20:45,Toulouse,Le Havre
+F1,2026-09-19,20:45,Angers,Troyes
+F1,2026-09-19,20:45,Lyon,Rennes
+F1,2026-09-20,15:00,Auxerre,Brest
+F1,2026-09-20,17:15,Nice,Lille
+F1,2026-09-20,20:45,Marseille,Paris SG
+F1,2026-10-09,20:45,Lens,Lyon
+F1,2026-10-10,17:15,Lille,Le Havre
+F1,2026-10-10,20:45,Brest,Angers
+F1,2026-10-10,20:45,Lorient,Paris FC
+F1,2026-10-10,20:45,Paris SG,Le Mans
+F1,2026-10-10,20:45,Monaco,Toulouse
+F1,2026-10-11,15:00,Nice,Strasbourg
+F1,2026-10-11,17:15,Rennes,Auxerre
+F1,2026-10-11,20:45,Troyes,Marseille
+F1,2026-10-16,20:45,Le Mans,Toulouse
+F1,2026-10-17,17:15,Strasbourg,Paris SG
+F1,2026-10-17,20:45,Troyes,Lens
+F1,2026-10-17,20:45,Lille,Brest
+F1,2026-10-18,15:00,Angers,Marseille
+F1,2026-10-18,17:15,Lorient,Monaco
+F1,2026-10-18,17:15,Paris FC,Rennes
+F1,2026-10-18,17:15,Le Havre,Auxerre
+F1,2026-10-18,20:45,Lyon,Nice
+F1,2026-10-23,20:45,Brest,Nice
+F1,2026-10-24,17:15,Toulouse,Troyes
+F1,2026-10-24,20:45,Lens,Paris FC
+F1,2026-10-25,15:00,Monaco,Lille
+F1,2026-10-25,17:15,Marseille,Le Havre
+F1,2026-10-25,17:15,Rennes,Strasbourg
+F1,2026-10-25,17:15,Angers,Lorient
+F1,2026-10-25,17:15,Auxerre,Le Mans
+F1,2026-10-25,20:45,Paris SG,Lyon
+F1,2026-10-30,19:00,Le Havre,Paris SG
+F1,2026-10-30,21:05,Lille,Lens
+F1,2026-10-31,17:15,Nice,Rennes
+F1,2026-10-31,20:45,Lyon,Angers
+F1,2026-10-31,20:45,Lorient,Brest
+F1,2026-10-31,20:45,Troyes,Le Mans
+F1,2026-11-01,15:00,Strasbourg,Auxerre
+F1,2026-11-01,17:15,Paris FC,Monaco
+F1,2026-11-01,20:45,Marseille,Toulouse
+F1,2026-11-06,20:45,Toulouse,Strasbourg
+F1,2026-11-07,17:15,Auxerre,Paris FC
+F1,2026-11-07,20:45,Paris SG,Troyes
+F1,2026-11-08,15:00,Rennes,Lille
+F1,2026-11-08,17:15,Le Mans,Monaco
+F1,2026-11-08,17:15,Brest,Lyon
+F1,2026-11-08,17:15,Le Havre,Lorient
+F1,2026-11-08,17:15,Angers,Nice
+F1,2026-11-08,20:45,Lens,Marseille
+F1,2026-11-20,20:45,Troyes,Le Havre
+F1,2026-11-21,17:15,Nice,Paris SG
+F1,2026-11-21,20:45,Monaco,Auxerre
+F1,2026-11-21,20:45,Lens,Toulouse
+F1,2026-11-21,20:45,Lille,Lyon
+F1,2026-11-21,20:45,Strasbourg,Brest
+F1,2026-11-22,15:00,Paris FC,Angers
+F1,2026-11-22,17:15,Lorient,Rennes
+F1,2026-11-22,20:45,Marseille,Le Mans
+F1,2026-11-27,20:45,Brest,Paris FC
+F1,2026-11-28,17:15,Angers,Lens
+F1,2026-11-28,20:45,Le Mans,Lille
+F1,2026-11-28,20:45,Nice,Troyes
+F1,2026-11-28,20:45,Le Havre,Strasbourg
+F1,2026-11-28,20:45,Paris SG,Lorient
+F1,2026-11-29,15:00,Auxerre,Marseille
+F1,2026-11-29,17:15,Toulouse,Rennes
+F1,2026-11-29,20:45,Lyon,Monaco
+F1,2026-12-05,,Troyes,Lyon
+F1,2026-12-05,,Monaco,Angers
+F1,2026-12-05,,Lens,Le Havre
+F1,2026-12-05,,Lille,Auxerre
+F1,2026-12-05,,Marseille,Nice
+F1,2026-12-05,,Rennes,Brest
+F1,2026-12-05,,Toulouse,Paris SG
+F1,2026-12-05,,Strasbourg,Lorient
+F1,2026-12-05,,Paris FC,Le Mans
+F1,2026-12-12,,Nice,Lens
+F1,2026-12-12,,Paris SG,Paris FC
+F1,2026-12-12,,Angers,Strasbourg
+F1,2026-12-12,,Brest,Troyes
+F1,2026-12-12,,Le Havre,Le Mans
+F1,2026-12-12,,Rennes,Monaco
+F1,2026-12-12,,Lorient,Lille
+F1,2026-12-12,,Auxerre,Toulouse
+F1,2026-12-13,20:45,Lyon,Marseille
+F1,2027-01-02,,Le Mans,Lyon
+F1,2027-01-02,,Brest,Marseille
+F1,2027-01-02,,Troyes,Rennes
+F1,2027-01-02,,Toulouse,Angers
+F1,2027-01-02,,Monaco,Nice
+F1,2027-01-02,,Paris FC,Le Havre
+F1,2027-01-02,,Lorient,Auxerre
+F1,2027-01-02,,Lille,Strasbourg
+F1,2027-01-03,20:45,Lens,Paris SG
+F1,2027-01-16,,Marseille,Lille
+F1,2027-01-16,,Lyon,Lorient
+F1,2027-01-16,,Paris FC,Toulouse
+F1,2027-01-16,,Rennes,Lens
+F1,2027-01-16,,Nice,Le Havre
+F1,2027-01-16,,Auxerre,Troyes
+F1,2027-01-16,,Strasbourg,Le Mans
+F1,2027-01-16,,Monaco,Brest
+F1,2027-01-16,,Angers,Paris SG
+F1,2027-01-23,,Le Havre,Rennes
+F1,2027-01-23,,Strasbourg,Lyon
+F1,2027-01-23,,Lille,Paris FC
+F1,2027-01-23,,Lens,Brest
+F1,2027-01-23,,Paris SG,Auxerre
+F1,2027-01-23,,Troyes,Monaco
+F1,2027-01-23,,Lorient,Marseille
+F1,2027-01-23,,Le Mans,Angers
+F1,2027-01-23,,Toulouse,Nice
+F1,2027-01-30,,Paris FC,Auxerre
+F1,2027-01-30,,Lyon,Lille
+F1,2027-01-30,,Rennes,Lorient
+F1,2027-01-30,,Le Mans,Nice
+F1,2027-01-30,,Marseille,Troyes
+F1,2027-01-30,,Angers,Le Havre
+F1,2027-01-30,,Brest,Strasbourg
+F1,2027-01-30,,Monaco,Paris SG
+F1,2027-01-30,,Toulouse,Lens
+F1,2027-02-06,,Troyes,Lille
+F1,2027-02-06,,Lens,Angers
+F1,2027-02-06,,Le Havre,Toulouse
+F1,2027-02-06,,Lorient,Le Mans
+F1,2027-02-06,,Nice,Brest
+F1,2027-02-06,,Rennes,Lyon
+F1,2027-02-06,,Strasbourg,Paris FC
+F1,2027-02-06,,Auxerre,Monaco
+F1,2027-02-07,20:45,Paris SG,Marseille
+F1,2027-02-13,,Brest,Rennes
+F1,2027-02-13,,Paris FC,Troyes
+F1,2027-02-13,,Le Mans,Paris SG
+F1,2027-02-13,,Lorient,Le Havre
+F1,2027-02-13,,Auxerre,Strasbourg
+F1,2027-02-13,,Toulouse,Monaco
+F1,2027-02-13,,Marseille,Angers
+F1,2027-02-13,,Lille,Nice
+F1,2027-02-13,,Lyon,Lens
+F1,2027-02-20,,Angers,Paris FC
+F1,2027-02-20,,Rennes,Toulouse
+F1,2027-02-20,,Paris SG,Brest
+F1,2027-02-20,,Strasbourg,Marseille
+F1,2027-02-20,,Nice,Auxerre
+F1,2027-02-20,,Le Havre,Lyon
+F1,2027-02-20,,Monaco,Le Mans
+F1,2027-02-20,,Lille,Lorient
+F1,2027-02-20,,Lens,Troyes
+F1,2027-02-27,,Strasbourg,Le Havre
+F1,2027-02-27,,Auxerre,Lille
+F1,2027-02-27,,Troyes,Nice
+F1,2027-02-27,,Brest,Monaco
+F1,2027-02-27,,Lorient,Angers
+F1,2027-02-27,,Marseille,Rennes
+F1,2027-02-27,,Lyon,Toulouse
+F1,2027-02-27,,Le Mans,Paris FC
+F1,2027-02-28,20:45,Paris SG,Lens
+F1,2027-03-06,,Le Havre,Nice
+F1,2027-03-06,,Paris SG,Rennes
+F1,2027-03-06,,Lens,Strasbourg
+F1,2027-03-06,,Toulouse,Le Mans
+F1,2027-03-06,,Troyes,Lorient
+F1,2027-03-06,,Angers,Auxerre
+F1,2027-03-06,,Monaco,Lyon
+F1,2027-03-06,,Paris FC,Brest
+F1,2027-03-06,,Lille,Marseille
+F1,2027-03-13,,Nice,Toulouse
+F1,2027-03-13,,Paris FC,Lorient
+F1,2027-03-13,,Strasbourg,Angers
+F1,2027-03-13,,Le Mans,Rennes
+F1,2027-03-13,,Brest,Lille
+F1,2027-03-13,,Le Havre,Lens
+F1,2027-03-13,,Marseille,Monaco
+F1,2027-03-13,,Auxerre,Paris SG
+F1,2027-03-13,,Lyon,Troyes
+F1,2027-03-20,,Angers,Le Mans
+F1,2027-03-20,,Toulouse,Brest
+F1,2027-03-20,,Troyes,Auxerre
+F1,2027-03-20,,Rennes,Paris FC
+F1,2027-03-20,,Monaco,Le Havre
+F1,2027-03-20,,Paris SG,Strasbourg
+F1,2027-03-20,,Lens,Lille
+F1,2027-03-20,,Lorient,Nice
+F1,2027-03-21,20:45,Marseille,Lyon
+F1,2027-04-03,,Le Havre,Troyes
+F1,2027-04-03,,Angers,Monaco
+F1,2027-04-03,,Le Mans,Marseille
+F1,2027-04-03,,Auxerre,Lens
+F1,2027-04-03,,Lille,Rennes
+F1,2027-04-03,,Brest,Lorient
+F1,2027-04-03,,Strasbourg,Toulouse
+F1,2027-04-03,,Paris FC,Paris SG
+F1,2027-04-03,,Nice,Lyon
+F1,2027-04-10,,Lorient,Lens
+F1,2027-04-10,,Marseille,Brest
+F1,2027-04-10,,Monaco,Rennes
+F1,2027-04-10,,Troyes,Angers
+F1,2027-04-10,,Paris SG,Le Havre
+F1,2027-04-10,,Lyon,Strasbourg
+F1,2027-04-10,,Le Mans,Auxerre
+F1,2027-04-10,,Lille,Toulouse
+F1,2027-04-10,,Nice,Paris FC
+F1,2027-04-17,,Auxerre,Lorient
+F1,2027-04-17,,Brest,Le Mans
+F1,2027-04-17,,Monaco,Strasbourg
+F1,2027-04-17,,Angers,Lyon
+F1,2027-04-17,,Lens,Nice
+F1,2027-04-17,,Rennes,Troyes
+F1,2027-04-17,,Le Havre,Marseille
+F1,2027-04-17,,Paris SG,Lille
+F1,2027-04-17,,Toulouse,Paris FC
+F1,2027-04-24,,Paris FC,Lens
+F1,2027-04-24,,Marseille,Auxerre
+F1,2027-04-24,,Lille,Monaco
+F1,2027-04-24,,Lorient,Paris SG
+F1,2027-04-24,,Troyes,Toulouse
+F1,2027-04-24,,Nice,Angers
+F1,2027-04-24,,Lyon,Brest
+F1,2027-04-24,,Le Mans,Le Havre
+F1,2027-04-24,,Strasbourg,Rennes
+F1,2027-05-01,,Strasbourg,Lille
+F1,2027-05-01,,Monaco,Lorient
+F1,2027-05-01,,Troyes,Brest
+F1,2027-05-01,,Lens,Le Mans
+F1,2027-05-01,,Paris SG,Angers
+F1,2027-05-01,,Le Havre,Paris FC
+F1,2027-05-01,,Auxerre,Lyon
+F1,2027-05-01,,Rennes,Nice
+F1,2027-05-01,,Toulouse,Marseille
+F1,2027-05-08,,Paris FC,Lille
+F1,2027-05-08,,Lorient,Strasbourg
+F1,2027-05-08,,Brest,Auxerre
+F1,2027-05-08,,Le Mans,Troyes
+F1,2027-05-08,,Rennes,Le Havre
+F1,2027-05-08,,Lens,Monaco
+F1,2027-05-08,,Angers,Toulouse
+F1,2027-05-08,,Nice,Marseille
+F1,2027-05-09,20:45,Lyon,Paris SG
+F1,2027-05-16,,Monaco,Paris FC
+F1,2027-05-16,,Lyon,Le Mans
+F1,2027-05-16,,Paris SG,Nice
+F1,2027-05-16,,Toulouse,Lorient
+F1,2027-05-16,,Brest,Le Havre
+F1,2027-05-16,,Marseille,Lens
+F1,2027-05-16,,Lille,Angers
+F1,2027-05-16,,Auxerre,Rennes
+F1,2027-05-16,,Strasbourg,Troyes
+F1,2027-05-22,,Nice,Monaco
+F1,2027-05-22,,Angers,Brest
+F1,2027-05-22,,Lorient,Lyon
+F1,2027-05-22,,Troyes,Paris SG
+F1,2027-05-22,,Le Mans,Strasbourg
+F1,2027-05-22,,Toulouse,Auxerre
+F1,2027-05-22,,Le Havre,Lille
+F1,2027-05-22,,Paris FC,Marseille
+F1,2027-05-22,,Lens,Rennes
+F1,2027-05-29,,Monaco,Troyes
+F1,2027-05-29,,Paris SG,Toulouse
+F1,2027-05-29,,Lille,Le Mans
+F1,2027-05-29,,Brest,Lens
+F1,2027-05-29,,Marseille,Lorient
+F1,2027-05-29,,Rennes,Angers
+F1,2027-05-29,,Lyon,Paris FC
+F1,2027-05-29,,Auxerre,Le Havre
+F1,2027-05-29,,Strasbourg,Nice
+SP1,2026-08-15,19:30,Alaves,Getafe
+SP1,2026-08-15,21:30,Sevilla,Vallecano
+SP1,2026-08-16,17:00,Santander,Villarreal
+SP1,2026-08-16,19:00,Espanol,Levante
+SP1,2026-08-17,21:00,La Coruna,Elche
+SP1,2026-08-19,21:00,Ath Madrid,Malaga
+SP1,2026-08-20,21:00,Vallecano,Alaves
+SP1,2026-08-21,21:00,Betis,Sociedad
+SP1,2026-08-22,17:00,Ath Bilbao,Sevilla
+SP1,2026-08-22,19:30,Valencia,Celta
+SP1,2026-08-22,21:30,Espanol,Real Madrid
+SP1,2026-08-23,17:00,Ath Madrid,Villarreal
+SP1,2026-08-23,19:30,Getafe,Santander
+SP1,2026-08-23,21:30,Elche,Barcelona
+SP1,2026-08-24,19:30,Osasuna,Levante
+SP1,2026-08-24,21:30,Malaga,La Coruna
+SP1,2026-08-25,21:00,Valencia,Betis
+SP1,2026-08-26,21:00,Real Madrid,Sociedad
+SP1,2026-08-27,20:30,Celta,Osasuna
+SP1,2026-08-27,21:00,Barcelona,Ath Bilbao
+SP1,2026-08-28,19:00,Santander,Elche
+SP1,2026-08-28,21:30,Alaves,Villarreal
+SP1,2026-08-29,17:00,Levante,Betis
+SP1,2026-08-29,19:00,Sociedad,Espanol
+SP1,2026-08-29,21:30,Sevilla,Ath Madrid
+SP1,2026-08-30,17:00,Real Madrid,Malaga
+SP1,2026-08-30,19:30,La Coruna,Valencia
+SP1,2026-08-30,21:30,Celta,Ath Bilbao
+SP1,2026-08-31,19:30,Osasuna,Getafe
+SP1,2026-08-31,21:30,Barcelona,Vallecano
+SP1,2026-09-03,21:00,Sociedad,Celta
+SP1,2026-09-04,21:00,Betis,Real Madrid
+SP1,2026-09-05,16:15,Ath Bilbao,Ath Madrid
+SP1,2026-09-05,18:30,Vallecano,Santander
+SP1,2026-09-05,21:00,Villarreal,La Coruna
+SP1,2026-09-06,16:15,Valencia,Barcelona
+SP1,2026-09-06,18:30,Alaves,Osasuna
+SP1,2026-09-06,18:30,Malaga,Levante
+SP1,2026-09-06,21:00,Espanol,Sevilla
+SP1,2026-09-07,19:00,Getafe,Celta
+SP1,2026-09-07,21:30,Elche,Sociedad
+SP1,2026-09-11,21:00,Sevilla,Valencia
+SP1,2026-09-12,14:00,Santander,Alaves
+SP1,2026-09-12,16:15,Osasuna,Espanol
+SP1,2026-09-12,18:30,Ath Bilbao,Elche
+SP1,2026-09-12,21:00,Real Madrid,Vallecano
+SP1,2026-09-13,14:00,Celta,Malaga
+SP1,2026-09-13,16:15,Levante,Barcelona
+SP1,2026-09-13,18:30,Getafe,La Coruna
+SP1,2026-09-13,21:00,Sociedad,Ath Madrid
+SP1,2026-09-14,21:00,Villarreal,Betis
+SP1,2026-09-15,19:00,Vallecano,Espanol
+SP1,2026-09-15,20:00,Alaves,Valencia
+SP1,2026-09-15,21:30,Elche,Real Madrid
+SP1,2026-09-16,19:00,La Coruna,Sevilla
+SP1,2026-09-16,19:00,Ath Madrid,Osasuna
+SP1,2026-09-16,21:30,Barcelona,Santander
+SP1,2026-09-17,19:00,Betis,Getafe
+SP1,2026-09-17,21:30,Malaga,Villarreal
+SP1,2026-09-18,21:00,Espanol,Elche
+SP1,2026-09-19,14:00,Osasuna,Vallecano
+SP1,2026-09-19,16:15,Ath Bilbao,Alaves
+SP1,2026-09-19,18:30,Celta,Santander
+SP1,2026-09-19,21:00,Sevilla,Barcelona
+SP1,2026-09-20,14:00,Getafe,Malaga
+SP1,2026-09-20,16:15,Ath Madrid,Real Madrid
+SP1,2026-09-20,18:30,La Coruna,Betis
+SP1,2026-09-20,18:30,Villarreal,Levante
+SP1,2026-09-20,21:00,Valencia,Sociedad
+SP1,2026-10-09,21:00,Malaga,Espanol
+SP1,2026-10-10,14:00,Vallecano,Ath Bilbao
+SP1,2026-10-10,16:15,Alaves,Ath Madrid
+SP1,2026-10-10,18:30,Barcelona,Getafe
+SP1,2026-10-10,21:00,Real Madrid,Villarreal
+SP1,2026-10-11,14:00,Elche,Celta
+SP1,2026-10-11,16:15,Sociedad,La Coruna
+SP1,2026-10-11,18:30,Betis,Osasuna
+SP1,2026-10-11,21:00,Santander,Valencia
+SP1,2026-10-12,21:00,Levante,Sevilla
+SP1,2026-10-16,21:00,La Coruna,Levante
+SP1,2026-10-17,14:00,Espanol,Ath Madrid
+SP1,2026-10-17,16:15,Villarreal,Elche
+SP1,2026-10-17,18:30,Betis,Barcelona
+SP1,2026-10-17,21:00,Valencia,Ath Bilbao
+SP1,2026-10-18,14:00,Osasuna,Santander
+SP1,2026-10-18,16:15,Celta,Alaves
+SP1,2026-10-18,18:30,Malaga,Sociedad
+SP1,2026-10-18,21:00,Real Madrid,Sevilla
+SP1,2026-10-19,21:00,Getafe,Vallecano
+SP1,2026-10-21,20:00,Levante,Ath Bilbao
+SP1,2026-10-25,,Vallecano,Elche
+SP1,2026-10-25,,Alaves,Malaga
+SP1,2026-10-25,,Ath Bilbao,Getafe
+SP1,2026-10-25,,Sevilla,Osasuna
+SP1,2026-10-25,,Valencia,Villarreal
+SP1,2026-10-25,,Barcelona,Real Madrid
+SP1,2026-10-25,,Ath Madrid,La Coruna
+SP1,2026-10-25,,Celta,Betis
+SP1,2026-10-25,,Sociedad,Levante
+SP1,2026-10-25,,Santander,Espanol
+SP1,2026-11-01,,Betis,Malaga
+SP1,2026-11-01,,Villarreal,Espanol
+SP1,2026-11-01,,Elche,Valencia
+SP1,2026-11-01,,Ath Bilbao,Sociedad
+SP1,2026-11-01,,Levante,Ath Madrid
+SP1,2026-11-01,,La Coruna,Osasuna
+SP1,2026-11-01,,Barcelona,Alaves
+SP1,2026-11-01,,Getafe,Sevilla
+SP1,2026-11-01,,Santander,Real Madrid
+SP1,2026-11-01,,Vallecano,Celta
+SP1,2026-11-08,,Elche,Betis
+SP1,2026-11-08,,Osasuna,Ath Bilbao
+SP1,2026-11-08,,Sevilla,Alaves
+SP1,2026-11-08,,Valencia,Real Madrid
+SP1,2026-11-08,,Celta,Levante
+SP1,2026-11-08,,Sociedad,Vallecano
+SP1,2026-11-08,,Malaga,Santander
+SP1,2026-11-08,,Espanol,La Coruna
+SP1,2026-11-08,,Ath Madrid,Barcelona
+SP1,2026-11-08,,Villarreal,Getafe
+SP1,2026-11-22,,Ath Bilbao,Espanol
+SP1,2026-11-22,,Barcelona,Villarreal
+SP1,2026-11-22,,Santander,Sociedad
+SP1,2026-11-22,,Vallecano,Valencia
+SP1,2026-11-22,,Osasuna,Malaga
+SP1,2026-11-22,,Getafe,Ath Madrid
+SP1,2026-11-22,,Real Madrid,Celta
+SP1,2026-11-22,,Alaves,La Coruna
+SP1,2026-11-22,,Sevilla,Betis
+SP1,2026-11-22,,Levante,Elche
+SP1,2026-11-29,,Celta,Villarreal
+SP1,2026-11-29,,Elche,Ath Madrid
+SP1,2026-11-29,,Betis,Vallecano
+SP1,2026-11-29,,Valencia,Osasuna
+SP1,2026-11-29,,Real Madrid,Alaves
+SP1,2026-11-29,,Espanol,Getafe
+SP1,2026-11-29,,Sociedad,Sevilla
+SP1,2026-11-29,,Levante,Santander
+SP1,2026-11-29,,La Coruna,Barcelona
+SP1,2026-11-29,,Malaga,Ath Bilbao
+SP1,2026-12-06,,Osasuna,Elche
+SP1,2026-12-06,,Sevilla,Malaga
+SP1,2026-12-06,,Alaves,Espanol
+SP1,2026-12-06,,Ath Madrid,Betis
+SP1,2026-12-06,,Santander,La Coruna
+SP1,2026-12-06,,Barcelona,Celta
+SP1,2026-12-06,,Getafe,Valencia
+SP1,2026-12-06,,Ath Bilbao,Real Madrid
+SP1,2026-12-06,,Villarreal,Sociedad
+SP1,2026-12-06,,Vallecano,Levante
+SP1,2026-12-13,,Espanol,Celta
+SP1,2026-12-13,,Malaga,Barcelona
+SP1,2026-12-13,,Real Madrid,Osasuna
+SP1,2026-12-13,,La Coruna,Ath Bilbao
+SP1,2026-12-13,,Levante,Alaves
+SP1,2026-12-13,,Elche,Sevilla
+SP1,2026-12-13,,Villarreal,Vallecano
+SP1,2026-12-13,,Betis,Santander
+SP1,2026-12-13,,Sociedad,Getafe
+SP1,2026-12-13,,Ath Madrid,Valencia
+SP1,2026-12-20,,Ath Bilbao,Betis
+SP1,2026-12-20,,Getafe,Levante
+SP1,2026-12-20,,Alaves,Elche
+SP1,2026-12-20,,Valencia,Espanol
+SP1,2026-12-20,,Osasuna,Villarreal
+SP1,2026-12-20,,Barcelona,Sociedad
+SP1,2026-12-20,,Celta,Ath Madrid
+SP1,2026-12-20,,Vallecano,Malaga
+SP1,2026-12-20,,La Coruna,Real Madrid
+SP1,2026-12-20,,Sevilla,Santander
+SP1,2027-01-03,,Real Madrid,Getafe
+SP1,2027-01-03,,Sociedad,Osasuna
+SP1,2027-01-03,,Levante,Valencia
+SP1,2027-01-03,,Santander,Ath Bilbao
+SP1,2027-01-03,,Malaga,Elche
+SP1,2027-01-03,,Betis,Alaves
+SP1,2027-01-03,,Celta,La Coruna
+SP1,2027-01-03,,Espanol,Barcelona
+SP1,2027-01-03,,Villarreal,Sevilla
+SP1,2027-01-03,,Vallecano,Ath Madrid
+SP1,2027-01-10,,Ath Bilbao,Villarreal
+SP1,2027-01-10,,Elche,Getafe
+SP1,2027-01-10,,Real Madrid,Levante
+SP1,2027-01-10,,Osasuna,Barcelona
+SP1,2027-01-10,,La Coruna,Vallecano
+SP1,2027-01-10,,Ath Madrid,Santander
+SP1,2027-01-10,,Alaves,Sociedad
+SP1,2027-01-10,,Sevilla,Celta
+SP1,2027-01-10,,Espanol,Betis
+SP1,2027-01-10,,Valencia,Malaga
+SP1,2027-01-17,,Malaga,Real Madrid
+SP1,2027-01-17,,Barcelona,Elche
+SP1,2027-01-17,,Villarreal,Alaves
+SP1,2027-01-17,,Santander,Osasuna
+SP1,2027-01-17,,Levante,Espanol
+SP1,2027-01-17,,Celta,Valencia
+SP1,2027-01-17,,Getafe,Ath Bilbao
+SP1,2027-01-17,,Vallecano,Sevilla
+SP1,2027-01-17,,Betis,La Coruna
+SP1,2027-01-17,,Ath Madrid,Sociedad
+SP1,2027-01-24,,Real Madrid,Betis
+SP1,2027-01-24,,Getafe,Osasuna
+SP1,2027-01-24,,Valencia,Sevilla
+SP1,2027-01-24,,Elche,Vallecano
+SP1,2027-01-24,,Alaves,Barcelona
+SP1,2027-01-24,,Sociedad,Malaga
+SP1,2027-01-24,,Santander,Celta
+SP1,2027-01-24,,Ath Bilbao,Levante
+SP1,2027-01-24,,Espanol,Villarreal
+SP1,2027-01-24,,La Coruna,Ath Madrid
+SP1,2027-01-31,,Betis,Elche
+SP1,2027-01-31,,Vallecano,Real Madrid
+SP1,2027-01-31,,Ath Madrid,Espanol
+SP1,2027-01-31,,Celta,Getafe
+SP1,2027-01-31,,Villarreal,Santander
+SP1,2027-01-31,,Levante,Sociedad
+SP1,2027-01-31,,Barcelona,Valencia
+SP1,2027-01-31,,Sevilla,Ath Bilbao
+SP1,2027-01-31,,Osasuna,La Coruna
+SP1,2027-01-31,,Malaga,Alaves
+SP1,2027-02-07,,Ath Bilbao,Osasuna
+SP1,2027-02-07,,Alaves,Celta
+SP1,2027-02-07,,Betis,Sevilla
+SP1,2027-02-07,,Elche,Levante
+SP1,2027-02-07,,Espanol,Vallecano
+SP1,2027-02-07,,Getafe,Villarreal
+SP1,2027-02-07,,La Coruna,Malaga
+SP1,2027-02-07,,Sociedad,Real Madrid
+SP1,2027-02-07,,Valencia,Santander
+SP1,2027-02-07,,Barcelona,Ath Madrid
+SP1,2027-02-14,,Sevilla,Espanol
+SP1,2027-02-14,,Osasuna,Ath Madrid
+SP1,2027-02-14,,Celta,Vallecano
+SP1,2027-02-14,,Villarreal,Barcelona
+SP1,2027-02-14,,Sociedad,Betis
+SP1,2027-02-14,,Elche,La Coruna
+SP1,2027-02-14,,Valencia,Alaves
+SP1,2027-02-14,,Levante,Malaga
+SP1,2027-02-14,,Santander,Getafe
+SP1,2027-02-14,,Real Madrid,Ath Bilbao
+SP1,2027-02-21,,Alaves,Santander
+SP1,2027-02-21,,Malaga,Betis
+SP1,2027-02-21,,Villarreal,Valencia
+SP1,2027-02-21,,Barcelona,Levante
+SP1,2027-02-21,,Ath Bilbao,Celta
+SP1,2027-02-21,,Espanol,Osasuna
+SP1,2027-02-21,,Sevilla,Real Madrid
+SP1,2027-02-21,,Ath Madrid,Elche
+SP1,2027-02-21,,La Coruna,Sociedad
+SP1,2027-02-21,,Vallecano,Getafe
+SP1,2027-02-28,,Celta,Espanol
+SP1,2027-02-28,,Levante,La Coruna
+SP1,2027-02-28,,Malaga,Ath Madrid
+SP1,2027-02-28,,Osasuna,Sevilla
+SP1,2027-02-28,,Real Madrid,Valencia
+SP1,2027-02-28,,Getafe,Alaves
+SP1,2027-02-28,,Ath Bilbao,Barcelona
+SP1,2027-02-28,,Santander,Vallecano
+SP1,2027-02-28,,Betis,Villarreal
+SP1,2027-02-28,,Sociedad,Elche
+SP1,2027-03-07,,Barcelona,Betis
+SP1,2027-03-07,,Elche,Malaga
+SP1,2027-03-07,,Alaves,Ath Bilbao
+SP1,2027-03-07,,Vallecano,Osasuna
+SP1,2027-03-07,,Sevilla,Sociedad
+SP1,2027-03-07,,Ath Madrid,Celta
+SP1,2027-03-07,,Villarreal,Real Madrid
+SP1,2027-03-07,,Valencia,Levante
+SP1,2027-03-07,,La Coruna,Getafe
+SP1,2027-03-07,,Espanol,Santander
+SP1,2027-03-14,,Osasuna,Celta
+SP1,2027-03-14,,Elche,Villarreal
+SP1,2027-03-14,,Alaves,Sevilla
+SP1,2027-03-14,,Ath Bilbao,Valencia
+SP1,2027-03-14,,Betis,Levante
+SP1,2027-03-14,,Santander,Ath Madrid
+SP1,2027-03-14,,Malaga,Vallecano
+SP1,2027-03-14,,Getafe,Sociedad
+SP1,2027-03-14,,Barcelona,La Coruna
+SP1,2027-03-14,,Real Madrid,Espanol
+SP1,2027-03-21,,Villarreal,Malaga
+SP1,2027-03-21,,Sevilla,Elche
+SP1,2027-03-21,,Levante,Osasuna
+SP1,2027-03-21,,Celta,Real Madrid
+SP1,2027-03-21,,Vallecano,Barcelona
+SP1,2027-03-21,,Sociedad,Alaves
+SP1,2027-03-21,,Espanol,Ath Bilbao
+SP1,2027-03-21,,Santander,Betis
+SP1,2027-03-21,,Valencia,La Coruna
+SP1,2027-03-21,,Ath Madrid,Getafe
+SP1,2027-04-04,,Levante,Vallecano
+SP1,2027-04-04,,Barcelona,Sevilla
+SP1,2027-04-04,,Malaga,Osasuna
+SP1,2027-04-04,,Ath Bilbao,Santander
+SP1,2027-04-04,,La Coruna,Villarreal
+SP1,2027-04-04,,Sociedad,Valencia
+SP1,2027-04-04,,Elche,Alaves
+SP1,2027-04-04,,Real Madrid,Ath Madrid
+SP1,2027-04-04,,Getafe,Espanol
+SP1,2027-04-04,,Betis,Celta
+SP1,2027-04-11,,Vallecano,Sociedad
+SP1,2027-04-11,,Espanol,Malaga
+SP1,2027-04-11,,Villarreal,Ath Bilbao
+SP1,2027-04-11,,Alaves,Betis
+SP1,2027-04-11,,Valencia,Getafe
+SP1,2027-04-11,,Sevilla,La Coruna
+SP1,2027-04-11,,Celta,Elche
+SP1,2027-04-11,,Santander,Barcelona
+SP1,2027-04-11,,Osasuna,Real Madrid
+SP1,2027-04-11,,Ath Madrid,Levante
+SP1,2027-04-18,,Ath Madrid,Sevilla
+SP1,2027-04-18,,Barcelona,Espanol
+SP1,2027-04-18,,Levante,Villarreal
+SP1,2027-04-18,,Sociedad,Santander
+SP1,2027-04-18,,Malaga,Valencia
+SP1,2027-04-18,,La Coruna,Celta
+SP1,2027-04-18,,Elche,Osasuna
+SP1,2027-04-18,,Alaves,Vallecano
+SP1,2027-04-18,,Betis,Ath Bilbao
+SP1,2027-04-18,,Getafe,Real Madrid
+SP1,2027-04-21,,Getafe,Betis
+SP1,2027-04-21,,Valencia,Vallecano
+SP1,2027-04-21,,Celta,Barcelona
+SP1,2027-04-21,,Osasuna,Alaves
+SP1,2027-04-21,,Real Madrid,Elche
+SP1,2027-04-21,,Ath Bilbao,La Coruna
+SP1,2027-04-21,,Santander,Malaga
+SP1,2027-04-21,,Villarreal,Ath Madrid
+SP1,2027-04-21,,Sevilla,Levante
+SP1,2027-04-21,,Espanol,Sociedad
+SP1,2027-05-02,,La Coruna,Santander
+SP1,2027-05-02,,Celta,Sevilla
+SP1,2027-05-02,,Sociedad,Ath Bilbao
+SP1,2027-05-02,,Barcelona,Osasuna
+SP1,2027-05-02,,Vallecano,Villarreal
+SP1,2027-05-02,,Malaga,Getafe
+SP1,2027-05-02,,Betis,Valencia
+SP1,2027-05-02,,Elche,Espanol
+SP1,2027-05-02,,Levante,Real Madrid
+SP1,2027-05-02,,Ath Madrid,Alaves
+SP1,2027-05-09,,Valencia,Ath Madrid
+SP1,2027-05-09,,Osasuna,Sociedad
+SP1,2027-05-09,,Alaves,Levante
+SP1,2027-05-09,,Ath Bilbao,Malaga
+SP1,2027-05-09,,Santander,Sevilla
+SP1,2027-05-09,,Vallecano,La Coruna
+SP1,2027-05-09,,Betis,Espanol
+SP1,2027-05-09,,Real Madrid,Barcelona
+SP1,2027-05-09,,Getafe,Elche
+SP1,2027-05-09,,Villarreal,Celta
+SP1,2027-05-16,,Ath Madrid,Vallecano
+SP1,2027-05-16,,Sevilla,Villarreal
+SP1,2027-05-16,,Sociedad,Barcelona
+SP1,2027-05-16,,Elche,Ath Bilbao
+SP1,2027-05-16,,Malaga,Celta
+SP1,2027-05-16,,La Coruna,Alaves
+SP1,2027-05-16,,Levante,Getafe
+SP1,2027-05-16,,Espanol,Valencia
+SP1,2027-05-16,,Real Madrid,Santander
+SP1,2027-05-16,,Osasuna,Betis
+SP1,2027-05-23,,Ath Madrid,Ath Bilbao
+SP1,2027-05-23,,Alaves,Real Madrid
+SP1,2027-05-23,,Sevilla,Getafe
+SP1,2027-05-23,,Villarreal,Osasuna
+SP1,2027-05-23,,Santander,Levante
+SP1,2027-05-23,,La Coruna,Espanol
+SP1,2027-05-23,,Vallecano,Betis
+SP1,2027-05-23,,Barcelona,Malaga
+SP1,2027-05-23,,Valencia,Elche
+SP1,2027-05-23,,Celta,Sociedad
+SP1,2027-05-30,,Levante,Celta
+SP1,2027-05-30,,Real Madrid,La Coruna
+SP1,2027-05-30,,Betis,Ath Madrid
+SP1,2027-05-30,,Sociedad,Villarreal
+SP1,2027-05-30,,Malaga,Sevilla
+SP1,2027-05-30,,Elche,Santander
+SP1,2027-05-30,,Ath Bilbao,Vallecano
+SP1,2027-05-30,,Espanol,Alaves
+SP1,2027-05-30,,Getafe,Barcelona
+SP1,2027-05-30,,Osasuna,Valencia

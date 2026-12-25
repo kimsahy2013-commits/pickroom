@@ -1,0 +1,153 @@
+// PICK ROOM 계산 엔진 (app.py / football_value.py / combo.py 를 옮긴 것)
+const LEAGUES={E0:'EPL',I1:'세리에A',D1:'분데스리가',F1:'리그앙',SP1:'라리가'};
+const RENAME={"Nottm Forest":"Nott'm Forest","MGladbach":"M'gladbach"};
+const DAY=864e5, T=s=>Date.parse(s+'T00:00:00Z'), iso=t=>new Date(t).toISOString().slice(0,10);
+const store={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v));return true}catch(e){return false}}};
+let M=[], SCHED=[], PLAYERS=[], FX={}, cache=new Map();
+
+// 경기 행: [div,date,home,away,hg,ag,hst,ast,oh,od,oa]
+function mergeRows(rows){
+  for(const r of rows){
+    if(r[4]==null){FX[r.slice(0,4).join('|')]=[r[8],r[9],r[10]];continue}
+    const i=M.findIndex(m=>m[0]===r[0]&&m[2]===r[2]&&m[3]===r[3]&&Math.abs(T(m[1])-T(r[1]))<=5*DAY);
+    if(i<0)M.push(r);else M[i]=r.map((v,k)=>v??M[i][k]);
+  }
+  M.sort((a,b)=>a[1]<b[1]?-1:a[1]>b[1]?1:0);cache.clear();
+}
+function parseCSV(text){
+  const lines=text.replace(/^\uFEFF/,'').split(/\r?\n/).filter(x=>x.trim()), h=lines[0].split(',');
+  const col=n=>h.indexOf(n);
+  if(['Div','Date','HomeTeam','AwayTeam'].some(n=>col(n)<0))throw new Error('football-data.co.uk 형식의 CSV가 아닙니다');
+  return lines.slice(1).map(l=>{const c=l.split(','), s=n=>col(n)<0?'':(c[col(n)]||'').trim(), num=n=>s(n)===''?null:+s(n);
+    const d=s('Date').split('/'); if(d.length!==3||!LEAGUES[s('Div')])return null;
+    const y=d[2].length===2?'20'+d[2]:d[2];
+    return [s('Div'),`${y}-${d[1].padStart(2,'0')}-${d[0].padStart(2,'0')}`,RENAME[s('HomeTeam')]||s('HomeTeam'),RENAME[s('AwayTeam')]||s('AwayTeam'),
+      num('FTHG'),num('FTAG'),num('HST'),num('AST'),num('B365H'),num('B365D'),num('B365A')]}).filter(Boolean);
+}
+
+// 시간 가중 Dixon-Coles (Adam 최적화)
+function fit(train,asof,halfLife=180,sotW=0.4){
+  const teams=[...new Set(train.flatMap(r=>[r[2],r[3]]))], idx=new Map(teams.map((t,i)=>[t,i])), n=teams.length;
+  let g=0,s=0; for(const r of train)if(r[6]!=null&&r[7]!=null){g+=r[4]+r[5];s+=r[6]+r[7]}
+  const conv=g/Math.max(s,1);
+  const X=train.map(r=>{const ok=r[6]!=null&&r[7]!=null;return{h:idx.get(r[2]),a:idx.get(r[3]),w:.5**((asof-T(r[1]))/DAY/halfLife),hg:r[4],ag:r[5],
+    yh:ok?(1-sotW)*r[4]+sotW*conv*r[6]:r[4],ya:ok?(1-sotW)*r[5]+sotW*conv*r[7]:r[5]}});
+  const N=2*n+2, p=new Float64Array(N), m1=new Float64Array(N), m2=new Float64Array(N); p[N-1]=.25;
+  const W=X.reduce((a,x)=>a+x.w,0);
+  for(let it=1;it<=1500;it++){
+    const gr=new Float64Array(N);
+    for(const x of X){const lh=Math.exp(p[N-2]+p[N-1]+p[x.h]-p[n+x.a]), la=Math.exp(p[N-2]+p[x.a]-p[n+x.h]);
+      const rh=x.w*(lh-x.yh), ra=x.w*(la-x.ya);
+      gr[x.h]+=rh;gr[x.a]+=ra;gr[n+x.a]-=rh;gr[n+x.h]-=ra;gr[N-2]+=rh+ra;gr[N-1]+=rh}
+    for(let i=0;i<2*n;i++)gr[i]+=2*p[i];
+    const lr=.05/(1+it/200); let big=0;
+    for(let i=0;i<N;i++){const q=gr[i]/(i<2*n?1:W/10);big=Math.max(big,Math.abs(gr[i]));
+      m1[i]=.9*m1[i]+.1*q;m2[i]=.99*m2[i]+.01*q*q;
+      p[i]-=lr*(m1[i]/(1-.9**it))/(Math.sqrt(m2[i]/(1-.99**it))+1e-8)}
+    if(big<.01)break;
+  }
+  const c=p[N-2], home=p[N-1];
+  const nll=r=>{let f=0;for(const x of X){const lh=Math.exp(c+home+p[x.h]-p[n+x.a]), la=Math.exp(c+p[x.a]-p[n+x.h]);
+    let t=1; if(x.hg===0&&x.ag===0)t=1-lh*la*r;else if(x.hg===0&&x.ag===1)t=1+lh*r;else if(x.hg===1&&x.ag===0)t=1+la*r;else if(x.hg===1&&x.ag===1)t=1-r;
+    f-=x.w*Math.log(Math.max(t,1e-9))}return f};
+  let lo=-.2,hi=.2; for(let i=0;i<40;i++){const a=lo+(hi-lo)/3,b=hi-(hi-lo)/3;nll(a)<nll(b)?hi=b:lo=a}
+  const count={}; for(const r of train){count[r[2]]=(count[r[2]]||0)+1;count[r[3]]=(count[r[3]]||0)+1}
+  return{att:t=>p[idx.get(t)],dfn:t=>p[n+idx.get(t)],c,home,rho:(lo+hi)/2,count};
+}
+function probs(m,h,a){
+  const lh=Math.exp(m.c+m.home+m.att(h)-m.dfn(a)), la=Math.exp(m.c+m.att(a)-m.dfn(h));
+  const pois=l=>{const o=[Math.exp(-l)];for(let k=1;k<11;k++)o.push(o[k-1]*l/k);return o}, ph=pois(lh), pa=pois(la), out=[0,0,0];
+  for(let i=0;i<11;i++)for(let j=0;j<11;j++){let v=ph[i]*pa[j];
+    if(!i&&!j)v*=1-lh*la*m.rho;else if(!i&&j===1)v*=1+lh*m.rho;else if(i===1&&!j)v*=1+la*m.rho;else if(i===1&&j===1)v*=1-m.rho;
+    out[i>j?0:i===j?1:2]+=v}
+  const s=out[0]+out[1]+out[2];return out.map(v=>v/s);
+}
+const devig=o=>{const v=o.map(x=>1/x), s=v[0]+v[1]+v[2];return v.map(x=>x/s)};
+function model(div,date){
+  const k=div+date; if(cache.has(k))return cache.get(k);
+  const t=T(date), x=M.filter(r=>r[0]===div&&T(r[1])<t&&T(r[1])>=t-1095*DAY);
+  const v=x.length<200?null:{m:fit(x,t),last:x[x.length-1][1]}; cache.set(k,v);return v;
+}
+function form(team,date){
+  return M.filter(r=>(r[2]===team||r[3]===team)&&r[1]<date).slice(-5).map(r=>{const home=r[2]===team, gf=home?r[4]:r[5], ga=home?r[5]:r[4];
+    return{date:r[1],opp:home?r[3]:r[2],home,score:gf+'-'+ga,r:gf>ga?'W':gf===ga?'D':'L'}});
+}
+function day(date){
+  const rows=new Map(), get=(d,h,a)=>{const k=`${d}|${h}|${a}`;if(!rows.has(k))rows.set(k,{div:d,home:h,away:a,time:'',odds:[null,null,null],result:null});return rows.get(k)};
+  for(const [d,dt,tm,h,a] of SCHED)if(dt===date)get(d,h,a).time=tm;
+  for(const [k,o] of Object.entries(FX)){const [d,dt,h,a]=k.split('|');if(dt===date){const m=get(d,h,a);if(o[0])m.odds=o}}
+  for(const r of M)if(r[1]===date){const m=get(r[0],r[2],r[3]);if(r[8])m.odds=[r[8],r[9],r[10]];m.result=[r[4],r[5]]}
+  const mine=store.get('odds',{});
+  return [...rows.values()].map(m=>{m.id=`${date}|${m.div}|${m.home}|${m.away}`;m.league=LEAGUES[m.div];if(mine[m.id])m.odds=mine[m.id];
+    const x=model(m.div,date);m.p=null;m.warn='';
+    if(!x||Math.min(x.m.count[m.home]||0,x.m.count[m.away]||0)<10)m.warn='표본 부족';
+    else{m.p=probs(x.m,m.home,m.away);if((T(date)-T(x.last))/DAY>21)m.warn=`데이터 낡음(${x.last}까지)`}
+    m.form=[form(m.home,date),form(m.away,date)];return m}).sort((a,b)=>(a.div+a.time).localeCompare(b.div+b.time));
+}
+function bestSlips(cands,maxLegs,lo,hi,mode,minEv,top=3){
+  const c=cands.filter(x=>x.odds>=1.1&&x.odds<=hi), out=[], used=new Set();
+  while(out.length<top){
+    let pool=c.filter(x=>!used.has(x.match));
+    const keep=new Set([x=>x.p,x=>x.p*x.odds].flatMap(k=>[...pool].sort((a,b)=>k(b)-k(a)).slice(0,30)));
+    pool=pool.filter(x=>keep.has(x));
+    let best=null;
+    const walk=(start,legs,odds,p)=>{
+      if(legs.length&&odds>=lo&&odds<=hi&&p*odds-1>=minEv){const key=mode==='safe'?[p,p*odds]:[p*odds,p];
+        if(!best||key[0]>best.key[0]||(key[0]===best.key[0]&&key[1]>best.key[1]))best={key,legs:[...legs],odds,p}}
+      if(legs.length===maxLegs)return;
+      for(let i=start;i<pool.length;i++){const x=pool[i];if(odds*x.odds>hi||legs.some(l=>l.match===x.match))continue;
+        legs.push(x);walk(i+1,legs,odds*x.odds,p*x.p);legs.pop()}};
+    walk(0,[],1,1);
+    if(!best)break;
+    out.push({legs:best.legs,odds:best.odds,p:best.p,ev:best.p*best.odds-1});best.legs.forEach(l=>used.add(l.match));
+  }
+  return out;
+}
+function picks({date,odds,settings:s}){
+  const mine=Object.assign(store.get('odds',{}),odds);store.set('odds',mine);
+  const legs=Math.min(Math.max(+s.max_legs,1),3), mode=s.mode==='value'?'value':'safe', w=Math.min(Math.max(+s.model_weight,0),1);
+  let floor=(s.min_ev===''?-8:+s.min_ev)/100; if(mode==='value')floor=Math.max(floor,0);
+  const c=[];let skipped=0;
+  for(const m of day(date)){
+    if(!s.leagues.includes(m.div))continue;
+    if(!m.odds.every(v=>v>1)||!m.p||(m.warn&&!s.allow_stale)){skipped++;continue}
+    const mk=devig(m.odds);
+    for(let k=0;k<3;k++)c.push({match:m.id,pick:k,odds:m.odds[k],p:w*m.p[k]+(1-w)*mk[k],label:`${m.home} vs ${m.away}`,side:['홈승','무','원정승'][k],league:m.league,model:m.p[k],market:mk[k],result:m.result,warn:m.warn});
+  }
+  const slips=bestSlips(c,legs,+s.odds_min,+s.odds_max,mode,floor);
+  for(const sl of slips)sl.won=sl.legs.some(l=>!l.result)?null:sl.legs.every(l=>(l.result[0]>l.result[1]?0:l.result[0]===l.result[1]?1:2)===l.pick);
+  return{slips,skipped,used:c.length/3};
+}
+// 선수: [date,team,name,pos,minutes,goals,assists,xg,xa,shots,key_passes,saves,xgc,bps,def,threat,creativity,status,news]
+const NUM=['minutes','goals','assists','xg','xa','shots','key_passes','saves','xgc','bps','def_actions','threat','creativity'];
+function pctRank(v){const s=[...v].sort((a,b)=>a-b);return v.map(x=>(s.indexOf(x)+1+s.lastIndexOf(x)+1)/2/v.length)}
+function squadData(team,date){
+  const p=PLAYERS.filter(r=>r[0]<date);
+  if(!p.some(r=>r[1]===team))return{players:[],note:'이 팀의 선수 데이터가 없습니다 (현재 EPL만 수록).'};
+  const recent={};for(const r of p)(recent[r[1]]??=new Set()).add(r[0]);
+  for(const k in recent)recent[k]=[...recent[k]].sort().slice(-6);
+  const G=new Map();
+  for(const r of p){if(!recent[r[1]].includes(r[0]))continue;const k=r[1]+'|'+r[2];
+    let a=G.get(k);if(!a){a={team:r[1],name:r[2],sum:{},byDate:{}};G.set(k,a)}
+    a.pos=r[3];NUM.forEach((n,i)=>{const v=r[4+i];if(v!=null)a.sum[n]=(a.sum[n]||0)+v});
+    a.byDate[r[0]]=(a.byDate[r[0]]||0)+r[4];a.status=r[17];a.news=r[18]}
+  const all=[...G.values()], per=(a,n)=>a.sum[n]==null?null:(n==='xgc'?-1:1)*a.sum[n]/Math.max(a.sum.minutes,1)*90;
+  const weights={GK:{saves:1,xgc:1,bps:1},DEF:{def_actions:1,xgc:1,bps:1,xg:.5,xa:.5},MID:{xg:1,xa:1,key_passes:1,creativity:1,def_actions:.7,bps:1},FWD:{xg:2,xa:1,shots:1,threat:1,bps:1}};
+  for(const [pos,ws] of Object.entries(weights)){
+    const g=all.filter(a=>a.pos===pos&&a.sum.minutes>=90), cols=Object.keys(ws).filter(n=>g.some(a=>per(a,n)!=null));
+    if(!cols.length)continue;
+    const pc=cols.map(n=>pctRank(g.map(a=>per(a,n)??0)));
+    const raw=g.map((a,i)=>cols.reduce((s,n,j)=>s+pc[j][i]*ws[n],0)/cols.reduce((s,n)=>s+ws[n],0));
+    pctRank(raw).forEach((q,i)=>{const a=g[i],trust=a.sum.minutes/(a.sum.minutes+180);a.rating=Math.round(50+(q*100-50)*trust)});
+  }
+  const dates=recent[team], order={GK:0,DEF:1,MID:2,FWD:3}, r2=v=>v==null?null:Math.round(v*100)/100;
+  const players=all.filter(a=>a.team===team&&a.sum.minutes>0).map(a=>({name:a.name,pos:a.pos,rating:a.rating??null,minutes:a.sum.minutes,goals:a.sum.goals||0,assists:a.sum.assists||0,
+    xg:r2(a.sum.xg),xa:r2(a.sum.xa),trend:dates.map(d=>a.byDate[d]||0),out:!!a.status&&a.status!=='a',news:a.news||''}))
+    .sort((a,b)=>(order[a.pos]??4)-(order[b.pos]??4)||b.minutes-a.minutes);
+  return{players,note:`최근 ${dates.length}경기 (${dates[0]} ~ ${dates[dates.length-1]})`};
+}
+function meta(){
+  const n=new Date(), today=new Date(n-n.getTimezoneOffset()*6e4).toISOString().slice(0,10), fut=SCHED.map(s=>s[1]).filter(d=>d>=today).sort();
+  const last={};for(const r of M)last[LEAGUES[r[0]]]=r[1];
+  return{today,default:fut[0]||M[M.length-1][1],last,leagues:LEAGUES};
+}
