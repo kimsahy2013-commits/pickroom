@@ -1,4 +1,5 @@
 """데이터 수집과 팀 이름 통일. 기준 이름은 football-data.co.uk 표기."""
+import shutil
 import io, json, re, unicodedata, urllib.request
 from pathlib import Path
 
@@ -211,8 +212,19 @@ def update_all():
     def understat():
         import soccerdata as sd
         u = sd.Understat(leagues=[k for k, v in US_LEAGUE.items() if v != "E0"], seasons=code, no_cache=False)
-        schedule = u.read_schedule(include_matches_without_data=False, force_cache=False)
-        players, results = understat_frames(u.read_player_match_stats(), schedule, known)
+        def read(u):
+            schedule = u.read_schedule(include_matches_without_data=False, force_cache=False)
+            return schedule, u.read_player_match_stats()
+        try:
+            schedule, stats = read(u)
+        except ValueError:   # 저장해 둔 응답이 깨졌거나 JSON이 아닌 화면을 받은 경우: 지우고 한 번 더
+            shutil.rmtree(u.data_dir, ignore_errors=True)
+            u = sd.Understat(leagues=[k for k, v in US_LEAGUE.items() if v != "E0"], seasons=code, no_cache=True)
+            try:
+                schedule, stats = read(u)
+            except ValueError:
+                raise RuntimeError("Understat가 데이터 대신 다른 화면을 보냄 (서버 접속 차단 가능성)")
+        players, results = understat_frames(stats, schedule, known)
         save_players(players)
         return f"선수 {len(players)}행, 결과 {merge_results(results)}건 추가"
 

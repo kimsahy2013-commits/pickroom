@@ -29,22 +29,27 @@ table{border-collapse:collapse;width:100%}td,th{padding:4px 6px;border-bottom:1p
 <div id="msg" role="status" style="padding:6px 20px;color:var(--warn)"></div>
 <main>
 <section><h2>베팅 설정</h2>
-<label>최소 폴 수</label><select id="min_legs" class="full"><option value="1">1폴</option><option value="2" selected>2폴</option><option value="3">3폴</option></select>
-<label>최대 폴 수</label><select id="max_legs" class="full"><option value="1">1폴</option><option value="2">2폴</option><option value="3" selected>3폴</option></select>
 <label class="row"><input type="checkbox" id="fav_only" checked>정배만 (경기에서 배당이 가장 낮은 쪽)</label>
-<label>조합 배당 (최소 ~ 최대)</label><div style="display:flex;gap:6px"><input type="number" id="odds_min" value="2" step="0.1" min="1.1" class="full"><input type="number" id="odds_max" value="3" step="0.1" min="1.1" class="full"></div>
+<label class="row"><input type="checkbox" id="use2" checked>2폴 묶음 (배당 최소 ~ 최대)</label><div style="display:flex;gap:6px"><input type="number" id="odds_min" value="2" step="0.1" min="1.1" class="full"><input type="number" id="odds_max" value="3" step="0.1" min="1.1" class="full"></div>
+<label class="row"><input type="checkbox" id="use3" checked>3폴 묶음 (배당 최소 ~ 최대)</label><div style="display:flex;gap:6px"><input type="number" id="odds3_min" value="3" step="0.1" min="1.1" class="full"><input type="number" id="odds3_max" value="4" step="0.1" min="1.1" class="full"></div>
 <label>픽 방식</label><select id="mode" class="full"><option value="safe">안정형: 적중 확률 우선</option><option value="value">가치형: 기대값 우선</option></select>
 <label>모델 반영 비율: <span id="wv"></span></label><input type="range" id="model_weight" min="0" max="100" step="10" value="50" class="full">
 <label>최소 기대값 (%) · 이보다 낮으면 패스</label><input type="number" id="min_ev" value="-20" step="1" class="full">
 <label>슬립당 금액 (원, 최대 100,000)</label><input type="number" id="stake" value="5000" step="1000" min="100" max="100000" class="full">
 <label>리그</label><div id="leagues"></div>
 <label class="row"><input type="checkbox" id="allow_stale">낡은 데이터 경기도 포함</label>
+<label class="row"><input type="checkbox" id="use_absence" checked>EPL 결장 반영 (부상·징계)</label>
 <p><button class="go" id="go">픽 뽑기</button></p></section>
 <section><h2>경기와 배당 <span class="tag">배당을 직접 고쳐 넣을 수 있습니다. 팀 이름을 누르면 선수 현황</span></h2><div id="matches"></div></section>
 <section><h2>추천 픽</h2><div id="slips" class="tag">설정을 고른 뒤 "픽 뽑기"를 누르세요.</div></section>
 </main>
+<section style="margin:0 20px 20px"><h2>픽 기록장 <span class="tag">결과가 갱신되면 자동 정산 (전반 시장은 환급액 직접 입력)</span></h2>
+<label class="row">월 손실 한도 (원) <input type="number" id="limitv" step="10000" min="0" style="width:120px"></label><p class="tag">한도는 낮추면 바로, 올리면 다음 달부터 적용됩니다.</p><p id="limitinfo"></p><p id="jsum"></p>
+<div style="overflow:auto"><table><thead><tr><th>경기일</th><th>조합</th><th>구매 배당</th><th>금액</th><th>실제 환급액</th><th>손익</th><th></th></tr></thead><tbody id="jlist"></tbody></table></div>
+<p><button type="button" id="jexp">기록 백업 내려받기</button> <label>백업 불러오기 <input type="file" id="jimp" accept=".json"></label></p></section>
+
 <dialog id="dlg"><p style="text-align:right;margin:0"><button autofocus onclick="dlg.close()">닫기</button></p><div id="squad"></div></dialog>
-<script src="engine.js"></script>
+<script src="engine.js?v=5"></script>
 <script>
 const $=id=>document.getElementById(id), dlg=$('dlg');
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -64,7 +69,7 @@ async function start(){const m=await api('/api/meta');
  fetch('updated.json',{cache:'no-store'}).then(r=>r.json()).then(u=>{const bad=u.log.filter(x=>x.includes('실패'));say(`마지막 자동 갱신: ${new Date(u.at).toLocaleString('ko-KR')}`+(bad.length?' · '+bad.join(' / '):''))}).catch(()=>{});$('date').value=$('date').value||m.default;
  $('last').textContent='결과 반영일 '+Object.entries(m.last).map(([k,v])=>k+' '+v.slice(5)).join(' · ');
  $('leagues').innerHTML=Object.entries(m.leagues).map(([k,v])=>`<label class="row"><input type="checkbox" value="${k}" checked>${v}</label>`).join('');
- try{Object.entries(JSON.parse(localStorage.getItem('cfg2')||'{}')).forEach(([k,v])=>{$(k)&&($(k).value=v)})}catch(e){}
+ try{Object.entries(JSON.parse(localStorage.getItem('cfg3')||'{}')).forEach(([k,v])=>{$(k)&&($(k).value=v)})}catch(e){}
  showW();load()}
 function showW(){$('wv').textContent=$('model_weight').value+'% (나머지는 시장 배당)'}
 $('model_weight').oninput=showW;$('mode').onchange=()=>{$('model_weight').value=$('mode').value==='value'?100:50;showW()};
@@ -73,8 +78,24 @@ async function load(){const my=++seq,date=$('date').value;$('matches').textConte
  $('matches').innerHTML=ms.map(m=>`<div class="match" data-id="${esc(m.id)}">
  <div class="tag">${m.league} ${esc(m.time||'')} ${m.result?'· 결과 '+m.result.join('-'):''} <span class="warn">${esc(m.warn)}</span></div>
  <div class="teams"><button data-team="${esc(m.home)}">${esc(m.home)}</button>${dots(m.form[0])}<span class="tag">vs</span><button data-team="${esc(m.away)}">${esc(m.away)}</button>${dots(m.form[1])}</div>
- <div class="odds">${['홈승','무','원정승'].map((l,i)=>`<div>${l} · 모델 ${m.p?pct(m.p[i]):'-'}<input type="number" step="0.01" min="1.01" value="${m.odds[i]??''}" aria-label="${l} 배당"></div>`).join('')}</div></div>`).join('')||'이 날짜에는 5대 리그 경기가 없습니다.'}
+ ${m.adj?`<div class="tag warn">${esc(m.adj)}</div>`:''}<div class="tag">휴식 ${m.rest[0]??'-'}일 / ${m.rest[1]??'-'}일 (리그 경기 기준, 확률 미반영)</div><div class="alt"></div><div class="odds">${['홈승','무','원정승'].map((l,i)=>`<div>${l} · 모델 ${m.p?pct(m.p[i]):'-'}<input type="number" step="0.01" min="1.01" value="${m.odds[i]??''}" aria-label="${l} 배당"></div>`).join('')}</div></div>`).join('')||'이 날짜에는 5대 리그 경기가 없습니다.';
+ DAYM=Object.fromEntries(ms.map(m=>[m.id,m]));document.querySelectorAll('.match').forEach(drawAlt)}
+// 승무패 외 시장: 경기마다 직접 추가
+let DAYM={}, ALT={};try{ALT=JSON.parse(localStorage.getItem('alt')||'{}')}catch(e){}
+const saveAlt=()=>{try{localStorage.setItem('alt',JSON.stringify(ALT))}catch(e){}};
+const optionHTML=(()=>{const g={};for(const o of OPTIONS)(g[o.group]??=[]).push(`<option value="${o.key}">${o.label}</option>`);return Object.entries(g).map(([k,v])=>`<optgroup label="${k}">${v.join('')}</optgroup>`).join('')})();
+function altNote(m,x){const r=market(m.rates,x.key), fair=r.w>0?((1-r.push)/r.w).toFixed(2):'-';
+ return `모델 ${pct(r.w)}${r.push>.001?` (환급 ${pct(r.push)})`:''} · 적정 배당 ${fair}${x.odds>1?` · 기대값 ${((r.w*x.odds+r.push-1)*100).toFixed(1)}%`:''}`}
+function drawAlt(el){const m=DAYM[el.dataset.id], box=el.querySelector('.alt'); if(!m||!m.rates){box.innerHTML='';return}
+ const list=ALT[m.id]||[];
+ box.innerHTML=list.map((x,i)=>`<div class="altrow" data-i="${i}" style="display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin:4px 0"><b>${esc(OPTIONS.find(o=>o.key===x.key)?.label??x.key)}</b><input type="number" step="0.01" min="1.01" placeholder="배당" value="${x.odds??''}" style="width:90px" aria-label="배당"><span class="tag">${altNote(m,x)}</span><button type="button" data-del="${i}">삭제</button></div>`).join('')+
+ `<select class="add" aria-label="다른 시장 추가" style="margin:4px 0"><option value="">+ 언오버·양득·전반·핸디캡 추가</option>${optionHTML}</select>`}
+$('matches').addEventListener('change',e=>{const el=e.target.closest('.match');if(!el)return;const id=el.dataset.id;
+ if(e.target.matches('.add')&&e.target.value){(ALT[id]??=[]).push({key:e.target.value,odds:null});saveAlt();drawAlt(el)}
+ const row=e.target.closest('.altrow');if(row&&e.target.matches('input')){const x=ALT[id][row.dataset.i];x.odds=e.target.value?+e.target.value:null;row.querySelector('.tag').textContent=altNote(DAYM[id],x);saveAlt()}});
+$('matches').addEventListener('click',e=>{const i=e.target.dataset.del;if(i==null)return;const el=e.target.closest('.match');ALT[el.dataset.id].splice(+i,1);saveAlt();drawAlt(el)});
 $('date').onchange=()=>load().catch(fail);
+$('use_absence').onchange=()=>{useAbsence=$('use_absence').checked;load().catch(fail)};
 $('matches').onclick=e=>{const t=e.target.dataset.team;if(t)squad(t).catch(fail)};
 async function squad(team){const s=await api(`/api/squad?team=${encodeURIComponent(team)}&date=${$('date').value}`);
  const color=r=>r==null?'var(--dim)':r>=70?'var(--acc)':r>=45?'var(--warn)':'var(--bad)';
@@ -82,21 +103,53 @@ async function squad(team){const s=await api(`/api/squad?team=${encodeURICompone
  s.players.map(p=>`<tr><td><span class="rt" style="background:${color(p.rating)}">${p.rating??'-'}</span></td><td>${esc(p.name)}${p.out?` <span class="neg" title="${esc(p.news)}">✚ 결장 가능</span>`:''}</td><td>${p.pos}</td><td>${p.minutes}</td><td>${p.goals}</td><td>${p.assists}</td><td>${p.xg??'-'}</td><td>${p.xa??'-'}</td><td><span class="spark">${p.trend.map(m=>`<b style="height:${Math.min(m,90)/90*16}px" title="${m}분"></b>`).join('')}</span></td></tr>`).join('')+
  `</table></div><p class="tag">평점은 같은 리그·포지션 안의 상대 순위이며 참고용입니다. 승부 확률 계산에는 아직 반영하지 않습니다. 결장 표시는 마지막 갱신 시점 기준입니다.</p>`;dlg.showModal()}
 $('go').onclick=async()=>{try{
- const odds={};document.querySelectorAll('.match').forEach(el=>{const v=[...el.querySelectorAll('input')].map(i=>i.value?+i.value:null);if(v.some(x=>x))odds[el.dataset.id]=v});
- const cfg={};['min_legs','max_legs','odds_min','odds_max','mode','model_weight','stake','min_ev'].forEach(k=>cfg[k]=$(k).value);
- try{localStorage.setItem('cfg2',JSON.stringify(cfg))}catch(e){}
- if(+cfg.odds_min>+cfg.odds_max)return say('최소 배당이 최대 배당보다 큽니다.');
+ const odds={};document.querySelectorAll('.match').forEach(el=>{const v=[...el.querySelectorAll('.odds input')].map(i=>i.value?+i.value:null);if(v.some(x=>x))odds[el.dataset.id]=v});
+ const cfg={};['odds_min','odds_max','odds3_min','odds3_max','mode','model_weight','stake','min_ev'].forEach(k=>cfg[k]=$(k).value);
+ try{localStorage.setItem('cfg3',JSON.stringify(cfg))}catch(e){}
+ if(+cfg.odds_min>+cfg.odds_max||+cfg.odds3_min>+cfg.odds3_max)return say('최소 배당이 최대 배당보다 큽니다.');
  const stake=Math.min(Math.max(+cfg.stake||0,0),100000);
- const r=await api('/api/picks',{date:$('date').value,odds,settings:{...cfg,fav_only:$('fav_only').checked,model_weight:cfg.model_weight/100,allow_stale:$('allow_stale').checked,leagues:[...document.querySelectorAll('#leagues input:checked')].map(i=>i.value)}});
+ const r=await api('/api/picks',{date:$('date').value,odds,alt:ALT,settings:{...cfg,fav_only:$('fav_only').checked,use_absence:$('use_absence').checked,use2:$('use2').checked,use3:$('use3').checked,model_weight:cfg.model_weight/100,allow_stale:$('allow_stale').checked,leagues:[...document.querySelectorAll('#leagues input:checked')].map(i=>i.value)}});
  $('slips').className='';
- $('slips').innerHTML=(r.slips.map((s,n)=>`<div class="slip ${n?'':'first'}"><div class="big">${n+1}순위 · ${s.odds.toFixed(2)}배 · ${s.legs.length}폴 ${s.won==null?'':s.won?'<span class="pos">적중</span>':'<span class="neg">실패</span>'}</div>
- ${s.legs.map(l=>`<p><b>${esc(l.label)}</b><br>${l.side} @ ${l.odds} <span class="tag">${l.league} · 모델 ${pct(l.model)} / 시장 ${pct(l.market)}</span> <span class="tag warn">${esc(l.warn)}</span></p>`).join('')}
+ LAST={slips:r.slips,stake,date:$('date').value};
+ if(locked()){$('slips').innerHTML='<p class="neg">이번 달 손실 한도에 도달해 추천을 잠갔습니다. 다음 달에 다시 열립니다.</p>';return}
+ $('slips').innerHTML=(r.slips.map((s,n)=>`<div class="slip ${n?'':'first'}"><div class="big">${s.legs.length}폴 묶음 · ${s.odds.toFixed(2)}배 ${s.won==null?'':s.won?'<span class="pos">적중</span>':'<span class="neg">실패</span>'}</div>
+ ${s.legs.map(l=>`<p><b>${esc(l.label)}</b><br>${l.side} @ ${l.odds} <span class="tag">${l.league} · 모델 ${pct(l.model)}${l.market==null?'':` / 시장 ${pct(l.market)}`}${l.push>.001?` · 환급 ${pct(l.push)}`:''}</span> <span class="tag warn">${esc(l.warn)}</span></p>`).join('')}
  <div>추정 적중 확률 <b>${pct(s.p)}</b> · 기대값 <b class="${s.ev<0?'neg':'pos'}">${(s.ev*100).toFixed(1)}%</b></div>
- <div class="tag">${stake.toLocaleString()}원 → 적중 시 ${Math.round(stake*s.odds).toLocaleString()}원 · 장기 평균 손익 ${Math.round(stake*s.ev).toLocaleString()}원</div></div>`).join('')||'<p class="warn">오늘은 패스. 조건에 맞는 조합이 없습니다.</p>')+
+ <div class="tag">${stake.toLocaleString()}원 → 적중 시 ${Math.round(stake*s.odds).toLocaleString()}원 · 장기 평균 손익 ${Math.round(stake*s.ev).toLocaleString()}원</div><p><button type="button" data-rec="${n}">기록</button></p></div>`).join('')+r.none.map(n=>`<p class="warn">${n}폴 패스: 배당·기대값 조건에 맞는 조합이 없습니다.</p>`).join(''))+
  `<p class="tag">계산에 쓴 경기 ${r.used}개, 제외 ${r.skipped}개(배당 미입력·낡은 데이터·표본 부족). 과거 검증에서 꾸준한 수익이 확인된 방식은 없습니다.</p>`}catch(e){fail(e)}};
 $('csv').onchange=async e=>{try{let rows=[];for(const f of e.target.files)rows=rows.concat(parseCSV(await f.text()));
  rows=rows.filter(r=>r[1]>='2026-08-01');const all=store.get('imported',[]).concat(rows);
  const uniq=[...new Map(all.map(r=>[r.slice(0,4).join('|'),r])).values()];mergeRows(rows);
  const kept=store.set('imported',uniq);e.target.value='';await start();say(`${rows.length}경기를 반영했습니다.${kept?'':' (이 브라우저에는 저장되지 않아 새로 열면 다시 불러와야 합니다)'}`)}catch(x){fail(x)}};
-init().catch(fail);
+
+// ---------- 기록장 · 월 손실 한도 ----------
+let JOURNAL=[], LIMIT={value:50000,month:'',next:null}, LAST=null;
+try{JOURNAL=JSON.parse(localStorage.getItem('journal')||'[]');LIMIT=JSON.parse(localStorage.getItem('limit')||'null')||LIMIT}catch(e){}
+const nowMonth=()=>new Date(Date.now()+9*36e5).toISOString().slice(0,7);
+const saveJ=()=>{try{localStorage.setItem('journal',JSON.stringify(JOURNAL));localStorage.setItem('limit',JSON.stringify(LIMIT))}catch(e){say('이 브라우저에는 저장되지 않습니다. 백업 파일을 내려받으세요.')}};
+if(LIMIT.month!==nowMonth()){if(LIMIT.next!=null){LIMIT.value=LIMIT.next;LIMIT.next=null}LIMIT.month=nowMonth()}
+const spent=()=>monthLoss(JOURNAL.map(e=>({...e,date:e.month})),nowMonth());
+const locked=()=>spent()>=LIMIT.value;
+const won=n=>Math.round(n).toLocaleString()+'원';
+function drawJournal(){
+ const done=JOURNAL.filter(e=>payout(e)!=null), inn=done.reduce((s,e)=>s+e.stake,0), out=done.reduce((s,e)=>s+payout(e),0);
+ const by={};for(const e of JOURNAL)for(const l of e.legs){const f=e.manual!=null?null:legFactor(l);if(f==null)continue;const b=by[marketName(l.key)]??=[0,0,0];b[0]++;b[1]+=f>1?1:0;b[2]+=f-1}
+ $('limitv').value=LIMIT.next??LIMIT.value;
+ $('limitinfo').innerHTML=`이번 달 손실(대기 금액 포함) <b class="${locked()?'neg':''}">${won(Math.max(spent(),0))}</b> / 한도 ${won(LIMIT.value)}${LIMIT.next!=null?` · 다음 달부터 ${won(LIMIT.next)}`:''}`;
+ $('jsum').innerHTML=`정산 ${done.length}건 · 건 돈 ${won(inn)} · 돌려받은 돈 ${won(out)} · 손익 <b class="${out<inn?'neg':'pos'}">${won(out-inn)}</b>${inn?` (${((out/inn-1)*100).toFixed(1)}%)`:''}`+
+  (Object.keys(by).length?`<br>시장별 선택 1개 기준: `+Object.entries(by).map(([k,v])=>`${k} ${v[1]}/${v[0]} 적중, 수익률 ${(v[2]/v[0]*100).toFixed(0)}%`).join(' · '):'');
+ $('jlist').innerHTML=JOURNAL.map((e,i)=>{const p=payout(e);return `<tr><td>${esc(e.date)}</td><td>${e.legs.map(l=>esc(`${l.label} ${l.side} @${l.odds}`)).join('<br>')}</td><td><input type="number" step="0.01" data-j="${i}" data-f="odds" value="${e.odds}" style="width:80px" aria-label="구매 배당"></td><td><input type="number" data-j="${i}" data-f="stake" value="${e.stake}" style="width:90px" aria-label="금액"></td><td><input type="number" data-j="${i}" data-f="manual" value="${e.manual??''}" placeholder="${p??'대기'}" style="width:100px" aria-label="실제 환급액"></td><td class="${p==null?'':p<e.stake?'neg':'pos'}">${p==null?'대기':won(p-e.stake)}</td><td><button type="button" data-jdel="${i}">삭제</button></td></tr>`}).join('')||'<tr><td colspan="7">기록이 없습니다. 추천 카드의 "기록" 버튼을 누르세요.</td></tr>';
+}
+$('jlist').onchange=e=>{const {j,f}=e.target.dataset;if(j==null)return;const v=e.target.value===''?null:+e.target.value;if(f!=='manual'&&!(v>0))return drawJournal();JOURNAL[j][f]=v;saveJ();drawJournal()};
+$('jlist').onclick=e=>{const i=e.target.dataset.jdel;if(i!=null&&confirm('이 기록을 지울까요?')){JOURNAL.splice(+i,1);saveJ();drawJournal()}};
+$('limitv').onchange=e=>{const v=Math.max(+e.target.value||0,0);if(v<=LIMIT.value){LIMIT.value=v;LIMIT.next=null}else{LIMIT.next=v}saveJ();drawJournal()};
+$('slips').addEventListener('click',e=>{const i=e.target.dataset.rec;if(i==null)return;const s=LAST.slips[i], stake=LAST.stake;
+ if(!(stake>0))return say('금액을 입력하세요.');
+ if(spent()+stake>LIMIT.value)return say(`월 손실 한도를 넘게 되어 기록할 수 없습니다. 남은 금액 ${won(Math.max(LIMIT.value-spent(),0))}`);
+ JOURNAL.unshift({date:LAST.date,month:nowMonth(),odds:+s.odds.toFixed(2),stake,manual:null,legs:s.legs.map(l=>{const [date,div,home,away]=l.match.split('|');return{date,div,home,away,key:l.key,pick:l.pick,odds:l.odds,side:l.side,label:l.label}})});
+ saveJ();drawJournal();e.target.disabled=true;e.target.textContent='기록됨'});
+$('jexp').onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify({journal:JOURNAL,limit:LIMIT})],{type:'application/json'}));a.download='pickroom-journal.json';a.click()};
+$('jimp').onchange=async e=>{try{const d=JSON.parse(await e.target.files[0].text());if(!Array.isArray(d.journal))throw 0;
+ const key=x=>JSON.stringify([x.date,x.legs]);const have=new Set(JOURNAL.map(key));JOURNAL.push(...d.journal.filter(x=>!have.has(key(x))));saveJ();drawJournal()}catch(x){say('기록 백업 파일이 아닙니다.')}e.target.value=''};
+init().then(drawJournal).catch(fail);
 </script></body></html>
