@@ -35,7 +35,7 @@ E0,2026-08-21,Arsenal,Riccardo Calafiori,DEF,80,0,1,0.04,0.09,,,0,0.06,31,5,4.0,
 E0,2026-08-21,Arsenal,Piero Hincapié,DEF,9,0,0,0.0,0.0,,,0,0.15,3,0,0.0,0.5,a,
 E0,2026-08-21,Arsenal,Benjamin White,DEF,90,0,1,0.18,0.21,,,0,0.2,37,5,13.0,26.8,a,
 E0,2026-08-21,Arsenal,Cristhian Mosquera,DEF,90,0,0,0.0,0.0,,,0,0.2,27,6,0.0,0.6,a,
-E0,2026-08-21,Arsenal,Bukayo Saka,MID,67,1,0,0.64,0.08,,,0,0.06,36,7,33.0,26.1,i,Thigh injury - Expected back 30 Dec
+E0,2026-08-21,Arsenal,Bukayo Saka,MID,67,1,0,0.64,0.08,,,0,0.06,36,7,33.0,26.1,i,Thigh injury - Expected back 2 Jan
 E0,2026-08-21,Arsenal,Declan Rice,MID,67,0,0,0.07,0.08,,,0,0.06,10,6,2.0,6.4,a,
 E0,2026-08-21,Arsenal,Eberechi Eze,MID,14,0,0,0.04,0.0,,,0,0.15,4,2,1.0,1.8,a,
 E0,2026-08-21,Arsenal,Martin Ødegaard,MID,75,1,0,0.21,0.1,,,0,0.06,41,8,31.0,41.5,a,
@@ -224,7 +224,7 @@ E0,2026-08-21,Coventry,Norman Bassette,FWD,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,H
 E0,2026-08-22,Crystal Palace,Dean Henderson,GK,90,0,0,0.0,0.0,,,3,1.12,14,0,0.0,0.0,a,
 E0,2026-08-22,Crystal Palace,Walter Benítez,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-08-24,Chelsea,Maxence Lacroix,DEF,90,0,1,0.0,0.2,,,0,1.33,25,12,2.0,11.2,a,
-E0,2026-08-22,Nott'm Forest,Daniel Muñoz Mejía,DEF,54,0,0,0.23,0.01,,,0,0.84,-4,4,21.0,1.8,a,
+E0,2026-08-22,Nott'm Forest,Daniel Muñoz Mejía,DEF,54,0,0,0.23,0.01,,,0,0.84,-4,4,21.0,1.8,d,Knee injury - 75% chance of playing
 E0,2026-08-22,Crystal Palace,Chris Richards,DEF,90,0,0,0.0,0.0,,,0,1.12,13,16,0.0,0.7,a,
 E0,2026-08-22,Crystal Palace,Jaydee Canvot,DEF,90,0,0,0.05,0.01,,,0,1.12,9,8,5.0,5.7,a,
 E0,2026-08-22,Crystal Palace,Tyrick Mitchell,DEF,90,0,0,0.0,0.01,,,0,1.12,9,5,2.0,13.8,a,
@@ -303,7 +303,7 @@ E0,2026-08-22,Hull,Thimothée Lo-Tutala,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,H
 E0,2026-08-22,Hull,John Egan,DEF,90,0,0,0.0,0.0,,,0,1.83,27,21,2.0,0.1,a,
 E0,2026-08-22,Hull,Charlie Hughes,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-08-22,Hull,Semi Ajayi,DEF,63,1,0,0.52,0.0,,,0,0.86,39,7,35.0,0.2,a,
-E0,2026-08-22,Hull,Lewie Coyle,DEF,69,0,0,0.0,0.01,,,0,1.16,23,2,0.0,11.3,i,Concussion - Expected back 29 Dec
+E0,2026-08-22,Hull,Lewie Coyle,DEF,69,0,0,0.0,0.01,,,0,1.16,23,2,0.0,11.3,d,Concussion - 25% chance of playing
 E0,2026-08-22,Hull,Cody Drameh,DEF,20,0,0,0.05,0.0,,,0,0.67,4,3,1.0,0.0,u,Has joined Genoa permanently
 E0,2026-08-22,Hull,Ryan Giles,DEF,84,0,0,0.02,0.07,,,0,1.76,24,6,4.0,18.8,d,Calf injury - 50% chance of playing
 E0,2026-08-22,Hull,Matty Jacob,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Newport County on loan until January
@@ -497,7 +497,7 @@ E0,2026-08-22,Nott'm Forest,Felipe Rodrigues da Silva,DEF,0,0,0,0.0,0.0,,,0,0.0,
 E0,2026-08-22,Nott'm Forest,Nikola Milenković,DEF,90,0,0,0.11,0.02,,,0,0.47,4,7,14.0,0.6,a,
 E0,2026-08-22,Nott'm Forest,Murillo Costa dos Santos,DEF,90,0,0,0.0,0.28,,,0,0.47,15,14,0.0,25.9,a,
 E0,2026-08-22,Nott'm Forest,Ola Aina,DEF,73,0,0,0.04,0.17,,,0,0.34,24,2,11.0,35.6,a,
-E0,2026-08-22,Nott'm Forest,Jair Paula da Cunha Filho,DEF,90,0,0,0.0,0.0,,,0,0.47,5,8,0.0,1.3,a,
+E0,2026-08-22,Nott'm Forest,Jair Paula da Cunha Filho,DEF,90,0,0,0.0,0.0,,,0,0.47,5,8,0.0,1.3,d,Knee injury - 75% chance of playing
 E0,2026-08-22,Nott'm Forest,Nicolò Savona,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Knee injury - Unknown return date
 E0,2026-08-22,Nott'm Forest,Omar Richards,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-08-22,Nott'm Forest,Zach Abbott,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Southampton on loan for the rest of the season
@@ -510,7 +510,7 @@ E0,2026-08-22,Nott'm Forest,Dan Ndoye,MID,61,0,0,0.0,0.0,,,0,0.25,5,3,0.0,2.5,a,
 E0,2026-08-22,Nott'm Forest,Omari Hutchinson,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined AC Milan on loan for the rest of the season
 E0,2026-08-22,Nott'm Forest,Dilane Bakwa,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Lille on loan for the rest of the season
 E0,2026-08-22,Nott'm Forest,James McAtee,MID,73,0,0,0.0,0.16,,,0,0.34,18,8,0.0,42.5,a,
-E0,2026-08-22,Nott'm Forest,Nicolás Domínguez,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Muscular injury - 75% chance of playing
+E0,2026-08-22,Nott'm Forest,Nicolás Domínguez,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-08-22,Nott'm Forest,Ibrahim Sangaré,MID,90,0,0,0.03,0.01,,,0,0.47,10,6,3.0,13.0,a,
 E0,2026-08-22,Nott'm Forest,Ryan Yates,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-08-22,Nott'm Forest,Chris Wood,FWD,28,0,0,0.12,0.01,,,0,0.22,3,1,3.0,2.4,i,Hamstring injury - Expected back 5 Jan
@@ -520,7 +520,7 @@ E0,2026-08-22,Nott'm Forest,Arnaud Kalimuendo,FWD,1,0,0,0.0,0.0,,,0,0.0,3,0,0.0,
 E0,2026-08-22,Tottenham,Guglielmo Vicario,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Juventus on loan for the rest of the season
 E0,2026-08-22,Tottenham,Brandon Austin,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-08-22,Tottenham,Antonín Kinský,GK,90,0,0,0.0,0.0,,,5,3.87,15,0,0.0,0.0,a,
-E0,2026-08-22,Tottenham,Martin Dubravka,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
+E0,2026-08-22,Tottenham,Martin Dubravka,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Unspecified injury - Expected back 3 Jan
 E0,2026-08-22,Tottenham,Marcos Senesi Barón,DEF,90,0,0,0.0,0.02,,,0,3.87,10,16,0.0,2.2,a,
 E0,2026-08-22,Tottenham,Pedro Porro Sauceda,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-08-22,Tottenham,Cristian Romero,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Atletico Madrid permanently
@@ -581,7 +581,7 @@ E0,2026-08-22,Ipswich,Kayne van Oevelen,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,H
 E0,2026-08-22,Crystal Palace,Remi Matthews,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-08-22,Hull,Matt Targett,DEF,5,0,0,0.0,0.0,,,0,0.07,3,0,0.0,0.0,i,Ankle injury - Unknown return date
 E0,2026-08-21,Arsenal,Christos Tzolis,MID,75,0,1,0.19,0.14,,,0,0.06,30,6,30.0,39.8,a,
-E0,2026-08-22,Nott'm Forest,Xaver Schlager,MID,16,0,0,0.0,0.0,,,0,0.13,3,1,2.0,1.0,a,
+E0,2026-08-22,Nott'm Forest,Xaver Schlager,MID,16,0,0,0.0,0.0,,,0,0.13,3,1,2.0,1.0,d,Knee injury - 75% chance of playing
 E0,2026-08-23,Newcastle,Aladji Bamba,MID,14,0,0,0.0,0.0,,,0,1.04,5,2,0.0,0.0,a,
 E0,2026-08-24,Chelsea,Mike Penders,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-08-24,Chelsea,Aaron Anselmino,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Thigh injury - Unknown return date
@@ -645,7 +645,7 @@ E0,2026-08-31,Arsenal,Riccardo Calafiori,DEF,90,0,1,0.11,0.46,,,0,0.33,30,3,9.0,
 E0,2026-08-31,Arsenal,Piero Hincapié,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-08-31,Arsenal,Benjamin White,DEF,90,0,0,0.0,0.05,,,0,0.33,26,4,0.0,20.3,a,
 E0,2026-08-31,Arsenal,Cristhian Mosquera,DEF,78,0,0,0.0,0.01,,,0,0.33,25,4,0.0,1.4,a,
-E0,2026-08-31,Arsenal,Bukayo Saka,MID,90,1,0,0.63,0.04,,,0,0.33,46,11,44.0,8.0,i,Thigh injury - Expected back 30 Dec
+E0,2026-08-31,Arsenal,Bukayo Saka,MID,90,1,0,0.63,0.04,,,0,0.33,46,11,44.0,8.0,i,Thigh injury - Expected back 2 Jan
 E0,2026-08-31,Arsenal,Declan Rice,MID,84,0,0,0.0,0.1,,,0,0.33,19,12,0.0,27.6,a,
 E0,2026-08-31,Arsenal,Eberechi Eze,MID,45,0,0,0.0,0.07,,,0,0.24,6,3,2.0,2.0,a,
 E0,2026-08-31,Arsenal,Martin Ødegaard,MID,70,0,0,0.08,0.07,,,0,0.33,13,5,5.0,6.8,a,
@@ -834,7 +834,7 @@ E0,2026-08-29,Coventry,Norman Bassette,FWD,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,H
 E0,2026-08-28,Crystal Palace,Dean Henderson,GK,90,0,0,0.0,0.0,,,4,2.21,4,0,0.0,0.0,a,
 E0,2026-08-28,Crystal Palace,Walter Benítez,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-08-30,Chelsea,Maxence Lacroix,DEF,90,0,0,0.02,0.0,,,0,1.41,-3,9,6.0,0.1,a,
-E0,2026-08-29,Nott'm Forest,Daniel Muñoz Mejía,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
+E0,2026-08-29,Nott'm Forest,Daniel Muñoz Mejía,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Knee injury - 75% chance of playing
 E0,2026-08-28,Crystal Palace,Chris Richards,DEF,90,0,0,0.04,0.0,,,0,2.21,-4,6,17.0,0.1,a,
 E0,2026-08-28,Crystal Palace,Jaydee Canvot,DEF,90,0,0,0.0,0.0,,,0,2.21,-1,7,0.0,0.5,a,
 E0,2026-08-28,Crystal Palace,Tyrick Mitchell,DEF,90,0,0,0.11,0.16,,,0,2.21,-8,5,7.0,21.6,a,
@@ -913,7 +913,7 @@ E0,2026-08-29,Hull,Thimothée Lo-Tutala,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,H
 E0,2026-08-29,Hull,John Egan,DEF,90,0,0,0.0,0.0,,,0,1.29,25,13,0.0,0.4,a,
 E0,2026-08-29,Hull,Charlie Hughes,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-08-29,Hull,Semi Ajayi,DEF,90,0,0,0.0,0.0,,,0,1.29,24,7,0.0,0.8,a,
-E0,2026-08-29,Hull,Lewie Coyle,DEF,45,0,0,0.0,0.0,,,0,1.09,2,4,0.0,0.3,i,Concussion - Expected back 29 Dec
+E0,2026-08-29,Hull,Lewie Coyle,DEF,45,0,0,0.0,0.0,,,0,1.09,2,4,0.0,0.3,d,Concussion - 25% chance of playing
 E0,2026-08-29,Hull,Cody Drameh,DEF,45,0,0,0.0,0.0,,,0,0.2,4,3,0.0,0.4,u,Has joined Genoa permanently
 E0,2026-08-29,Hull,Ryan Giles,DEF,90,0,0,0.0,0.07,,,0,1.29,21,2,2.0,15.0,d,Calf injury - 50% chance of playing
 E0,2026-08-29,Hull,Matty Jacob,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Newport County on loan until January
@@ -1107,7 +1107,7 @@ E0,2026-08-29,Nott'm Forest,Felipe Rodrigues da Silva,DEF,0,0,0,0.0,0.0,,,0,0.0,
 E0,2026-08-29,Nott'm Forest,Nikola Milenković,DEF,90,0,0,0.0,0.0,,,0,1.75,3,13,0.0,0.0,a,
 E0,2026-08-29,Nott'm Forest,Murillo Costa dos Santos,DEF,90,0,0,0.18,0.0,,,0,1.75,2,6,8.0,0.3,a,
 E0,2026-08-29,Nott'm Forest,Ola Aina,DEF,85,0,0,0.0,0.35,,,0,1.75,2,5,4.0,15.5,a,
-E0,2026-08-29,Nott'm Forest,Jair Paula da Cunha Filho,DEF,90,0,0,0.0,0.0,,,0,1.75,6,8,0.0,0.4,a,
+E0,2026-08-29,Nott'm Forest,Jair Paula da Cunha Filho,DEF,90,0,0,0.0,0.0,,,0,1.75,6,8,0.0,0.4,d,Knee injury - 75% chance of playing
 E0,2026-08-29,Nott'm Forest,Nicolò Savona,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Knee injury - Unknown return date
 E0,2026-08-29,Nott'm Forest,Omar Richards,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-08-29,Nott'm Forest,Zach Abbott,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Southampton on loan for the rest of the season
@@ -1120,7 +1120,7 @@ E0,2026-08-29,Nott'm Forest,Dan Ndoye,MID,65,1,0,0.35,0.63,,,0,1.42,30,9,36.0,23
 E0,2026-08-29,Nott'm Forest,Omari Hutchinson,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined AC Milan on loan for the rest of the season
 E0,2026-08-29,Nott'm Forest,Dilane Bakwa,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Lille on loan for the rest of the season
 E0,2026-08-29,Nott'm Forest,James McAtee,MID,90,0,0,0.0,0.16,,,0,1.75,16,8,0.0,18.5,a,
-E0,2026-08-29,Nott'm Forest,Nicolás Domínguez,MID,1,0,0,0.0,0.0,,,0,0.0,3,0,0.0,0.0,d,Muscular injury - 75% chance of playing
+E0,2026-08-29,Nott'm Forest,Nicolás Domínguez,MID,1,0,0,0.0,0.0,,,0,0.0,3,0,0.0,0.0,a,
 E0,2026-08-29,Nott'm Forest,Ibrahim Sangaré,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-08-29,Nott'm Forest,Ryan Yates,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-08-29,Nott'm Forest,Chris Wood,FWD,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Hamstring injury - Expected back 5 Jan
@@ -1130,7 +1130,7 @@ E0,2026-08-29,Nott'm Forest,Arnaud Kalimuendo,FWD,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,
 E0,2026-08-29,Tottenham,Guglielmo Vicario,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Juventus on loan for the rest of the season
 E0,2026-08-29,Tottenham,Brandon Austin,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-08-29,Tottenham,Antonín Kinský,GK,90,0,0,0.0,0.0,,,0,0.72,4,0,0.0,0.0,a,
-E0,2026-08-29,Tottenham,Martin Dubravka,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
+E0,2026-08-29,Tottenham,Martin Dubravka,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Unspecified injury - Expected back 3 Jan
 E0,2026-08-29,Tottenham,Marcos Senesi Barón,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-08-29,Tottenham,Pedro Porro Sauceda,DEF,90,0,0,0.33,0.1,,,0,0.72,1,4,21.0,7.9,a,
 E0,2026-08-29,Tottenham,Cristian Romero,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Atletico Madrid permanently
@@ -1191,7 +1191,7 @@ E0,2026-08-30,Ipswich,Kayne van Oevelen,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,H
 E0,2026-08-28,Crystal Palace,Remi Matthews,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-08-29,Hull,Matt Targett,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Ankle injury - Unknown return date
 E0,2026-08-31,Arsenal,Christos Tzolis,MID,45,0,0,0.0,0.01,,,0,0.1,1,3,4.0,11.8,a,
-E0,2026-08-29,Nott'm Forest,Xaver Schlager,MID,90,0,0,0.05,0.0,,,0,1.75,15,15,7.0,0.7,a,
+E0,2026-08-29,Nott'm Forest,Xaver Schlager,MID,90,0,0,0.05,0.0,,,0,1.75,15,15,7.0,0.7,d,Knee injury - 75% chance of playing
 E0,2026-08-29,Newcastle,Aladji Bamba,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-08-30,Chelsea,Mike Penders,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-08-30,Chelsea,Aaron Anselmino,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Thigh injury - Unknown return date
@@ -1271,7 +1271,7 @@ E0,2026-09-06,Arsenal,Riccardo Calafiori,DEF,66,0,0,0.39,0.03,,,0,0.26,0,1,26.0,
 E0,2026-09-06,Arsenal,Piero Hincapié,DEF,23,0,0,0.0,0.0,,,0,0.13,3,3,2.0,0.5,a,
 E0,2026-09-06,Arsenal,Benjamin White,DEF,90,0,0,0.0,0.03,,,0,0.39,11,6,10.0,5.1,a,
 E0,2026-09-06,Arsenal,Cristhian Mosquera,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
-E0,2026-09-06,Arsenal,Bukayo Saka,MID,89,0,0,0.23,0.23,,,0,0.39,13,4,70.0,27.8,i,Thigh injury - Expected back 30 Dec
+E0,2026-09-06,Arsenal,Bukayo Saka,MID,89,0,0,0.23,0.23,,,0,0.39,13,4,70.0,27.8,i,Thigh injury - Expected back 2 Jan
 E0,2026-09-06,Arsenal,Declan Rice,MID,90,0,1,0.03,0.08,,,0,0.39,22,6,2.0,19.9,a,
 E0,2026-09-06,Arsenal,Eberechi Eze,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-09-06,Arsenal,Martin Ødegaard,MID,76,1,0,0.72,0.88,,,0,0.27,47,3,30.0,54.2,a,
@@ -1460,7 +1460,7 @@ E0,2026-09-05,Coventry,Norman Bassette,FWD,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,H
 E0,2026-09-05,Crystal Palace,Dean Henderson,GK,90,0,0,0.0,0.0,,,5,3.14,19,0,0.0,0.0,a,
 E0,2026-09-05,Crystal Palace,Walter Benítez,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-09-06,Chelsea,Maxence Lacroix,DEF,90,0,0,0.0,0.01,,,0,2.05,3,11,2.0,1.3,a,
-E0,2026-09-05,Nott'm Forest,Daniel Muñoz Mejía,DEF,31,0,0,0.03,0.0,,,0,0.26,5,1,4.0,0.8,a,
+E0,2026-09-05,Nott'm Forest,Daniel Muñoz Mejía,DEF,31,0,0,0.03,0.0,,,0,0.26,5,1,4.0,0.8,d,Knee injury - 75% chance of playing
 E0,2026-09-05,Crystal Palace,Chris Richards,DEF,90,0,0,0.04,0.0,,,0,3.14,8,9,7.0,0.5,a,
 E0,2026-09-05,Crystal Palace,Jaydee Canvot,DEF,90,0,0,0.0,0.0,,,0,3.14,4,9,0.0,1.9,a,
 E0,2026-09-05,Crystal Palace,Tyrick Mitchell,DEF,73,2,0,0.66,0.01,,,0,2.57,31,6,47.0,10.7,a,
@@ -1539,7 +1539,7 @@ E0,2026-09-05,Hull,Thimothée Lo-Tutala,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,H
 E0,2026-09-05,Hull,John Egan,DEF,90,0,0,0.0,0.0,,,0,1.93,18,7,0.0,0.1,a,
 E0,2026-09-05,Hull,Charlie Hughes,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-09-05,Hull,Semi Ajayi,DEF,90,0,0,0.0,0.0,,,0,1.93,17,6,0.0,0.7,a,
-E0,2026-09-05,Hull,Lewie Coyle,DEF,63,0,0,0.0,0.01,,,0,1.81,19,0,0.0,4.6,i,Concussion - Expected back 29 Dec
+E0,2026-09-05,Hull,Lewie Coyle,DEF,63,0,0,0.0,0.01,,,0,1.81,19,0,0.0,4.6,d,Concussion - 25% chance of playing
 E0,2026-09-05,Hull,Cody Drameh,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Genoa permanently
 E0,2026-09-05,Hull,Ryan Giles,DEF,90,0,0,0.0,0.04,,,0,1.93,30,4,0.0,26.4,d,Calf injury - 50% chance of playing
 E0,2026-09-05,Hull,Matty Jacob,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Newport County on loan until January
@@ -1733,7 +1733,7 @@ E0,2026-09-05,Nott'm Forest,Felipe Rodrigues da Silva,DEF,0,0,0,0.0,0.0,,,0,0.0,
 E0,2026-09-05,Nott'm Forest,Nikola Milenković,DEF,90,0,0,0.0,0.01,,,0,1.06,27,11,2.0,0.8,a,
 E0,2026-09-05,Nott'm Forest,Murillo Costa dos Santos,DEF,89,0,0,0.17,0.0,,,0,1.06,25,10,10.0,1.2,a,
 E0,2026-09-05,Nott'm Forest,Ola Aina,DEF,58,0,0,0.0,0.0,,,0,0.81,8,7,0.0,0.5,a,
-E0,2026-09-05,Nott'm Forest,Jair Paula da Cunha Filho,DEF,90,0,0,0.03,0.01,,,0,1.06,24,12,1.0,0.7,a,
+E0,2026-09-05,Nott'm Forest,Jair Paula da Cunha Filho,DEF,90,0,0,0.03,0.01,,,0,1.06,24,12,1.0,0.7,d,Knee injury - 75% chance of playing
 E0,2026-09-05,Nott'm Forest,Nicolò Savona,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Knee injury - Unknown return date
 E0,2026-09-05,Nott'm Forest,Omar Richards,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-09-05,Nott'm Forest,Zach Abbott,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Southampton on loan for the rest of the season
@@ -1746,7 +1746,7 @@ E0,2026-09-05,Nott'm Forest,Dan Ndoye,MID,58,0,0,0.0,0.0,,,0,0.81,5,5,0.0,0.3,a,
 E0,2026-09-05,Nott'm Forest,Omari Hutchinson,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined AC Milan on loan for the rest of the season
 E0,2026-09-05,Nott'm Forest,Dilane Bakwa,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Lille on loan for the rest of the season
 E0,2026-09-05,Nott'm Forest,James McAtee,MID,90,0,0,0.13,0.22,,,0,1.06,22,7,10.0,59.5,a,
-E0,2026-09-05,Nott'm Forest,Nicolás Domínguez,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Muscular injury - 75% chance of playing
+E0,2026-09-05,Nott'm Forest,Nicolás Domínguez,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-09-05,Nott'm Forest,Ibrahim Sangaré,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-09-05,Nott'm Forest,Ryan Yates,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-09-05,Nott'm Forest,Chris Wood,FWD,16,0,0,0.0,0.0,,,0,0.18,3,0,0.0,0.1,i,Hamstring injury - Expected back 5 Jan
@@ -1756,7 +1756,7 @@ E0,2026-09-05,Nott'm Forest,Arnaud Kalimuendo,FWD,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,
 E0,2026-09-05,Tottenham,Guglielmo Vicario,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Juventus on loan for the rest of the season
 E0,2026-09-05,Tottenham,Brandon Austin,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-09-05,Tottenham,Antonín Kinský,GK,90,0,0,0.0,0.0,,,1,0.92,24,0,0.0,10.0,a,
-E0,2026-09-05,Tottenham,Martin Dubravka,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
+E0,2026-09-05,Tottenham,Martin Dubravka,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Unspecified injury - Expected back 3 Jan
 E0,2026-09-05,Tottenham,Marcos Senesi Barón,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-09-05,Tottenham,Pedro Porro Sauceda,DEF,90,0,0,0.03,0.06,,,0,0.92,28,4,6.0,35.8,a,
 E0,2026-09-05,Tottenham,Cristian Romero,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Atletico Madrid permanently
@@ -1817,7 +1817,7 @@ E0,2026-09-04,Ipswich,Kayne van Oevelen,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,H
 E0,2026-09-05,Crystal Palace,Remi Matthews,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-09-05,Hull,Matt Targett,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Ankle injury - Unknown return date
 E0,2026-09-06,Arsenal,Christos Tzolis,MID,90,0,1,0.0,0.2,,,0,0.39,31,8,4.0,50.0,a,
-E0,2026-09-05,Nott'm Forest,Xaver Schlager,MID,90,0,0,0.03,0.06,,,0,1.06,18,10,1.0,2.3,a,
+E0,2026-09-05,Nott'm Forest,Xaver Schlager,MID,90,0,0,0.03,0.06,,,0,1.06,18,10,1.0,2.3,d,Knee injury - 75% chance of playing
 E0,2026-09-05,Newcastle,Aladji Bamba,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-09-06,Chelsea,Mike Penders,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-09-06,Chelsea,Aaron Anselmino,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Thigh injury - Unknown return date
@@ -1925,7 +1925,7 @@ E0,2026-09-12,Arsenal,Riccardo Calafiori,DEF,90,0,0,0.06,0.01,,,0,1.8,18,4,7.0,1
 E0,2026-09-12,Arsenal,Piero Hincapié,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-09-12,Arsenal,Benjamin White,DEF,45,0,0,0.0,0.0,,,0,0.23,4,3,6.0,0.8,a,
 E0,2026-09-12,Arsenal,Cristhian Mosquera,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
-E0,2026-09-12,Arsenal,Bukayo Saka,MID,90,1,0,1.38,0.08,,,0,1.8,28,7,57.0,16.9,i,Thigh injury - Expected back 30 Dec
+E0,2026-09-12,Arsenal,Bukayo Saka,MID,90,1,0,1.38,0.08,,,0,1.8,28,7,57.0,16.9,i,Thigh injury - Expected back 2 Jan
 E0,2026-09-12,Arsenal,Declan Rice,MID,80,0,1,0.0,0.37,,,0,1.41,27,10,0.0,36.4,a,
 E0,2026-09-12,Arsenal,Eberechi Eze,MID,9,0,0,0.0,0.0,,,0,0.4,3,0,2.0,0.0,a,
 E0,2026-09-12,Arsenal,Martin Ødegaard,MID,84,0,0,0.0,0.25,,,0,1.8,26,5,2.0,58.2,a,
@@ -2114,7 +2114,7 @@ E0,2026-09-13,Coventry,Norman Bassette,FWD,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,H
 E0,2026-09-12,Crystal Palace,Dean Henderson,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-09-12,Crystal Palace,Walter Benítez,GK,90,0,0,0.0,0.0,,,3,1.68,3,0,0.0,0.0,a,
 E0,2026-09-12,Chelsea,Maxence Lacroix,DEF,4,0,0,0.0,0.0,,,0,0.49,4,3,0.0,0.0,a,
-E0,2026-09-12,Nott'm Forest,Daniel Muñoz Mejía,DEF,90,0,0,0.22,0.18,,,0,0.82,23,7,39.0,55.9,a,
+E0,2026-09-12,Nott'm Forest,Daniel Muñoz Mejía,DEF,90,0,0,0.22,0.18,,,0,0.82,23,7,39.0,55.9,d,Knee injury - 75% chance of playing
 E0,2026-09-12,Crystal Palace,Chris Richards,DEF,90,0,0,0.0,0.06,,,0,1.68,2,13,0.0,5.9,a,
 E0,2026-09-12,Crystal Palace,Jaydee Canvot,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-09-12,Crystal Palace,Tyrick Mitchell,DEF,76,0,0,0.0,0.06,,,0,1.13,6,1,0.0,18.1,a,
@@ -2193,7 +2193,7 @@ E0,2026-09-12,Hull,Thimothée Lo-Tutala,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,H
 E0,2026-09-12,Hull,John Egan,DEF,90,0,0,0.04,0.0,,,0,0.91,-1,14,6.0,0.5,a,
 E0,2026-09-12,Hull,Charlie Hughes,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-09-12,Hull,Semi Ajayi,DEF,90,0,0,0.13,0.0,,,0,0.91,-6,3,6.0,1.3,a,
-E0,2026-09-12,Hull,Lewie Coyle,DEF,81,0,0,0.13,0.01,,,0,0.72,2,3,5.0,10.9,i,Concussion - Expected back 29 Dec
+E0,2026-09-12,Hull,Lewie Coyle,DEF,81,0,0,0.13,0.01,,,0,0.72,2,3,5.0,10.9,d,Concussion - 25% chance of playing
 E0,2026-09-12,Hull,Cody Drameh,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Genoa permanently
 E0,2026-09-12,Hull,Ryan Giles,DEF,90,0,1,0.0,0.17,,,0,0.91,20,7,0.0,33.5,d,Calf injury - 50% chance of playing
 E0,2026-09-12,Hull,Matty Jacob,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Newport County on loan until January
@@ -2387,7 +2387,7 @@ E0,2026-09-12,Nott'm Forest,Felipe Rodrigues da Silva,DEF,0,0,0,0.0,0.0,,,0,0.0,
 E0,2026-09-12,Nott'm Forest,Nikola Milenković,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-09-12,Nott'm Forest,Murillo Costa dos Santos,DEF,90,0,1,0.0,0.01,,,0,0.82,18,12,0.0,10.9,a,
 E0,2026-09-12,Nott'm Forest,Ola Aina,DEF,90,0,0,0.0,0.01,,,0,0.82,11,8,0.0,1.7,a,
-E0,2026-09-12,Nott'm Forest,Jair Paula da Cunha Filho,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
+E0,2026-09-12,Nott'm Forest,Jair Paula da Cunha Filho,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Knee injury - 75% chance of playing
 E0,2026-09-12,Nott'm Forest,Nicolò Savona,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Knee injury - Unknown return date
 E0,2026-09-12,Nott'm Forest,Omar Richards,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-09-12,Nott'm Forest,Zach Abbott,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Southampton on loan for the rest of the season
@@ -2400,7 +2400,7 @@ E0,2026-09-12,Nott'm Forest,Dan Ndoye,MID,74,0,0,0.7,0.25,,,0,0.73,1,2,38.0,12.5
 E0,2026-09-12,Nott'm Forest,Omari Hutchinson,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined AC Milan on loan for the rest of the season
 E0,2026-09-12,Nott'm Forest,Dilane Bakwa,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Lille on loan for the rest of the season
 E0,2026-09-12,Nott'm Forest,James McAtee,MID,81,0,0,0.03,0.38,,,0,0.73,18,12,10.0,27.3,a,
-E0,2026-09-12,Nott'm Forest,Nicolás Domínguez,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Muscular injury - 75% chance of playing
+E0,2026-09-12,Nott'm Forest,Nicolás Domínguez,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-09-12,Nott'm Forest,Ibrahim Sangaré,MID,8,0,0,0.06,0.01,,,0,0.09,2,2,2.0,0.4,a,
 E0,2026-09-12,Nott'm Forest,Ryan Yates,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-09-12,Nott'm Forest,Chris Wood,FWD,1,0,0,0.0,0.0,,,0,0.09,3,0,0.0,0.0,i,Hamstring injury - Expected back 5 Jan
@@ -2410,7 +2410,7 @@ E0,2026-09-12,Nott'm Forest,Arnaud Kalimuendo,FWD,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,
 E0,2026-09-12,Tottenham,Guglielmo Vicario,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Juventus on loan for the rest of the season
 E0,2026-09-12,Tottenham,Brandon Austin,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-09-12,Tottenham,Antonín Kinský,GK,90,0,0,0.0,0.0,,,3,1.11,29,0,0.0,0.0,a,
-E0,2026-09-12,Tottenham,Martin Dubravka,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
+E0,2026-09-12,Tottenham,Martin Dubravka,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Unspecified injury - Expected back 3 Jan
 E0,2026-09-12,Tottenham,Marcos Senesi Barón,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-09-12,Tottenham,Pedro Porro Sauceda,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-09-12,Tottenham,Cristian Romero,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Atletico Madrid permanently
@@ -2471,7 +2471,7 @@ E0,2026-09-12,Ipswich,Kayne van Oevelen,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,H
 E0,2026-09-12,Crystal Palace,Remi Matthews,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-09-12,Hull,Matt Targett,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Ankle injury - Unknown return date
 E0,2026-09-12,Arsenal,Christos Tzolis,MID,80,0,0,0.0,0.13,,,0,1.41,10,3,2.0,7.3,a,
-E0,2026-09-12,Nott'm Forest,Xaver Schlager,MID,90,0,0,0.06,0.02,,,0,0.82,18,16,17.0,15.2,a,
+E0,2026-09-12,Nott'm Forest,Xaver Schlager,MID,90,0,0,0.06,0.02,,,0,0.82,18,16,17.0,15.2,d,Knee injury - 75% chance of playing
 E0,2026-09-14,Newcastle,Aladji Bamba,MID,10,0,0,0.0,0.0,,,0,0.11,4,2,0.0,0.3,a,
 E0,2026-09-12,Chelsea,Mike Penders,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-09-12,Chelsea,Aaron Anselmino,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Thigh injury - Unknown return date
@@ -2584,7 +2584,7 @@ E0,2026-09-19,Arsenal,Riccardo Calafiori,DEF,90,0,0,0.07,0.03,,,0,1.31,-3,5,20.0
 E0,2026-09-19,Arsenal,Piero Hincapié,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-09-19,Arsenal,Benjamin White,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-09-19,Arsenal,Cristhian Mosquera,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
-E0,2026-09-19,Arsenal,Bukayo Saka,MID,80,0,0,0.34,0.55,,,0,1.0,14,2,36.0,46.8,i,Thigh injury - Expected back 30 Dec
+E0,2026-09-19,Arsenal,Bukayo Saka,MID,80,0,0,0.34,0.55,,,0,1.0,14,2,36.0,46.8,i,Thigh injury - Expected back 2 Jan
 E0,2026-09-19,Arsenal,Declan Rice,MID,90,0,0,0.02,0.06,,,0,1.31,13,8,1.0,18.1,a,
 E0,2026-09-19,Arsenal,Eberechi Eze,MID,17,0,0,0.0,0.02,,,0,0.54,5,0,4.0,2.1,a,
 E0,2026-09-19,Arsenal,Martin Ødegaard,MID,72,0,0,0.07,0.02,,,0,0.77,10,2,5.0,6.2,a,
@@ -2773,7 +2773,7 @@ E0,2026-09-19,Coventry,Norman Bassette,FWD,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,H
 E0,2026-09-20,Crystal Palace,Dean Henderson,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-09-20,Crystal Palace,Walter Benítez,GK,90,0,0,0.0,0.0,,,2,1.31,26,0,0.0,0.0,a,
 E0,2026-09-18,Chelsea,Maxence Lacroix,DEF,90,0,0,0.13,0.01,,,0,2.65,-1,12,4.0,1.3,a,
-E0,2026-09-19,Nott'm Forest,Daniel Muñoz Mejía,DEF,82,0,0,0.12,0.02,,,0,0.67,5,3,15.0,3.8,a,
+E0,2026-09-19,Nott'm Forest,Daniel Muñoz Mejía,DEF,82,0,0,0.12,0.02,,,0,0.67,5,3,15.0,3.8,d,Knee injury - 75% chance of playing
 E0,2026-09-20,Crystal Palace,Chris Richards,DEF,90,0,0,0.0,0.01,,,0,1.31,29,10,0.0,0.5,a,
 E0,2026-09-20,Crystal Palace,Jaydee Canvot,DEF,90,0,0,0.0,0.12,,,0,1.31,26,10,2.0,17.2,a,
 E0,2026-09-20,Crystal Palace,Tyrick Mitchell,DEF,90,0,0,0.0,0.02,,,0,1.31,30,8,6.0,3.7,a,
@@ -2852,7 +2852,7 @@ E0,2026-09-19,Hull,Thimothée Lo-Tutala,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,H
 E0,2026-09-19,Hull,John Egan,DEF,77,0,0,0.01,0.0,,,0,1.31,2,4,13.0,0.2,a,
 E0,2026-09-19,Hull,Charlie Hughes,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-09-19,Hull,Semi Ajayi,DEF,90,0,0,0.01,0.01,,,0,1.44,5,4,10.0,1.2,a,
-E0,2026-09-19,Hull,Lewie Coyle,DEF,90,0,0,0.0,0.04,,,0,1.44,3,2,6.0,2.8,i,Concussion - Expected back 29 Dec
+E0,2026-09-19,Hull,Lewie Coyle,DEF,90,0,0,0.0,0.04,,,0,1.44,3,2,6.0,2.8,d,Concussion - 25% chance of playing
 E0,2026-09-19,Hull,Cody Drameh,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Genoa permanently
 E0,2026-09-19,Hull,Ryan Giles,DEF,90,0,0,0.0,0.08,,,0,1.44,-1,5,0.0,38.8,d,Calf injury - 50% chance of playing
 E0,2026-09-19,Hull,Matty Jacob,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Newport County on loan until January
@@ -3046,7 +3046,7 @@ E0,2026-09-19,Nott'm Forest,Felipe Rodrigues da Silva,DEF,0,0,0,0.0,0.0,,,0,0.0,
 E0,2026-09-19,Nott'm Forest,Nikola Milenković,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-09-19,Nott'm Forest,Murillo Costa dos Santos,DEF,90,0,0,0.07,0.08,,,0,0.67,16,11,9.0,24.3,a,
 E0,2026-09-19,Nott'm Forest,Ola Aina,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
-E0,2026-09-19,Nott'm Forest,Jair Paula da Cunha Filho,DEF,90,0,0,0.02,0.01,,,0,0.67,5,8,1.0,11.8,a,
+E0,2026-09-19,Nott'm Forest,Jair Paula da Cunha Filho,DEF,90,0,0,0.02,0.01,,,0,0.67,5,8,1.0,11.8,d,Knee injury - 75% chance of playing
 E0,2026-09-19,Nott'm Forest,Nicolò Savona,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Knee injury - Unknown return date
 E0,2026-09-19,Nott'm Forest,Omar Richards,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-09-19,Nott'm Forest,Zach Abbott,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Southampton on loan for the rest of the season
@@ -3059,7 +3059,7 @@ E0,2026-09-19,Nott'm Forest,Dan Ndoye,MID,58,0,0,0.2,0.05,,,0,0.63,3,1,16.0,25.3
 E0,2026-09-19,Nott'm Forest,Omari Hutchinson,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined AC Milan on loan for the rest of the season
 E0,2026-09-19,Nott'm Forest,Dilane Bakwa,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Lille on loan for the rest of the season
 E0,2026-09-19,Nott'm Forest,James McAtee,MID,82,0,0,0.21,0.04,,,0,0.67,17,4,18.0,27.0,a,
-E0,2026-09-19,Nott'm Forest,Nicolás Domínguez,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Muscular injury - 75% chance of playing
+E0,2026-09-19,Nott'm Forest,Nicolás Domínguez,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-09-19,Nott'm Forest,Ibrahim Sangaré,MID,7,0,0,0.0,0.0,,,0,0.0,3,0,0.0,0.3,a,
 E0,2026-09-19,Nott'm Forest,Ryan Yates,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-09-19,Nott'm Forest,Chris Wood,FWD,17,0,0,0.0,0.0,,,0,0.04,4,0,0.0,2.3,i,Hamstring injury - Expected back 5 Jan
@@ -3069,7 +3069,7 @@ E0,2026-09-19,Nott'm Forest,Arnaud Kalimuendo,FWD,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,
 E0,2026-09-19,Tottenham,Guglielmo Vicario,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Juventus on loan for the rest of the season
 E0,2026-09-19,Tottenham,Brandon Austin,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-09-19,Tottenham,Antonín Kinský,GK,90,0,0,0.0,0.0,,,3,1.16,5,0,0.0,0.0,a,
-E0,2026-09-19,Tottenham,Martin Dubravka,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
+E0,2026-09-19,Tottenham,Martin Dubravka,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Unspecified injury - Expected back 3 Jan
 E0,2026-09-19,Tottenham,Marcos Senesi Barón,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-09-19,Tottenham,Pedro Porro Sauceda,DEF,18,0,0,0.01,0.0,,,0,0.04,4,1,1.0,3.9,a,
 E0,2026-09-19,Tottenham,Cristian Romero,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Atletico Madrid permanently
@@ -3130,7 +3130,7 @@ E0,2026-09-19,Ipswich,Kayne van Oevelen,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,H
 E0,2026-09-20,Crystal Palace,Remi Matthews,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-09-19,Hull,Matt Targett,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Ankle injury - Unknown return date
 E0,2026-09-19,Arsenal,Christos Tzolis,MID,72,0,0,0.0,0.07,,,0,0.77,9,3,6.0,6.2,a,
-E0,2026-09-19,Nott'm Forest,Xaver Schlager,MID,90,0,0,0.05,0.1,,,0,0.67,16,7,4.0,5.8,a,
+E0,2026-09-19,Nott'm Forest,Xaver Schlager,MID,90,0,0,0.05,0.1,,,0,0.67,16,7,4.0,5.8,d,Knee injury - 75% chance of playing
 E0,2026-09-19,Newcastle,Aladji Bamba,MID,3,0,0,0.0,0.0,,,0,0.14,3,4,0.0,0.1,a,
 E0,2026-09-18,Chelsea,Mike Penders,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-09-18,Chelsea,Aaron Anselmino,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Thigh injury - Unknown return date
@@ -3251,7 +3251,7 @@ E0,2026-10-10,Arsenal,Riccardo Calafiori,DEF,81,1,0,0.55,0.06,,,0,0.62,22,4,56.0
 E0,2026-10-10,Arsenal,Piero Hincapié,DEF,8,0,0,0.0,0.0,,,0,0.0,4,3,0.0,0.7,a,
 E0,2026-10-10,Arsenal,Benjamin White,DEF,62,0,1,0.0,0.17,,,0,0.6,20,4,2.0,13.7,a,
 E0,2026-10-10,Arsenal,Cristhian Mosquera,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
-E0,2026-10-10,Arsenal,Bukayo Saka,MID,90,0,0,0.41,0.06,,,0,0.62,9,8,22.0,27.5,i,Thigh injury - Expected back 30 Dec
+E0,2026-10-10,Arsenal,Bukayo Saka,MID,90,0,0,0.41,0.06,,,0,0.62,9,8,22.0,27.5,i,Thigh injury - Expected back 2 Jan
 E0,2026-10-10,Arsenal,Declan Rice,MID,90,0,1,0.0,0.08,,,0,0.62,28,10,10.0,15.9,a,
 E0,2026-10-10,Arsenal,Eberechi Eze,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-10-10,Arsenal,Martin Ødegaard,MID,89,0,0,0.82,0.12,,,0,0.62,12,6,54.0,8.7,a,
@@ -3440,7 +3440,7 @@ E0,2026-10-12,Coventry,Norman Bassette,FWD,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,H
 E0,2026-10-11,Crystal Palace,Dean Henderson,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-10-11,Crystal Palace,Walter Benítez,GK,90,0,0,0.0,0.0,,,4,3.34,19,0,0.0,0.0,a,
 E0,2026-10-10,Chelsea,Maxence Lacroix,DEF,90,0,0,0.0,0.0,,,0,1.38,13,8,0.0,0.5,a,
-E0,2026-10-11,Nott'm Forest,Daniel Muñoz Mejía,DEF,90,0,0,0.41,0.22,,,0,2.41,-3,8,14.0,29.0,a,
+E0,2026-10-11,Nott'm Forest,Daniel Muñoz Mejía,DEF,90,0,0,0.41,0.22,,,0,2.41,-3,8,14.0,29.0,d,Knee injury - 75% chance of playing
 E0,2026-10-11,Crystal Palace,Chris Richards,DEF,90,0,0,0.06,0.02,,,0,3.34,8,10,4.0,10.8,a,
 E0,2026-10-11,Crystal Palace,Jaydee Canvot,DEF,90,0,0,0.0,0.01,,,0,3.34,13,10,0.0,1.6,a,
 E0,2026-10-11,Crystal Palace,Tyrick Mitchell,DEF,90,0,0,0.01,0.01,,,0,3.34,17,13,11.0,5.8,a,
@@ -3519,7 +3519,7 @@ E0,2026-10-11,Hull,Thimothée Lo-Tutala,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,H
 E0,2026-10-11,Hull,John Egan,DEF,90,0,0,0.04,0.16,,,0,1.68,0,6,6.0,13.6,a,
 E0,2026-10-11,Hull,Charlie Hughes,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-10-11,Hull,Semi Ajayi,DEF,90,0,0,0.0,0.02,,,0,1.68,4,7,0.0,0.6,a,
-E0,2026-10-11,Hull,Lewie Coyle,DEF,90,0,0,0.0,0.0,,,0,1.68,2,2,2.0,1.8,i,Concussion - Expected back 29 Dec
+E0,2026-10-11,Hull,Lewie Coyle,DEF,90,0,0,0.0,0.0,,,0,1.68,2,2,2.0,1.8,d,Concussion - 25% chance of playing
 E0,2026-10-11,Hull,Cody Drameh,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Genoa permanently
 E0,2026-10-11,Hull,Ryan Giles,DEF,63,0,0,0.0,0.0,,,0,1.39,3,0,0.0,11.4,d,Calf injury - 50% chance of playing
 E0,2026-10-11,Hull,Matty Jacob,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Newport County on loan until January
@@ -3713,7 +3713,7 @@ E0,2026-10-11,Nott'm Forest,Felipe Rodrigues da Silva,DEF,0,0,0,0.0,0.0,,,0,0.0,
 E0,2026-10-11,Nott'm Forest,Nikola Milenković,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-10-11,Nott'm Forest,Murillo Costa dos Santos,DEF,90,0,0,0.28,0.01,,,0,2.41,5,10,45.0,1.5,a,
 E0,2026-10-11,Nott'm Forest,Ola Aina,DEF,82,0,0,0.02,0.01,,,0,2.35,5,9,1.0,1.6,a,
-E0,2026-10-11,Nott'm Forest,Jair Paula da Cunha Filho,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
+E0,2026-10-11,Nott'm Forest,Jair Paula da Cunha Filho,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Knee injury - 75% chance of playing
 E0,2026-10-11,Nott'm Forest,Nicolò Savona,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Knee injury - Unknown return date
 E0,2026-10-11,Nott'm Forest,Omar Richards,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-10-11,Nott'm Forest,Zach Abbott,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Southampton on loan for the rest of the season
@@ -3726,7 +3726,7 @@ E0,2026-10-11,Nott'm Forest,Dan Ndoye,MID,71,1,0,0.69,0.04,,,0,2.16,24,0,66.0,12
 E0,2026-10-11,Nott'm Forest,Omari Hutchinson,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined AC Milan on loan for the rest of the season
 E0,2026-10-11,Nott'm Forest,Dilane Bakwa,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Lille on loan for the rest of the season
 E0,2026-10-11,Nott'm Forest,James McAtee,MID,90,0,0,0.05,0.05,,,0,2.41,15,15,6.0,32.4,a,
-E0,2026-10-11,Nott'm Forest,Nicolás Domínguez,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Muscular injury - 75% chance of playing
+E0,2026-10-11,Nott'm Forest,Nicolás Domínguez,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-10-11,Nott'm Forest,Ibrahim Sangaré,MID,24,0,0,0.0,0.02,,,0,0.26,6,4,4.0,12.3,a,
 E0,2026-10-11,Nott'm Forest,Ryan Yates,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-10-11,Nott'm Forest,Chris Wood,FWD,18,0,0,0.43,0.0,,,0,0.26,1,1,19.0,0.0,i,Hamstring injury - Expected back 5 Jan
@@ -3736,7 +3736,7 @@ E0,2026-10-11,Nott'm Forest,Arnaud Kalimuendo,FWD,7,0,0,0.0,0.0,,,0,0.06,5,2,2.0
 E0,2026-10-10,Tottenham,Guglielmo Vicario,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Juventus on loan for the rest of the season
 E0,2026-10-10,Tottenham,Brandon Austin,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-10-10,Tottenham,Antonín Kinský,GK,90,0,0,0.0,0.0,,,3,0.8,16,0,0.0,0.0,a,
-E0,2026-10-10,Tottenham,Martin Dubravka,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
+E0,2026-10-10,Tottenham,Martin Dubravka,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Unspecified injury - Expected back 3 Jan
 E0,2026-10-10,Tottenham,Marcos Senesi Barón,DEF,88,0,0,0.0,0.05,,,0,0.57,12,3,2.0,22.8,a,
 E0,2026-10-10,Tottenham,Pedro Porro Sauceda,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-10-10,Tottenham,Cristian Romero,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Atletico Madrid permanently
@@ -3797,7 +3797,7 @@ E0,2026-10-10,Ipswich,Kayne van Oevelen,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,H
 E0,2026-10-11,Crystal Palace,Remi Matthews,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-10-11,Hull,Matt Targett,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Ankle injury - Unknown return date
 E0,2026-10-10,Arsenal,Christos Tzolis,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
-E0,2026-10-11,Nott'm Forest,Xaver Schlager,MID,65,0,0,0.12,0.07,,,0,2.16,13,8,14.0,12.0,a,
+E0,2026-10-11,Nott'm Forest,Xaver Schlager,MID,65,0,0,0.12,0.07,,,0,2.16,13,8,14.0,12.0,d,Knee injury - 75% chance of playing
 E0,2026-10-12,Newcastle,Aladji Bamba,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-10-10,Chelsea,Mike Penders,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-10-10,Chelsea,Aaron Anselmino,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Thigh injury - Unknown return date
@@ -3918,7 +3918,7 @@ E0,2026-10-18,Arsenal,Riccardo Calafiori,DEF,90,0,0,0.0,0.3,,,0,0.9,23,2,6.0,5.2
 E0,2026-10-18,Arsenal,Piero Hincapié,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-10-18,Arsenal,Benjamin White,DEF,65,0,0,0.0,0.01,,,0,0.46,23,1,2.0,3.0,a,
 E0,2026-10-18,Arsenal,Cristhian Mosquera,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
-E0,2026-10-18,Arsenal,Bukayo Saka,MID,90,0,0,0.0,0.16,,,0,0.9,16,7,4.0,28.0,i,Thigh injury - Expected back 30 Dec
+E0,2026-10-18,Arsenal,Bukayo Saka,MID,90,0,0,0.0,0.16,,,0,0.9,16,7,4.0,28.0,i,Thigh injury - Expected back 2 Jan
 E0,2026-10-18,Arsenal,Declan Rice,MID,90,0,1,0.16,0.39,,,0,0.9,29,9,4.0,45.6,a,
 E0,2026-10-18,Arsenal,Eberechi Eze,MID,45,0,0,0.0,0.01,,,0,0.21,5,0,2.0,3.8,a,
 E0,2026-10-18,Arsenal,Martin Ødegaard,MID,90,0,0,0.0,0.16,,,0,0.9,13,2,8.0,22.2,a,
@@ -4107,7 +4107,7 @@ E0,2026-10-19,Coventry,Norman Bassette,FWD,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,H
 E0,2026-10-18,Crystal Palace,Dean Henderson,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-10-18,Crystal Palace,Walter Benítez,GK,90,0,0,0.0,0.0,,,5,2.0,1,0,0.0,0.0,a,
 E0,2026-10-17,Chelsea,Maxence Lacroix,DEF,90,0,0,0.25,0.0,,,0,0.43,28,8,7.0,0.4,a,
-E0,2026-10-18,Nott'm Forest,Daniel Muñoz Mejía,DEF,90,0,0,0.0,0.0,,,0,1.14,2,5,4.0,13.2,a,
+E0,2026-10-18,Nott'm Forest,Daniel Muñoz Mejía,DEF,90,0,0,0.0,0.0,,,0,1.14,2,5,4.0,13.2,d,Knee injury - 75% chance of playing
 E0,2026-10-18,Crystal Palace,Chris Richards,DEF,90,0,0,0.0,0.01,,,0,2.0,-7,13,2.0,10.3,a,
 E0,2026-10-18,Crystal Palace,Jaydee Canvot,DEF,90,0,0,0.0,0.01,,,0,2.0,-8,9,0.0,12.1,a,
 E0,2026-10-18,Crystal Palace,Tyrick Mitchell,DEF,90,0,0,0.0,0.0,,,0,2.0,-7,7,0.0,1.3,a,
@@ -4186,7 +4186,7 @@ E0,2026-10-17,Hull,Thimothée Lo-Tutala,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,H
 E0,2026-10-17,Hull,John Egan,DEF,90,0,0,0.0,0.0,,,0,1.38,12,12,0.0,0.1,a,
 E0,2026-10-17,Hull,Charlie Hughes,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-10-17,Hull,Semi Ajayi,DEF,90,0,0,0.0,0.0,,,0,1.38,5,7,0.0,0.4,a,
-E0,2026-10-17,Hull,Lewie Coyle,DEF,90,0,0,0.05,0.0,,,0,1.38,2,6,4.0,0.7,i,Concussion - Expected back 29 Dec
+E0,2026-10-17,Hull,Lewie Coyle,DEF,90,0,0,0.05,0.0,,,0,1.38,2,6,4.0,0.7,d,Concussion - 25% chance of playing
 E0,2026-10-17,Hull,Cody Drameh,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Genoa permanently
 E0,2026-10-17,Hull,Ryan Giles,DEF,22,0,0,0.0,0.0,,,0,0.58,3,3,0.0,0.0,d,Calf injury - 50% chance of playing
 E0,2026-10-17,Hull,Matty Jacob,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Newport County on loan until January
@@ -4380,7 +4380,7 @@ E0,2026-10-18,Nott'm Forest,Felipe Rodrigues da Silva,DEF,0,0,0,0.0,0.0,,,0,0.0,
 E0,2026-10-18,Nott'm Forest,Nikola Milenković,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-10-18,Nott'm Forest,Murillo Costa dos Santos,DEF,90,0,0,0.22,0.18,,,0,1.14,15,9,26.0,23.4,a,
 E0,2026-10-18,Nott'm Forest,Ola Aina,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
-E0,2026-10-18,Nott'm Forest,Jair Paula da Cunha Filho,DEF,84,0,0,0.0,0.01,,,0,1.14,5,3,2.0,10.5,a,
+E0,2026-10-18,Nott'm Forest,Jair Paula da Cunha Filho,DEF,84,0,0,0.0,0.01,,,0,1.14,5,3,2.0,10.5,d,Knee injury - 75% chance of playing
 E0,2026-10-18,Nott'm Forest,Nicolò Savona,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Knee injury - Unknown return date
 E0,2026-10-18,Nott'm Forest,Omar Richards,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-10-18,Nott'm Forest,Zach Abbott,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Southampton on loan for the rest of the season
@@ -4393,7 +4393,7 @@ E0,2026-10-18,Nott'm Forest,Dan Ndoye,MID,72,0,0,0.13,0.0,,,0,0.95,3,3,9.0,0.8,a
 E0,2026-10-18,Nott'm Forest,Omari Hutchinson,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined AC Milan on loan for the rest of the season
 E0,2026-10-18,Nott'm Forest,Dilane Bakwa,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Lille on loan for the rest of the season
 E0,2026-10-18,Nott'm Forest,James McAtee,MID,84,0,0,0.12,0.07,,,0,1.14,10,9,2.0,25.5,a,
-E0,2026-10-18,Nott'm Forest,Nicolás Domínguez,MID,73,0,0,0.0,0.01,,,0,0.95,8,7,2.0,4.8,d,Muscular injury - 75% chance of playing
+E0,2026-10-18,Nott'm Forest,Nicolás Domínguez,MID,73,0,0,0.0,0.01,,,0,0.95,8,7,2.0,4.8,a,
 E0,2026-10-18,Nott'm Forest,Ibrahim Sangaré,MID,16,0,0,0.0,0.0,,,0,0.2,1,4,0.0,0.0,a,
 E0,2026-10-18,Nott'm Forest,Ryan Yates,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-10-18,Nott'm Forest,Chris Wood,FWD,5,0,0,0.08,0.0,,,0,0.0,3,0,5.0,1.3,i,Hamstring injury - Expected back 5 Jan
@@ -4403,7 +4403,7 @@ E0,2026-10-18,Nott'm Forest,Arnaud Kalimuendo,FWD,17,0,0,0.0,0.0,,,0,0.2,4,1,0.0
 E0,2026-10-19,Tottenham,Guglielmo Vicario,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Juventus on loan for the rest of the season
 E0,2026-10-19,Tottenham,Brandon Austin,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-10-19,Tottenham,Antonín Kinský,GK,90,0,0,0.0,0.0,,,0,0.77,6,0,0.0,10.0,a,
-E0,2026-10-19,Tottenham,Martin Dubravka,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
+E0,2026-10-19,Tottenham,Martin Dubravka,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Unspecified injury - Expected back 3 Jan
 E0,2026-10-19,Tottenham,Marcos Senesi Barón,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-10-19,Tottenham,Pedro Porro Sauceda,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-10-19,Tottenham,Cristian Romero,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Atletico Madrid permanently
@@ -4464,7 +4464,7 @@ E0,2026-10-17,Ipswich,Kayne van Oevelen,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,H
 E0,2026-10-18,Crystal Palace,Remi Matthews,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-10-17,Hull,Matt Targett,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Ankle injury - Unknown return date
 E0,2026-10-18,Arsenal,Christos Tzolis,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
-E0,2026-10-18,Nott'm Forest,Xaver Schlager,MID,90,0,0,0.01,0.0,,,0,1.14,16,14,1.0,21.2,a,
+E0,2026-10-18,Nott'm Forest,Xaver Schlager,MID,90,0,0,0.01,0.0,,,0,1.14,16,14,1.0,21.2,d,Knee injury - 75% chance of playing
 E0,2026-10-17,Newcastle,Aladji Bamba,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-10-17,Chelsea,Mike Penders,GK,15,0,0,0.0,0.0,,,1,0.12,6,0,0.0,0.0,a,
 E0,2026-10-17,Chelsea,Aaron Anselmino,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Thigh injury - Unknown return date
@@ -4586,7 +4586,7 @@ E0,2026-10-24,Arsenal,Riccardo Calafiori,DEF,22,0,0,0.0,0.0,,,0,0.24,4,3,0.0,0.8
 E0,2026-10-24,Arsenal,Piero Hincapié,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-10-24,Arsenal,Benjamin White,DEF,90,0,1,0.0,0.36,,,0,0.63,38,5,10.0,42.0,a,
 E0,2026-10-24,Arsenal,Cristhian Mosquera,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
-E0,2026-10-24,Arsenal,Bukayo Saka,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Thigh injury - Expected back 30 Dec
+E0,2026-10-24,Arsenal,Bukayo Saka,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Thigh injury - Expected back 2 Jan
 E0,2026-10-24,Arsenal,Declan Rice,MID,79,0,0,0.04,0.49,,,0,0.43,23,4,2.0,59.3,a,
 E0,2026-10-24,Arsenal,Eberechi Eze,MID,79,0,0,0.05,0.15,,,0,0.43,9,4,26.0,14.3,a,
 E0,2026-10-24,Arsenal,Martin Ødegaard,MID,90,0,0,0.26,0.42,,,0,0.63,15,3,26.0,48.3,a,
@@ -4775,7 +4775,7 @@ E0,2026-10-24,Coventry,Norman Bassette,FWD,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,H
 E0,2026-10-25,Crystal Palace,Dean Henderson,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-10-25,Crystal Palace,Walter Benítez,GK,90,0,0,0.0,0.0,,,0,0.95,1,0,0.0,0.0,a,
 E0,2026-10-24,Chelsea,Maxence Lacroix,DEF,90,0,0,0.0,0.0,,,0,0.74,7,10,0.0,0.3,a,
-E0,2026-10-23,Nott'm Forest,Daniel Muñoz Mejía,DEF,90,0,1,0.04,0.2,,,0,0.46,28,7,12.0,16.9,a,
+E0,2026-10-23,Nott'm Forest,Daniel Muñoz Mejía,DEF,90,0,1,0.04,0.2,,,0,0.46,28,7,12.0,16.9,d,Knee injury - 75% chance of playing
 E0,2026-10-25,Crystal Palace,Chris Richards,DEF,90,0,0,0.02,0.01,,,0,0.95,9,13,8.0,4.1,a,
 E0,2026-10-25,Crystal Palace,Jaydee Canvot,DEF,90,0,0,0.0,0.01,,,0,0.95,5,7,6.0,11.8,a,
 E0,2026-10-25,Crystal Palace,Tyrick Mitchell,DEF,90,0,0,0.01,0.04,,,0,0.95,3,4,6.0,12.3,a,
@@ -4854,7 +4854,7 @@ E0,2026-10-25,Hull,Thimothée Lo-Tutala,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,H
 E0,2026-10-25,Hull,John Egan,DEF,90,0,0,0.05,0.0,,,0,1.74,7,10,9.0,0.3,a,
 E0,2026-10-25,Hull,Charlie Hughes,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-10-25,Hull,Semi Ajayi,DEF,90,0,0,0.0,0.0,,,0,1.74,15,12,0.0,10.2,a,
-E0,2026-10-25,Hull,Lewie Coyle,DEF,64,0,0,0.0,0.01,,,0,1.4,10,7,0.0,5.8,i,Concussion - Expected back 29 Dec
+E0,2026-10-25,Hull,Lewie Coyle,DEF,64,0,0,0.0,0.01,,,0,1.4,10,7,0.0,5.8,d,Concussion - 25% chance of playing
 E0,2026-10-25,Hull,Cody Drameh,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Genoa permanently
 E0,2026-10-25,Hull,Ryan Giles,DEF,64,0,0,0.0,0.02,,,0,1.4,2,3,6.0,4.8,d,Calf injury - 50% chance of playing
 E0,2026-10-25,Hull,Matty Jacob,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Newport County on loan until January
@@ -5048,7 +5048,7 @@ E0,2026-10-23,Nott'm Forest,Felipe Rodrigues da Silva,DEF,0,0,0,0.0,0.0,,,0,0.0,
 E0,2026-10-23,Nott'm Forest,Nikola Milenković,DEF,90,0,0,0.1,0.08,,,0,0.46,7,6,8.0,11.2,a,
 E0,2026-10-23,Nott'm Forest,Murillo Costa dos Santos,DEF,90,0,0,0.19,0.03,,,0,0.46,6,4,21.0,2.3,a,
 E0,2026-10-23,Nott'm Forest,Ola Aina,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
-E0,2026-10-23,Nott'm Forest,Jair Paula da Cunha Filho,DEF,90,0,0,0.13,0.01,,,0,0.46,10,3,17.0,2.0,a,
+E0,2026-10-23,Nott'm Forest,Jair Paula da Cunha Filho,DEF,90,0,0,0.13,0.01,,,0,0.46,10,3,17.0,2.0,d,Knee injury - 75% chance of playing
 E0,2026-10-23,Nott'm Forest,Nicolò Savona,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Knee injury - Unknown return date
 E0,2026-10-23,Nott'm Forest,Omar Richards,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-10-23,Nott'm Forest,Zach Abbott,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Southampton on loan for the rest of the season
@@ -5061,7 +5061,7 @@ E0,2026-10-23,Nott'm Forest,Dan Ndoye,MID,68,0,0,0.25,0.34,,,0,0.4,5,1,20.0,11.3
 E0,2026-10-23,Nott'm Forest,Omari Hutchinson,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined AC Milan on loan for the rest of the season
 E0,2026-10-23,Nott'm Forest,Dilane Bakwa,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Lille on loan for the rest of the season
 E0,2026-10-23,Nott'm Forest,James McAtee,MID,90,0,0,0.02,0.11,,,0,0.46,23,22,7.0,4.6,a,
-E0,2026-10-23,Nott'm Forest,Nicolás Domínguez,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Muscular injury - 75% chance of playing
+E0,2026-10-23,Nott'm Forest,Nicolás Domínguez,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-10-23,Nott'm Forest,Ibrahim Sangaré,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-10-23,Nott'm Forest,Ryan Yates,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-10-23,Nott'm Forest,Chris Wood,FWD,1,0,0,0.0,0.0,,,0,0.0,3,0,0.0,0.0,i,Hamstring injury - Expected back 5 Jan
@@ -5071,7 +5071,7 @@ E0,2026-10-23,Nott'm Forest,Arnaud Kalimuendo,FWD,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,
 E0,2026-10-24,Tottenham,Guglielmo Vicario,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Juventus on loan for the rest of the season
 E0,2026-10-24,Tottenham,Brandon Austin,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-10-24,Tottenham,Antonín Kinský,GK,90,0,0,0.0,0.0,,,4,0.47,33,0,0.0,0.0,a,
-E0,2026-10-24,Tottenham,Martin Dubravka,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
+E0,2026-10-24,Tottenham,Martin Dubravka,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Unspecified injury - Expected back 3 Jan
 E0,2026-10-24,Tottenham,Marcos Senesi Barón,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-10-24,Tottenham,Pedro Porro Sauceda,DEF,25,0,0,0.06,0.01,,,0,0.08,4,0,4.0,11.0,a,
 E0,2026-10-24,Tottenham,Cristian Romero,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Atletico Madrid permanently
@@ -5132,7 +5132,7 @@ E0,2026-10-23,Ipswich,Kayne van Oevelen,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,H
 E0,2026-10-25,Crystal Palace,Remi Matthews,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-10-25,Hull,Matt Targett,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Ankle injury - Unknown return date
 E0,2026-10-24,Arsenal,Christos Tzolis,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
-E0,2026-10-23,Nott'm Forest,Xaver Schlager,MID,90,0,0,0.03,0.15,,,0,0.46,17,15,6.0,25.9,a,
+E0,2026-10-23,Nott'm Forest,Xaver Schlager,MID,90,0,0,0.03,0.15,,,0,0.46,17,15,6.0,25.9,d,Knee injury - 75% chance of playing
 E0,2026-10-25,Newcastle,Aladji Bamba,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-10-24,Chelsea,Mike Penders,GK,90,0,0,0.0,0.0,,,3,0.74,2,0,0.0,0.0,a,
 E0,2026-10-24,Chelsea,Aaron Anselmino,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Thigh injury - Unknown return date
@@ -5255,7 +5255,7 @@ E0,2026-11-01,Arsenal,Riccardo Calafiori,DEF,90,0,0,0.0,0.02,,,0,1.05,21,9,4.0,2
 E0,2026-11-01,Arsenal,Piero Hincapié,DEF,6,0,0,0.0,0.0,,,0,0.18,3,3,0.0,0.3,a,
 E0,2026-11-01,Arsenal,Benjamin White,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-11-01,Arsenal,Cristhian Mosquera,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
-E0,2026-11-01,Arsenal,Bukayo Saka,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Thigh injury - Expected back 30 Dec
+E0,2026-11-01,Arsenal,Bukayo Saka,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Thigh injury - Expected back 2 Jan
 E0,2026-11-01,Arsenal,Declan Rice,MID,90,0,1,0.12,0.36,,,0,1.05,32,9,24.0,28.1,a,
 E0,2026-11-01,Arsenal,Eberechi Eze,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-11-01,Arsenal,Martin Ødegaard,MID,87,0,0,0.0,0.12,,,0,0.9,17,8,8.0,28.0,a,
@@ -5444,7 +5444,7 @@ E0,2026-10-31,Coventry,Norman Bassette,FWD,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,H
 E0,2026-10-31,Crystal Palace,Dean Henderson,GK,90,0,0,0.0,0.0,,,7,3.47,23,0,0.0,0.0,a,
 E0,2026-10-31,Crystal Palace,Walter Benítez,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-10-31,Chelsea,Maxence Lacroix,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
-E0,2026-10-31,Nott'm Forest,Daniel Muñoz Mejía,DEF,45,0,0,0.03,0.04,,,0,0.32,2,5,10.0,27.3,a,
+E0,2026-10-31,Nott'm Forest,Daniel Muñoz Mejía,DEF,45,0,0,0.03,0.04,,,0,0.32,2,5,10.0,27.3,d,Knee injury - 75% chance of playing
 E0,2026-10-31,Crystal Palace,Chris Richards,DEF,90,0,0,0.0,0.0,,,0,3.47,7,15,0.0,0.2,a,
 E0,2026-10-31,Crystal Palace,Jaydee Canvot,DEF,90,0,0,0.0,0.01,,,0,3.47,5,14,0.0,0.3,a,
 E0,2026-10-31,Crystal Palace,Tyrick Mitchell,DEF,90,0,0,0.0,0.01,,,0,3.47,8,14,0.0,0.9,a,
@@ -5523,7 +5523,7 @@ E0,2026-10-31,Hull,Thimothée Lo-Tutala,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,H
 E0,2026-10-31,Hull,John Egan,DEF,45,0,0,0.12,0.0,,,0,0.46,0,6,13.0,0.3,a,
 E0,2026-10-31,Hull,Charlie Hughes,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-10-31,Hull,Semi Ajayi,DEF,90,0,0,0.0,0.01,,,0,1.06,3,11,2.0,0.5,a,
-E0,2026-10-31,Hull,Lewie Coyle,DEF,76,0,0,0.06,0.01,,,0,0.8,-1,2,3.0,0.8,i,Concussion - Expected back 29 Dec
+E0,2026-10-31,Hull,Lewie Coyle,DEF,76,0,0,0.06,0.01,,,0,0.8,-1,2,3.0,0.8,d,Concussion - 25% chance of playing
 E0,2026-10-31,Hull,Cody Drameh,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Genoa permanently
 E0,2026-10-31,Hull,Ryan Giles,DEF,90,0,0,0.0,0.03,,,0,1.06,1,5,0.0,1.1,d,Calf injury - 50% chance of playing
 E0,2026-10-31,Hull,Matty Jacob,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Newport County on loan until January
@@ -5717,7 +5717,7 @@ E0,2026-10-31,Nott'm Forest,Felipe Rodrigues da Silva,DEF,0,0,0,0.0,0.0,,,0,0.0,
 E0,2026-10-31,Nott'm Forest,Nikola Milenković,DEF,90,0,0,0.0,0.0,,,0,0.46,0,9,0.0,0.9,a,
 E0,2026-10-31,Nott'm Forest,Murillo Costa dos Santos,DEF,90,0,0,0.04,0.01,,,0,0.46,11,15,1.0,1.8,a,
 E0,2026-10-31,Nott'm Forest,Ola Aina,DEF,45,0,0,0.0,0.0,,,0,0.15,4,2,0.0,12.0,a,
-E0,2026-10-31,Nott'm Forest,Jair Paula da Cunha Filho,DEF,90,0,0,0.0,0.05,,,0,0.46,10,6,8.0,32.2,a,
+E0,2026-10-31,Nott'm Forest,Jair Paula da Cunha Filho,DEF,90,0,0,0.0,0.05,,,0,0.46,10,6,8.0,32.2,d,Knee injury - 75% chance of playing
 E0,2026-10-31,Nott'm Forest,Nicolò Savona,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Knee injury - Unknown return date
 E0,2026-10-31,Nott'm Forest,Omar Richards,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-10-31,Nott'm Forest,Zach Abbott,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Southampton on loan for the rest of the season
@@ -5730,7 +5730,7 @@ E0,2026-10-31,Nott'm Forest,Dan Ndoye,MID,64,0,0,0.01,0.03,,,0,0.15,8,4,9.0,13.3
 E0,2026-10-31,Nott'm Forest,Omari Hutchinson,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined AC Milan on loan for the rest of the season
 E0,2026-10-31,Nott'm Forest,Dilane Bakwa,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Lille on loan for the rest of the season
 E0,2026-10-31,Nott'm Forest,James McAtee,MID,90,0,0,0.15,0.4,,,0,0.46,15,12,15.0,28.8,a,
-E0,2026-10-31,Nott'm Forest,Nicolás Domínguez,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Muscular injury - 75% chance of playing
+E0,2026-10-31,Nott'm Forest,Nicolás Domínguez,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-10-31,Nott'm Forest,Ibrahim Sangaré,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-10-31,Nott'm Forest,Ryan Yates,MID,45,0,0,0.28,0.01,,,0,0.32,4,6,4.0,2.8,a,
 E0,2026-10-31,Nott'm Forest,Chris Wood,FWD,25,0,0,0.0,0.0,,,0,0.32,2,0,0.0,1.6,i,Hamstring injury - Expected back 5 Jan
@@ -5740,7 +5740,7 @@ E0,2026-10-31,Nott'm Forest,Arnaud Kalimuendo,FWD,25,0,0,0.03,0.0,,,0,0.32,2,1,5
 E0,2026-10-31,Tottenham,Guglielmo Vicario,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Juventus on loan for the rest of the season
 E0,2026-10-31,Tottenham,Brandon Austin,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-10-31,Tottenham,Antonín Kinský,GK,90,0,0,0.0,0.0,,,1,0.14,23,0,0.0,0.0,a,
-E0,2026-10-31,Tottenham,Martin Dubravka,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
+E0,2026-10-31,Tottenham,Martin Dubravka,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Unspecified injury - Expected back 3 Jan
 E0,2026-10-31,Tottenham,Marcos Senesi Barón,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-10-31,Tottenham,Pedro Porro Sauceda,DEF,45,0,0,0.13,0.12,,,0,0.11,11,1,14.0,17.0,a,
 E0,2026-10-31,Tottenham,Cristian Romero,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Atletico Madrid permanently
@@ -5801,7 +5801,7 @@ E0,2026-10-31,Ipswich,Kayne van Oevelen,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,H
 E0,2026-10-31,Crystal Palace,Remi Matthews,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-10-31,Hull,Matt Targett,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Ankle injury - Unknown return date
 E0,2026-11-01,Arsenal,Christos Tzolis,MID,83,0,0,0.03,0.29,,,0,0.87,14,6,29.0,16.2,a,
-E0,2026-10-31,Nott'm Forest,Xaver Schlager,MID,45,0,0,0.02,0.01,,,0,0.15,2,4,2.0,1.6,a,
+E0,2026-10-31,Nott'm Forest,Xaver Schlager,MID,45,0,0,0.02,0.01,,,0,0.15,2,4,2.0,1.6,d,Knee injury - 75% chance of playing
 E0,2026-11-02,Newcastle,Aladji Bamba,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-10-31,Chelsea,Mike Penders,GK,90,0,0,0.0,0.0,,,3,1.24,23,0,0.0,0.0,a,
 E0,2026-10-31,Chelsea,Aaron Anselmino,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Thigh injury - Unknown return date
@@ -5925,7 +5925,7 @@ E0,2026-11-07,Arsenal,Riccardo Calafiori,DEF,68,0,0,0.0,0.01,,,0,0.36,26,6,0.0,1
 E0,2026-11-07,Arsenal,Piero Hincapié,DEF,21,0,0,0.0,0.0,,,0,0.0,5,4,2.0,10.6,a,
 E0,2026-11-07,Arsenal,Benjamin White,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-11-07,Arsenal,Cristhian Mosquera,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
-E0,2026-11-07,Arsenal,Bukayo Saka,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Thigh injury - Expected back 30 Dec
+E0,2026-11-07,Arsenal,Bukayo Saka,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Thigh injury - Expected back 2 Jan
 E0,2026-11-07,Arsenal,Declan Rice,MID,62,0,0,0.13,0.03,,,0,0.36,14,5,25.0,4.5,a,
 E0,2026-11-07,Arsenal,Eberechi Eze,MID,21,0,0,0.1,0.06,,,0,0.0,1,2,7.0,1.7,a,
 E0,2026-11-07,Arsenal,Martin Ødegaard,MID,90,1,0,0.24,0.34,,,0,0.36,44,2,43.0,75.0,a,
@@ -6114,7 +6114,7 @@ E0,2026-11-06,Coventry,Norman Bassette,FWD,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,H
 E0,2026-11-08,Crystal Palace,Dean Henderson,GK,90,0,0,0.0,0.0,,,5,2.65,13,0,0.0,0.0,a,
 E0,2026-11-08,Crystal Palace,Walter Benítez,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-11-08,Chelsea,Maxence Lacroix,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
-E0,2026-11-07,Nott'm Forest,Daniel Muñoz Mejía,DEF,64,0,0,0.02,0.01,,,0,1.64,12,8,5.0,10.8,a,
+E0,2026-11-07,Nott'm Forest,Daniel Muñoz Mejía,DEF,64,0,0,0.02,0.01,,,0,1.64,12,8,5.0,10.8,d,Knee injury - 75% chance of playing
 E0,2026-11-08,Crystal Palace,Chris Richards,DEF,90,0,0,0.06,0.0,,,0,2.65,0,6,8.0,0.3,a,
 E0,2026-11-08,Crystal Palace,Jaydee Canvot,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-11-08,Crystal Palace,Tyrick Mitchell,DEF,90,0,0,0.0,0.62,,,0,2.65,7,6,8.0,40.9,a,
@@ -6193,7 +6193,7 @@ E0,2026-11-07,Hull,Thimothée Lo-Tutala,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,H
 E0,2026-11-07,Hull,John Egan,DEF,90,0,0,0.06,0.0,,,0,1.26,4,9,9.0,0.3,a,
 E0,2026-11-07,Hull,Charlie Hughes,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-11-07,Hull,Semi Ajayi,DEF,68,0,0,0.12,0.0,,,0,0.52,28,8,23.0,0.7,a,
-E0,2026-11-07,Hull,Lewie Coyle,DEF,60,0,0,0.0,0.0,,,0,0.52,14,1,0.0,0.2,i,Concussion - Expected back 29 Dec
+E0,2026-11-07,Hull,Lewie Coyle,DEF,60,0,0,0.0,0.0,,,0,0.52,14,1,0.0,0.2,d,Concussion - 25% chance of playing
 E0,2026-11-07,Hull,Cody Drameh,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Genoa permanently
 E0,2026-11-07,Hull,Ryan Giles,DEF,15,0,0,0.0,0.02,,,0,0.49,6,2,0.0,4.5,d,Calf injury - 50% chance of playing
 E0,2026-11-07,Hull,Matty Jacob,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Newport County on loan until January
@@ -6387,7 +6387,7 @@ E0,2026-11-07,Nott'm Forest,Felipe Rodrigues da Silva,DEF,0,0,0,0.0,0.0,,,0,0.0,
 E0,2026-11-07,Nott'm Forest,Nikola Milenković,DEF,90,0,0,0.0,0.0,,,0,1.76,3,8,0.0,0.0,a,
 E0,2026-11-07,Nott'm Forest,Murillo Costa dos Santos,DEF,90,0,0,0.1,0.06,,,0,1.76,8,11,9.0,21.1,a,
 E0,2026-11-07,Nott'm Forest,Ola Aina,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
-E0,2026-11-07,Nott'm Forest,Jair Paula da Cunha Filho,DEF,90,1,0,0.47,0.0,,,0,1.76,29,7,38.0,0.1,a,
+E0,2026-11-07,Nott'm Forest,Jair Paula da Cunha Filho,DEF,90,1,0,0.47,0.0,,,0,1.76,29,7,38.0,0.1,d,Knee injury - 75% chance of playing
 E0,2026-11-07,Nott'm Forest,Nicolò Savona,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Knee injury - Unknown return date
 E0,2026-11-07,Nott'm Forest,Omar Richards,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-11-07,Nott'm Forest,Zach Abbott,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Southampton on loan for the rest of the season
@@ -6400,7 +6400,7 @@ E0,2026-11-07,Nott'm Forest,Dan Ndoye,MID,25,0,0,0.0,0.02,,,0,0.12,0,1,0.0,0.4,a
 E0,2026-11-07,Nott'm Forest,Omari Hutchinson,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined AC Milan on loan for the rest of the season
 E0,2026-11-07,Nott'm Forest,Dilane Bakwa,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Lille on loan for the rest of the season
 E0,2026-11-07,Nott'm Forest,James McAtee,MID,64,0,0,0.21,0.0,,,0,1.64,4,7,8.0,0.4,a,
-E0,2026-11-07,Nott'm Forest,Nicolás Domínguez,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Muscular injury - 75% chance of playing
+E0,2026-11-07,Nott'm Forest,Nicolás Domínguez,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-11-07,Nott'm Forest,Ibrahim Sangaré,MID,11,0,0,0.0,0.0,,,0,0.04,3,5,0.0,0.2,a,
 E0,2026-11-07,Nott'm Forest,Ryan Yates,MID,78,0,0,0.02,0.0,,,0,1.72,11,11,2.0,0.5,a,
 E0,2026-11-07,Nott'm Forest,Chris Wood,FWD,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Hamstring injury - Expected back 5 Jan
@@ -6410,7 +6410,7 @@ E0,2026-11-07,Nott'm Forest,Arnaud Kalimuendo,FWD,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,
 E0,2026-11-07,Tottenham,Guglielmo Vicario,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Juventus on loan for the rest of the season
 E0,2026-11-07,Tottenham,Brandon Austin,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-11-07,Tottenham,Antonín Kinský,GK,90,0,0,0.0,0.0,,,2,1.96,13,0,0.0,0.0,a,
-E0,2026-11-07,Tottenham,Martin Dubravka,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
+E0,2026-11-07,Tottenham,Martin Dubravka,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Unspecified injury - Expected back 3 Jan
 E0,2026-11-07,Tottenham,Marcos Senesi Barón,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-11-07,Tottenham,Pedro Porro Sauceda,DEF,64,0,0,0.0,0.02,,,0,1.2,20,3,2.0,16.2,a,
 E0,2026-11-07,Tottenham,Cristian Romero,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Atletico Madrid permanently
@@ -6471,7 +6471,7 @@ E0,2026-11-08,Ipswich,Kayne van Oevelen,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,H
 E0,2026-11-08,Crystal Palace,Remi Matthews,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-11-07,Hull,Matt Targett,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Ankle injury - Unknown return date
 E0,2026-11-07,Arsenal,Christos Tzolis,MID,68,0,0,0.22,0.06,,,0,0.36,15,1,53.0,12.7,a,
-E0,2026-11-07,Nott'm Forest,Xaver Schlager,MID,90,0,1,0.0,0.0,,,0,1.76,24,14,2.0,10.7,a,
+E0,2026-11-07,Nott'm Forest,Xaver Schlager,MID,90,0,1,0.0,0.0,,,0,1.76,24,14,2.0,10.7,d,Knee injury - 75% chance of playing
 E0,2026-11-07,Newcastle,Aladji Bamba,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-11-08,Chelsea,Mike Penders,GK,90,0,0,0.0,0.0,,,1,2.38,12,0,0.0,0.0,a,
 E0,2026-11-08,Chelsea,Aaron Anselmino,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Thigh injury - Unknown return date
@@ -6597,7 +6597,7 @@ E0,2026-11-21,Arsenal,Riccardo Calafiori,DEF,90,0,0,0.04,0.03,,,0,1.71,4,4,6.0,1
 E0,2026-11-21,Arsenal,Piero Hincapié,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-11-21,Arsenal,Benjamin White,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-11-21,Arsenal,Cristhian Mosquera,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
-E0,2026-11-21,Arsenal,Bukayo Saka,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Thigh injury - Expected back 30 Dec
+E0,2026-11-21,Arsenal,Bukayo Saka,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Thigh injury - Expected back 2 Jan
 E0,2026-11-21,Arsenal,Declan Rice,MID,90,0,0,0.02,0.44,,,0,1.71,12,12,3.0,17.6,a,
 E0,2026-11-21,Arsenal,Eberechi Eze,MID,69,1,0,0.53,0.01,,,0,1.45,35,4,24.0,37.3,a,
 E0,2026-11-21,Arsenal,Martin Ødegaard,MID,90,0,1,0.0,0.43,,,0,1.6,24,4,2.0,38.8,a,
@@ -6786,7 +6786,7 @@ E0,2026-11-21,Coventry,Norman Bassette,FWD,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,H
 E0,2026-11-21,Crystal Palace,Dean Henderson,GK,90,0,0,0.0,0.0,,,4,2.06,8,0,0.0,0.0,a,
 E0,2026-11-21,Crystal Palace,Walter Benítez,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-11-21,Chelsea,Maxence Lacroix,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
-E0,2026-11-21,Nott'm Forest,Daniel Muñoz Mejía,DEF,81,0,0,0.0,0.05,,,0,2.55,0,3,2.0,29.9,a,
+E0,2026-11-21,Nott'm Forest,Daniel Muñoz Mejía,DEF,81,0,0,0.0,0.05,,,0,2.55,0,3,2.0,29.9,d,Knee injury - 75% chance of playing
 E0,2026-11-21,Crystal Palace,Chris Richards,DEF,90,0,0,0.04,0.01,,,0,2.06,7,12,6.0,20.3,a,
 E0,2026-11-21,Crystal Palace,Jaydee Canvot,DEF,17,0,0,0.0,0.0,,,0,0.76,0,2,0.0,0.1,a,
 E0,2026-11-21,Crystal Palace,Tyrick Mitchell,DEF,90,0,0,0.0,0.11,,,0,2.06,3,5,0.0,26.9,a,
@@ -6865,7 +6865,7 @@ E0,2026-11-22,Hull,Thimothée Lo-Tutala,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,H
 E0,2026-11-22,Hull,John Egan,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-11-22,Hull,Charlie Hughes,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-11-22,Hull,Semi Ajayi,DEF,90,0,0,0.0,0.0,,,0,2.23,22,6,0.0,10.1,a,
-E0,2026-11-22,Hull,Lewie Coyle,DEF,83,0,0,0.0,0.0,,,0,2.23,23,4,0.0,0.4,i,Concussion - Expected back 29 Dec
+E0,2026-11-22,Hull,Lewie Coyle,DEF,83,0,0,0.0,0.0,,,0,2.23,23,4,0.0,0.4,d,Concussion - 25% chance of playing
 E0,2026-11-22,Hull,Cody Drameh,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Genoa permanently
 E0,2026-11-22,Hull,Ryan Giles,DEF,23,0,0,0.0,0.0,,,0,0.3,5,3,0.0,0.3,d,Calf injury - 50% chance of playing
 E0,2026-11-22,Hull,Matty Jacob,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Newport County on loan until January
@@ -7059,7 +7059,7 @@ E0,2026-11-21,Nott'm Forest,Felipe Rodrigues da Silva,DEF,0,0,0,0.0,0.0,,,0,0.0,
 E0,2026-11-21,Nott'm Forest,Nikola Milenković,DEF,90,0,0,0.0,0.03,,,0,2.89,6,9,2.0,11.0,a,
 E0,2026-11-21,Nott'm Forest,Murillo Costa dos Santos,DEF,90,0,0,0.03,0.01,,,0,2.89,0,6,5.0,2.3,a,
 E0,2026-11-21,Nott'm Forest,Ola Aina,DEF,8,0,0,0.0,0.0,,,0,0.34,3,1,0.0,0.3,a,
-E0,2026-11-21,Nott'm Forest,Jair Paula da Cunha Filho,DEF,90,0,0,0.0,0.03,,,0,2.89,13,9,0.0,2.1,a,
+E0,2026-11-21,Nott'm Forest,Jair Paula da Cunha Filho,DEF,90,0,0,0.0,0.03,,,0,2.89,13,9,0.0,2.1,d,Knee injury - 75% chance of playing
 E0,2026-11-21,Nott'm Forest,Nicolò Savona,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Knee injury - Unknown return date
 E0,2026-11-21,Nott'm Forest,Omar Richards,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-11-21,Nott'm Forest,Zach Abbott,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Southampton on loan for the rest of the season
@@ -7072,7 +7072,7 @@ E0,2026-11-21,Nott'm Forest,Dan Ndoye,MID,45,0,0,0.03,0.0,,,0,2.12,1,2,2.0,1.8,a
 E0,2026-11-21,Nott'm Forest,Omari Hutchinson,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined AC Milan on loan for the rest of the season
 E0,2026-11-21,Nott'm Forest,Dilane Bakwa,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Lille on loan for the rest of the season
 E0,2026-11-21,Nott'm Forest,James McAtee,MID,71,0,0,0.36,0.18,,,0,2.53,14,13,14.0,22.4,a,
-E0,2026-11-21,Nott'm Forest,Nicolás Domínguez,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Muscular injury - 75% chance of playing
+E0,2026-11-21,Nott'm Forest,Nicolás Domínguez,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-11-21,Nott'm Forest,Ibrahim Sangaré,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-11-21,Nott'm Forest,Ryan Yates,MID,45,0,0,0.0,0.01,,,0,2.12,8,6,0.0,10.8,a,
 E0,2026-11-21,Nott'm Forest,Chris Wood,FWD,18,0,0,0.52,0.0,,,0,0.36,3,0,7.0,1.5,i,Hamstring injury - Expected back 5 Jan
@@ -7082,7 +7082,7 @@ E0,2026-11-21,Nott'm Forest,Arnaud Kalimuendo,FWD,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,
 E0,2026-11-21,Tottenham,Guglielmo Vicario,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Juventus on loan for the rest of the season
 E0,2026-11-21,Tottenham,Brandon Austin,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-11-21,Tottenham,Antonín Kinský,GK,90,0,0,0.0,0.0,,,3,0.47,28,0,0.0,0.0,a,
-E0,2026-11-21,Tottenham,Martin Dubravka,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
+E0,2026-11-21,Tottenham,Martin Dubravka,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Unspecified injury - Expected back 3 Jan
 E0,2026-11-21,Tottenham,Marcos Senesi Barón,DEF,90,0,0,0.0,0.05,,,0,0.47,33,13,0.0,12.6,a,
 E0,2026-11-21,Tottenham,Pedro Porro Sauceda,DEF,90,0,1,0.0,0.29,,,0,0.47,44,3,4.0,32.3,a,
 E0,2026-11-21,Tottenham,Cristian Romero,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Atletico Madrid permanently
@@ -7143,7 +7143,7 @@ E0,2026-11-21,Ipswich,Kayne van Oevelen,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,H
 E0,2026-11-21,Crystal Palace,Remi Matthews,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-11-22,Hull,Matt Targett,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Ankle injury - Unknown return date
 E0,2026-11-21,Arsenal,Christos Tzolis,MID,20,0,0,0.0,0.01,,,0,0.26,3,4,2.0,1.7,a,
-E0,2026-11-21,Nott'm Forest,Xaver Schlager,MID,45,0,0,0.1,0.23,,,0,0.77,7,6,6.0,15.0,a,
+E0,2026-11-21,Nott'm Forest,Xaver Schlager,MID,45,0,0,0.1,0.23,,,0,0.77,7,6,6.0,15.0,d,Knee injury - 75% chance of playing
 E0,2026-11-21,Newcastle,Aladji Bamba,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-11-21,Chelsea,Mike Penders,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-11-21,Chelsea,Aaron Anselmino,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Thigh injury - Unknown return date
@@ -7271,7 +7271,7 @@ E0,2026-11-29,Arsenal,Riccardo Calafiori,DEF,45,0,0,0.0,0.01,,,0,0.45,-4,3,4.0,1
 E0,2026-11-29,Arsenal,Piero Hincapié,DEF,45,0,0,0.02,0.02,,,0,0.6,1,4,7.0,2.3,a,
 E0,2026-11-29,Arsenal,Benjamin White,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-11-29,Arsenal,Cristhian Mosquera,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
-E0,2026-11-29,Arsenal,Bukayo Saka,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Thigh injury - Expected back 30 Dec
+E0,2026-11-29,Arsenal,Bukayo Saka,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Thigh injury - Expected back 2 Jan
 E0,2026-11-29,Arsenal,Declan Rice,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-11-29,Arsenal,Eberechi Eze,MID,32,0,1,0.0,0.03,,,0,0.27,15,3,2.0,3.2,a,
 E0,2026-11-29,Arsenal,Martin Ødegaard,MID,57,0,0,0.0,0.05,,,0,0.78,5,3,2.0,2.2,a,
@@ -7460,7 +7460,7 @@ E0,2026-11-28,Coventry,Norman Bassette,FWD,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,H
 E0,2026-11-29,Crystal Palace,Dean Henderson,GK,90,0,0,0.0,0.0,,,2,1.29,5,0,0.0,0.1,a,
 E0,2026-11-29,Crystal Palace,Walter Benítez,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-11-27,Chelsea,Maxence Lacroix,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
-E0,2026-11-27,Nott'm Forest,Daniel Muñoz Mejía,DEF,90,0,1,0.0,0.05,,,0,1.19,8,2,0.0,26.8,a,
+E0,2026-11-27,Nott'm Forest,Daniel Muñoz Mejía,DEF,90,0,1,0.0,0.05,,,0,1.19,8,2,0.0,26.8,d,Knee injury - 75% chance of playing
 E0,2026-11-29,Crystal Palace,Chris Richards,DEF,90,0,0,0.0,0.01,,,0,1.29,5,11,8.0,12.1,a,
 E0,2026-11-29,Crystal Palace,Jaydee Canvot,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-11-29,Crystal Palace,Tyrick Mitchell,DEF,90,0,0,0.0,0.02,,,0,1.29,0,6,0.0,4.1,a,
@@ -7539,7 +7539,7 @@ E0,2026-11-29,Hull,Thimothée Lo-Tutala,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,H
 E0,2026-11-29,Hull,John Egan,DEF,90,0,0,0.03,0.04,,,0,1.14,-3,8,3.0,10.5,a,
 E0,2026-11-29,Hull,Charlie Hughes,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-11-29,Hull,Semi Ajayi,DEF,90,0,0,0.0,0.01,,,0,1.14,2,10,0.0,0.7,a,
-E0,2026-11-29,Hull,Lewie Coyle,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Concussion - Expected back 29 Dec
+E0,2026-11-29,Hull,Lewie Coyle,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Concussion - 25% chance of playing
 E0,2026-11-29,Hull,Cody Drameh,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Genoa permanently
 E0,2026-11-29,Hull,Ryan Giles,DEF,13,0,0,0.0,0.0,,,0,0.61,-5,1,0.0,0.3,d,Calf injury - 50% chance of playing
 E0,2026-11-29,Hull,Matty Jacob,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Newport County on loan until January
@@ -7733,7 +7733,7 @@ E0,2026-11-27,Nott'm Forest,Felipe Rodrigues da Silva,DEF,0,0,0,0.0,0.0,,,0,0.0,
 E0,2026-11-27,Nott'm Forest,Nikola Milenković,DEF,90,0,0,0.0,0.0,,,0,1.19,8,9,2.0,0.3,a,
 E0,2026-11-27,Nott'm Forest,Murillo Costa dos Santos,DEF,90,0,0,0.01,0.01,,,0,1.19,10,10,7.0,0.4,a,
 E0,2026-11-27,Nott'm Forest,Ola Aina,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
-E0,2026-11-27,Nott'm Forest,Jair Paula da Cunha Filho,DEF,90,0,0,0.0,0.02,,,0,1.19,14,8,0.0,11.8,a,
+E0,2026-11-27,Nott'm Forest,Jair Paula da Cunha Filho,DEF,90,0,0,0.0,0.02,,,0,1.19,14,8,0.0,11.8,d,Knee injury - 75% chance of playing
 E0,2026-11-27,Nott'm Forest,Nicolò Savona,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Knee injury - Unknown return date
 E0,2026-11-27,Nott'm Forest,Omar Richards,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-11-27,Nott'm Forest,Zach Abbott,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Southampton on loan for the rest of the season
@@ -7746,7 +7746,7 @@ E0,2026-11-27,Nott'm Forest,Dan Ndoye,MID,18,0,0,0.0,0.0,,,0,0.25,4,5,0.0,0.6,a,
 E0,2026-11-27,Nott'm Forest,Omari Hutchinson,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined AC Milan on loan for the rest of the season
 E0,2026-11-27,Nott'm Forest,Dilane Bakwa,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Lille on loan for the rest of the season
 E0,2026-11-27,Nott'm Forest,James McAtee,MID,90,0,0,0.15,0.02,,,0,1.13,25,14,24.0,5.9,a,
-E0,2026-11-27,Nott'm Forest,Nicolás Domínguez,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Muscular injury - 75% chance of playing
+E0,2026-11-27,Nott'm Forest,Nicolás Domínguez,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-11-27,Nott'm Forest,Ibrahim Sangaré,MID,6,0,0,0.0,0.0,,,0,0.16,-1,1,0.0,0.3,a,
 E0,2026-11-27,Nott'm Forest,Ryan Yates,MID,1,0,0,0.0,0.0,,,0,0.06,3,0,0.0,0.0,a,
 E0,2026-11-27,Nott'm Forest,Chris Wood,FWD,6,0,0,0.0,0.0,,,0,0.16,3,2,0.0,0.3,i,Hamstring injury - Expected back 5 Jan
@@ -7756,7 +7756,7 @@ E0,2026-11-27,Nott'm Forest,Arnaud Kalimuendo,FWD,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,
 E0,2026-11-29,Tottenham,Guglielmo Vicario,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Juventus on loan for the rest of the season
 E0,2026-11-29,Tottenham,Brandon Austin,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-11-29,Tottenham,Antonín Kinský,GK,90,0,0,0.0,0.0,,,1,0.71,28,0,0.0,0.0,a,
-E0,2026-11-29,Tottenham,Martin Dubravka,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
+E0,2026-11-29,Tottenham,Martin Dubravka,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Unspecified injury - Expected back 3 Jan
 E0,2026-11-29,Tottenham,Marcos Senesi Barón,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-11-29,Tottenham,Pedro Porro Sauceda,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-11-29,Tottenham,Cristian Romero,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Atletico Madrid permanently
@@ -7817,7 +7817,7 @@ E0,2026-11-28,Ipswich,Kayne van Oevelen,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,H
 E0,2026-11-29,Crystal Palace,Remi Matthews,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-11-29,Hull,Matt Targett,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Ankle injury - Unknown return date
 E0,2026-11-29,Arsenal,Christos Tzolis,MID,57,0,0,0.0,0.18,,,0,0.78,9,3,10.0,32.7,a,
-E0,2026-11-27,Nott'm Forest,Xaver Schlager,MID,83,0,1,0.0,0.36,,,0,1.03,20,6,0.0,16.3,a,
+E0,2026-11-27,Nott'm Forest,Xaver Schlager,MID,83,0,1,0.0,0.36,,,0,1.03,20,6,0.0,16.3,d,Knee injury - 75% chance of playing
 E0,2026-11-29,Newcastle,Aladji Bamba,MID,6,0,0,0.0,0.0,,,0,0.31,3,0,0.0,0.0,a,
 E0,2026-11-27,Chelsea,Mike Penders,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-11-27,Chelsea,Aaron Anselmino,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Thigh injury - Unknown return date
@@ -7946,7 +7946,7 @@ E0,2026-12-02,Arsenal,Riccardo Calafiori,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a
 E0,2026-12-02,Arsenal,Piero Hincapié,DEF,90,0,0,0.0,0.09,,,0,1.41,7,6,10.0,12.2,a,
 E0,2026-12-02,Arsenal,Benjamin White,DEF,60,0,0,0.0,0.44,,,0,1.19,30,6,6.0,13.3,a,
 E0,2026-12-02,Arsenal,Cristhian Mosquera,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
-E0,2026-12-02,Arsenal,Bukayo Saka,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Thigh injury - Expected back 30 Dec
+E0,2026-12-02,Arsenal,Bukayo Saka,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Thigh injury - Expected back 2 Jan
 E0,2026-12-02,Arsenal,Declan Rice,MID,29,0,0,0.0,0.04,,,0,0.22,3,2,0.0,6.0,a,
 E0,2026-12-02,Arsenal,Eberechi Eze,MID,90,1,0,0.87,0.06,,,0,1.41,28,11,40.0,2.9,a,
 E0,2026-12-02,Arsenal,Martin Ødegaard,MID,90,0,0,0.16,0.4,,,0,1.41,17,7,10.0,58.5,a,
@@ -8135,7 +8135,7 @@ E0,2026-12-01,Coventry,Norman Bassette,FWD,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,H
 E0,2026-12-02,Crystal Palace,Dean Henderson,GK,90,0,0,0.0,0.0,,,8,1.83,25,0,0.0,0.0,a,
 E0,2026-12-02,Crystal Palace,Walter Benítez,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-02,Chelsea,Maxence Lacroix,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
-E0,2026-12-02,Nott'm Forest,Daniel Muñoz Mejía,DEF,90,0,0,0.0,0.09,,,0,1.96,17,14,4.0,19.9,a,
+E0,2026-12-02,Nott'm Forest,Daniel Muñoz Mejía,DEF,90,0,0,0.0,0.09,,,0,1.96,17,14,4.0,19.9,d,Knee injury - 75% chance of playing
 E0,2026-12-02,Crystal Palace,Chris Richards,DEF,90,0,0,0.0,0.0,,,0,1.83,1,25,2.0,0.1,a,
 E0,2026-12-02,Crystal Palace,Jaydee Canvot,DEF,90,0,0,0.0,0.0,,,0,1.83,6,8,0.0,0.3,a,
 E0,2026-12-02,Crystal Palace,Tyrick Mitchell,DEF,49,0,0,0.0,0.01,,,0,0.47,6,1,0.0,5.8,a,
@@ -8214,7 +8214,7 @@ E0,2026-12-02,Hull,Thimothée Lo-Tutala,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,H
 E0,2026-12-02,Hull,John Egan,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-02,Hull,Charlie Hughes,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-02,Hull,Semi Ajayi,DEF,90,0,0,0.12,0.0,,,0,1.09,19,12,11.0,10.2,a,
-E0,2026-12-02,Hull,Lewie Coyle,DEF,75,0,0,0.07,0.01,,,0,1.01,5,2,18.0,1.4,i,Concussion - Expected back 29 Dec
+E0,2026-12-02,Hull,Lewie Coyle,DEF,75,0,0,0.07,0.01,,,0,1.01,5,2,18.0,1.4,d,Concussion - 25% chance of playing
 E0,2026-12-02,Hull,Cody Drameh,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Genoa permanently
 E0,2026-12-02,Hull,Ryan Giles,DEF,45,0,0,0.0,0.02,,,0,0.41,6,3,0.0,15.3,d,Calf injury - 50% chance of playing
 E0,2026-12-02,Hull,Matty Jacob,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Newport County on loan until January
@@ -8408,7 +8408,7 @@ E0,2026-12-02,Nott'm Forest,Felipe Rodrigues da Silva,DEF,0,0,0,0.0,0.0,,,0,0.0,
 E0,2026-12-02,Nott'm Forest,Nikola Milenković,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-02,Nott'm Forest,Murillo Costa dos Santos,DEF,90,0,0,0.11,0.03,,,0,1.96,10,10,2.0,1.3,a,
 E0,2026-12-02,Nott'm Forest,Ola Aina,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
-E0,2026-12-02,Nott'm Forest,Jair Paula da Cunha Filho,DEF,90,0,0,0.0,0.01,,,0,1.96,14,10,2.0,5.8,a,
+E0,2026-12-02,Nott'm Forest,Jair Paula da Cunha Filho,DEF,90,0,0,0.0,0.01,,,0,1.96,14,10,2.0,5.8,d,Knee injury - 75% chance of playing
 E0,2026-12-02,Nott'm Forest,Nicolò Savona,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Knee injury - Unknown return date
 E0,2026-12-02,Nott'm Forest,Omar Richards,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-02,Nott'm Forest,Zach Abbott,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Southampton on loan for the rest of the season
@@ -8421,7 +8421,7 @@ E0,2026-12-02,Nott'm Forest,Dan Ndoye,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-02,Nott'm Forest,Omari Hutchinson,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined AC Milan on loan for the rest of the season
 E0,2026-12-02,Nott'm Forest,Dilane Bakwa,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Lille on loan for the rest of the season
 E0,2026-12-02,Nott'm Forest,James McAtee,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
-E0,2026-12-02,Nott'm Forest,Nicolás Domínguez,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Muscular injury - 75% chance of playing
+E0,2026-12-02,Nott'm Forest,Nicolás Domínguez,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-02,Nott'm Forest,Ibrahim Sangaré,MID,8,0,0,0.0,0.01,,,0,0.03,3,2,0.0,1.3,a,
 E0,2026-12-02,Nott'm Forest,Ryan Yates,MID,81,1,0,0.08,0.02,,,0,1.93,32,4,10.0,28.3,a,
 E0,2026-12-02,Nott'm Forest,Chris Wood,FWD,30,0,0,0.24,0.0,,,0,0.19,-1,0,10.0,0.1,i,Hamstring injury - Expected back 5 Jan
@@ -8431,7 +8431,7 @@ E0,2026-12-02,Nott'm Forest,Arnaud Kalimuendo,FWD,17,0,0,0.0,0.0,,,0,0.15,2,1,0.
 E0,2026-12-03,Tottenham,Guglielmo Vicario,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Juventus on loan for the rest of the season
 E0,2026-12-03,Tottenham,Brandon Austin,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-03,Tottenham,Antonín Kinský,GK,90,0,0,0.0,0.0,,,3,0.85,15,0,0.0,0.0,a,
-E0,2026-12-03,Tottenham,Martin Dubravka,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
+E0,2026-12-03,Tottenham,Martin Dubravka,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Unspecified injury - Expected back 3 Jan
 E0,2026-12-03,Tottenham,Marcos Senesi Barón,DEF,45,0,0,0.0,0.03,,,0,0.25,15,9,0.0,2.0,a,
 E0,2026-12-03,Tottenham,Pedro Porro Sauceda,DEF,45,0,0,0.05,0.05,,,0,0.59,3,1,4.0,15.8,a,
 E0,2026-12-03,Tottenham,Cristian Romero,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Atletico Madrid permanently
@@ -8492,7 +8492,7 @@ E0,2026-12-01,Ipswich,Kayne van Oevelen,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,H
 E0,2026-12-02,Crystal Palace,Remi Matthews,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-02,Hull,Matt Targett,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Ankle injury - Unknown return date
 E0,2026-12-02,Arsenal,Christos Tzolis,MID,11,0,0,0.0,0.01,,,0,0.07,2,0,0.0,0.5,a,
-E0,2026-12-02,Nott'm Forest,Xaver Schlager,MID,90,0,0,0.02,0.01,,,0,1.96,15,14,3.0,4.6,a,
+E0,2026-12-02,Nott'm Forest,Xaver Schlager,MID,90,0,0,0.02,0.01,,,0,1.96,15,14,3.0,4.6,d,Knee injury - 75% chance of playing
 E0,2026-12-02,Newcastle,Aladji Bamba,MID,1,0,0,0.0,0.0,,,0,0.0,3,0,0.0,0.0,a,
 E0,2026-12-02,Chelsea,Mike Penders,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-02,Chelsea,Aaron Anselmino,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Thigh injury - Unknown return date
@@ -8623,7 +8623,7 @@ E0,2026-12-06,Arsenal,Riccardo Calafiori,DEF,60,0,0,0.0,0.03,,,0,0.63,4,4,2.0,14
 E0,2026-12-06,Arsenal,Piero Hincapié,DEF,29,0,0,0.0,0.0,,,0,0.88,8,5,2.0,4.6,a,
 E0,2026-12-06,Arsenal,Benjamin White,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-06,Arsenal,Cristhian Mosquera,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
-E0,2026-12-06,Arsenal,Bukayo Saka,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Thigh injury - Expected back 30 Dec
+E0,2026-12-06,Arsenal,Bukayo Saka,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Thigh injury - Expected back 2 Jan
 E0,2026-12-06,Arsenal,Declan Rice,MID,90,0,1,0.02,0.19,,,0,1.51,27,10,1.0,32.5,a,
 E0,2026-12-06,Arsenal,Eberechi Eze,MID,90,0,0,0.05,0.2,,,0,1.51,23,9,6.0,26.7,a,
 E0,2026-12-06,Arsenal,Martin Ødegaard,MID,61,0,0,0.09,0.01,,,0,0.63,12,0,21.0,13.9,a,
@@ -8812,7 +8812,7 @@ E0,2026-12-05,Coventry,Norman Bassette,FWD,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,H
 E0,2026-12-05,Crystal Palace,Dean Henderson,GK,90,0,0,0.0,0.0,,,4,1.96,10,0,0.0,0.0,a,
 E0,2026-12-05,Crystal Palace,Walter Benítez,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-05,Chelsea,Maxence Lacroix,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
-E0,2026-12-05,Nott'm Forest,Daniel Muñoz Mejía,DEF,90,0,0,0.0,0.14,,,0,1.56,24,9,4.0,21.3,a,
+E0,2026-12-05,Nott'm Forest,Daniel Muñoz Mejía,DEF,90,0,0,0.0,0.14,,,0,1.56,24,9,4.0,21.3,d,Knee injury - 75% chance of playing
 E0,2026-12-05,Crystal Palace,Chris Richards,DEF,90,0,0,0.0,0.0,,,0,1.96,-2,9,0.0,0.5,a,
 E0,2026-12-05,Crystal Palace,Jaydee Canvot,DEF,90,0,0,0.0,0.0,,,0,1.96,-1,12,0.0,1.1,a,
 E0,2026-12-05,Crystal Palace,Tyrick Mitchell,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
@@ -8891,7 +8891,7 @@ E0,2026-12-05,Hull,Thimothée Lo-Tutala,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,H
 E0,2026-12-05,Hull,John Egan,DEF,90,0,0,0.0,0.0,,,0,1.46,24,10,2.0,0.2,a,
 E0,2026-12-05,Hull,Charlie Hughes,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-05,Hull,Semi Ajayi,DEF,90,0,0,0.21,0.0,,,0,1.46,24,13,21.0,0.3,a,
-E0,2026-12-05,Hull,Lewie Coyle,DEF,19,0,0,0.0,0.0,,,0,0.8,5,5,0.0,0.0,i,Concussion - Expected back 29 Dec
+E0,2026-12-05,Hull,Lewie Coyle,DEF,19,0,0,0.0,0.0,,,0,0.8,5,5,0.0,0.0,d,Concussion - 25% chance of playing
 E0,2026-12-05,Hull,Cody Drameh,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Genoa permanently
 E0,2026-12-05,Hull,Ryan Giles,DEF,88,0,0,0.0,0.17,,,0,1.14,22,7,0.0,25.3,d,Calf injury - 50% chance of playing
 E0,2026-12-05,Hull,Matty Jacob,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Newport County on loan until January
@@ -9085,7 +9085,7 @@ E0,2026-12-05,Nott'm Forest,Felipe Rodrigues da Silva,DEF,0,0,0,0.0,0.0,,,0,0.0,
 E0,2026-12-05,Nott'm Forest,Nikola Milenković,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-05,Nott'm Forest,Murillo Costa dos Santos,DEF,90,0,0,0.0,0.01,,,0,1.56,31,15,2.0,10.8,a,
 E0,2026-12-05,Nott'm Forest,Ola Aina,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
-E0,2026-12-05,Nott'm Forest,Jair Paula da Cunha Filho,DEF,90,0,0,0.0,0.01,,,0,1.56,24,4,4.0,2.3,a,
+E0,2026-12-05,Nott'm Forest,Jair Paula da Cunha Filho,DEF,90,0,0,0.0,0.01,,,0,1.56,24,4,4.0,2.3,d,Knee injury - 75% chance of playing
 E0,2026-12-05,Nott'm Forest,Nicolò Savona,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Knee injury - Unknown return date
 E0,2026-12-05,Nott'm Forest,Omar Richards,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-05,Nott'm Forest,Zach Abbott,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Southampton on loan for the rest of the season
@@ -9098,7 +9098,7 @@ E0,2026-12-05,Nott'm Forest,Dan Ndoye,MID,56,0,0,0.32,0.02,,,0,0.9,6,6,25.0,0.8,
 E0,2026-12-05,Nott'm Forest,Omari Hutchinson,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined AC Milan on loan for the rest of the season
 E0,2026-12-05,Nott'm Forest,Dilane Bakwa,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Lille on loan for the rest of the season
 E0,2026-12-05,Nott'm Forest,James McAtee,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
-E0,2026-12-05,Nott'm Forest,Nicolás Domínguez,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Muscular injury - 75% chance of playing
+E0,2026-12-05,Nott'm Forest,Nicolás Domínguez,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-05,Nott'm Forest,Ibrahim Sangaré,MID,33,0,0,0.0,0.03,,,0,0.67,9,3,0.0,1.4,a,
 E0,2026-12-05,Nott'm Forest,Ryan Yates,MID,56,0,0,0.27,0.0,,,0,0.9,5,8,7.0,11.5,a,
 E0,2026-12-05,Nott'm Forest,Chris Wood,FWD,33,0,0,0.26,0.01,,,0,0.67,3,1,11.0,15.4,i,Hamstring injury - Expected back 5 Jan
@@ -9108,7 +9108,7 @@ E0,2026-12-05,Nott'm Forest,Arnaud Kalimuendo,FWD,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,
 E0,2026-12-06,Tottenham,Guglielmo Vicario,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Juventus on loan for the rest of the season
 E0,2026-12-06,Tottenham,Brandon Austin,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-06,Tottenham,Antonín Kinský,GK,90,0,0,0.0,0.0,,,3,0.92,13,0,0.0,0.0,a,
-E0,2026-12-06,Tottenham,Martin Dubravka,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
+E0,2026-12-06,Tottenham,Martin Dubravka,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Unspecified injury - Expected back 3 Jan
 E0,2026-12-06,Tottenham,Marcos Senesi Barón,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-06,Tottenham,Pedro Porro Sauceda,DEF,90,0,0,0.28,0.01,,,0,0.92,2,4,8.0,3.3,a,
 E0,2026-12-06,Tottenham,Cristian Romero,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Atletico Madrid permanently
@@ -9169,7 +9169,7 @@ E0,2026-12-05,Ipswich,Kayne van Oevelen,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,H
 E0,2026-12-05,Crystal Palace,Remi Matthews,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-05,Hull,Matt Targett,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Ankle injury - Unknown return date
 E0,2026-12-06,Arsenal,Christos Tzolis,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
-E0,2026-12-05,Nott'm Forest,Xaver Schlager,MID,90,0,0,0.0,0.03,,,0,1.56,17,14,0.0,2.9,a,
+E0,2026-12-05,Nott'm Forest,Xaver Schlager,MID,90,0,0,0.0,0.03,,,0,1.56,17,14,0.0,2.9,d,Knee injury - 75% chance of playing
 E0,2026-12-06,Newcastle,Aladji Bamba,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-05,Chelsea,Mike Penders,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-05,Chelsea,Aaron Anselmino,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Thigh injury - Unknown return date
@@ -9302,7 +9302,7 @@ E0,2026-12-13,Arsenal,Riccardo Calafiori,DEF,70,0,1,0.0,0.04,,,0,1.37,16,5,4.0,1
 E0,2026-12-13,Arsenal,Piero Hincapié,DEF,19,0,0,0.0,0.0,,,0,0.35,5,2,0.0,0.2,a,
 E0,2026-12-13,Arsenal,Benjamin White,DEF,90,0,0,0.0,0.08,,,0,1.72,12,6,10.0,10.0,a,
 E0,2026-12-13,Arsenal,Cristhian Mosquera,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
-E0,2026-12-13,Arsenal,Bukayo Saka,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Thigh injury - Expected back 30 Dec
+E0,2026-12-13,Arsenal,Bukayo Saka,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Thigh injury - Expected back 2 Jan
 E0,2026-12-13,Arsenal,Declan Rice,MID,90,0,0,0.0,0.52,,,0,1.72,26,11,4.0,36.0,a,
 E0,2026-12-13,Arsenal,Eberechi Eze,MID,8,0,0,0.01,0.04,,,0,0.15,7,1,7.0,0.8,a,
 E0,2026-12-13,Arsenal,Martin Ødegaard,MID,90,2,0,1.06,0.28,,,0,1.72,61,6,73.0,33.5,a,
@@ -9491,7 +9491,7 @@ E0,2026-12-13,Coventry,Norman Bassette,FWD,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,H
 E0,2026-12-13,Crystal Palace,Dean Henderson,GK,90,0,0,0.0,0.0,,,7,2.78,25,0,0.0,0.0,a,
 E0,2026-12-13,Crystal Palace,Walter Benítez,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-12,Chelsea,Maxence Lacroix,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
-E0,2026-12-13,Nott'm Forest,Daniel Muñoz Mejía,DEF,90,0,0,0.0,0.01,,,0,2.27,1,3,2.0,3.3,a,
+E0,2026-12-13,Nott'm Forest,Daniel Muñoz Mejía,DEF,90,0,0,0.0,0.01,,,0,2.27,1,3,2.0,3.3,d,Knee injury - 75% chance of playing
 E0,2026-12-13,Crystal Palace,Chris Richards,DEF,90,0,0,0.0,0.0,,,0,2.78,10,8,0.0,2.5,a,
 E0,2026-12-13,Crystal Palace,Jaydee Canvot,DEF,90,0,0,0.0,0.0,,,0,2.78,13,10,2.0,1.0,a,
 E0,2026-12-13,Crystal Palace,Tyrick Mitchell,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
@@ -9570,7 +9570,7 @@ E0,2026-12-14,Hull,Thimothée Lo-Tutala,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,H
 E0,2026-12-14,Hull,John Egan,DEF,90,0,0,0.0,0.0,,,0,1.63,21,12,0.0,0.1,a,
 E0,2026-12-14,Hull,Charlie Hughes,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-14,Hull,Semi Ajayi,DEF,90,0,0,0.0,0.0,,,0,1.63,26,11,0.0,0.3,a,
-E0,2026-12-14,Hull,Lewie Coyle,DEF,77,0,0,0.02,0.04,,,0,1.04,21,5,1.0,14.3,i,Concussion - Expected back 29 Dec
+E0,2026-12-14,Hull,Lewie Coyle,DEF,77,0,0,0.02,0.04,,,0,1.04,21,5,1.0,14.3,d,Concussion - 25% chance of playing
 E0,2026-12-14,Hull,Cody Drameh,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Genoa permanently
 E0,2026-12-14,Hull,Ryan Giles,DEF,67,0,1,0.0,0.14,,,0,0.7,27,4,0.0,14.5,d,Calf injury - 50% chance of playing
 E0,2026-12-14,Hull,Matty Jacob,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Newport County on loan until January
@@ -9764,7 +9764,7 @@ E0,2026-12-13,Nott'm Forest,Felipe Rodrigues da Silva,DEF,0,0,0,0.0,0.0,,,0,0.0,
 E0,2026-12-13,Nott'm Forest,Nikola Milenković,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-13,Nott'm Forest,Murillo Costa dos Santos,DEF,90,0,0,0.0,0.03,,,0,2.27,-1,9,0.0,1.9,a,
 E0,2026-12-13,Nott'm Forest,Ola Aina,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
-E0,2026-12-13,Nott'm Forest,Jair Paula da Cunha Filho,DEF,90,0,0,0.0,0.05,,,0,2.27,6,3,4.0,15.7,a,
+E0,2026-12-13,Nott'm Forest,Jair Paula da Cunha Filho,DEF,90,0,0,0.0,0.05,,,0,2.27,6,3,4.0,15.7,d,Knee injury - 75% chance of playing
 E0,2026-12-13,Nott'm Forest,Nicolò Savona,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Knee injury - Unknown return date
 E0,2026-12-13,Nott'm Forest,Omar Richards,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-13,Nott'm Forest,Zach Abbott,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Southampton on loan for the rest of the season
@@ -9777,7 +9777,7 @@ E0,2026-12-13,Nott'm Forest,Dan Ndoye,MID,69,1,1,0.62,0.01,,,0,1.76,44,4,50.0,22
 E0,2026-12-13,Nott'm Forest,Omari Hutchinson,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined AC Milan on loan for the rest of the season
 E0,2026-12-13,Nott'm Forest,Dilane Bakwa,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Lille on loan for the rest of the season
 E0,2026-12-13,Nott'm Forest,James McAtee,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
-E0,2026-12-13,Nott'm Forest,Nicolás Domínguez,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Muscular injury - 75% chance of playing
+E0,2026-12-13,Nott'm Forest,Nicolás Domínguez,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-13,Nott'm Forest,Ibrahim Sangaré,MID,28,0,0,0.02,0.04,,,0,0.55,1,8,2.0,1.9,a,
 E0,2026-12-13,Nott'm Forest,Ryan Yates,MID,61,0,0,0.0,0.01,,,0,1.72,16,8,0.0,11.6,a,
 E0,2026-12-13,Nott'm Forest,Chris Wood,FWD,6,0,0,0.0,0.0,,,0,0.24,3,3,0.0,2.3,i,Hamstring injury - Expected back 5 Jan
@@ -9787,7 +9787,7 @@ E0,2026-12-13,Nott'm Forest,Arnaud Kalimuendo,FWD,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,
 E0,2026-12-14,Tottenham,Guglielmo Vicario,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Juventus on loan for the rest of the season
 E0,2026-12-14,Tottenham,Brandon Austin,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-14,Tottenham,Antonín Kinský,GK,90,0,0,0.0,0.0,,,5,1.37,4,0,0.0,0.0,a,
-E0,2026-12-14,Tottenham,Martin Dubravka,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
+E0,2026-12-14,Tottenham,Martin Dubravka,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Unspecified injury - Expected back 3 Jan
 E0,2026-12-14,Tottenham,Marcos Senesi Barón,DEF,45,0,0,0.0,0.03,,,0,0.19,5,3,0.0,5.4,a,
 E0,2026-12-14,Tottenham,Pedro Porro Sauceda,DEF,90,0,0,0.34,0.45,,,0,1.37,8,3,19.0,52.8,a,
 E0,2026-12-14,Tottenham,Cristian Romero,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Atletico Madrid permanently
@@ -9848,7 +9848,7 @@ E0,2026-12-12,Ipswich,Kayne van Oevelen,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,H
 E0,2026-12-13,Crystal Palace,Remi Matthews,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-14,Hull,Matt Targett,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Ankle injury - Unknown return date
 E0,2026-12-13,Arsenal,Christos Tzolis,MID,81,0,2,0.63,0.55,,,0,1.57,34,4,40.0,43.8,a,
-E0,2026-12-13,Nott'm Forest,Xaver Schlager,MID,90,0,0,0.0,0.02,,,0,2.27,10,7,0.0,5.2,a,
+E0,2026-12-13,Nott'm Forest,Xaver Schlager,MID,90,0,0,0.0,0.02,,,0,2.27,10,7,0.0,5.2,d,Knee injury - 75% chance of playing
 E0,2026-12-12,Newcastle,Aladji Bamba,MID,29,0,0,0.0,0.04,,,0,0.59,5,1,0.0,0.6,a,
 E0,2026-12-12,Chelsea,Mike Penders,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-12,Chelsea,Aaron Anselmino,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Thigh injury - Unknown return date
@@ -9985,7 +9985,7 @@ E0,2026-12-20,Arsenal,Riccardo Calafiori,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a
 E0,2026-12-20,Arsenal,Piero Hincapié,DEF,90,1,0,0.14,0.15,,,0,2.84,24,7,36.0,12.5,a,
 E0,2026-12-20,Arsenal,Benjamin White,DEF,74,0,2,0.0,0.55,,,0,2.5,29,4,10.0,23.0,a,
 E0,2026-12-20,Arsenal,Cristhian Mosquera,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
-E0,2026-12-20,Arsenal,Bukayo Saka,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Thigh injury - Expected back 30 Dec
+E0,2026-12-20,Arsenal,Bukayo Saka,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Thigh injury - Expected back 2 Jan
 E0,2026-12-20,Arsenal,Declan Rice,MID,90,0,0,0.0,0.03,,,0,2.84,15,12,0.0,9.6,a,
 E0,2026-12-20,Arsenal,Eberechi Eze,MID,15,0,0,0.0,0.0,,,0,0.34,3,1,0.0,1.8,a,
 E0,2026-12-20,Arsenal,Martin Ødegaard,MID,82,0,0,0.0,0.1,,,0,2.84,13,2,8.0,37.0,a,
@@ -10174,7 +10174,7 @@ E0,2026-12-19,Coventry,Norman Bassette,FWD,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,H
 E0,2026-12-20,Crystal Palace,Dean Henderson,GK,90,0,0,0.0,0.0,,,3,1.19,9,0,0.0,0.0,a,
 E0,2026-12-20,Crystal Palace,Walter Benítez,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-21,Chelsea,Maxence Lacroix,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
-E0,2026-12-20,Nott'm Forest,Daniel Muñoz Mejía,DEF,90,0,0,0.0,0.1,,,0,0.81,13,12,0.0,15.8,a,
+E0,2026-12-20,Nott'm Forest,Daniel Muñoz Mejía,DEF,90,0,0,0.0,0.1,,,0,0.81,13,12,0.0,15.8,d,Knee injury - 75% chance of playing
 E0,2026-12-20,Crystal Palace,Chris Richards,DEF,90,0,0,0.0,0.01,,,0,1.19,11,14,2.0,1.1,a,
 E0,2026-12-20,Crystal Palace,Jaydee Canvot,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-20,Crystal Palace,Tyrick Mitchell,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
@@ -10253,7 +10253,7 @@ E0,2026-12-19,Hull,Thimothée Lo-Tutala,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,H
 E0,2026-12-19,Hull,John Egan,DEF,82,0,0,0.0,0.0,,,0,2.06,-3,5,2.0,10.2,a,
 E0,2026-12-19,Hull,Charlie Hughes,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-19,Hull,Semi Ajayi,DEF,90,0,0,0.0,0.07,,,0,2.19,0,3,2.0,0.6,a,
-E0,2026-12-19,Hull,Lewie Coyle,DEF,45,0,0,0.0,0.02,,,0,0.78,4,3,0.0,4.1,i,Concussion - Expected back 29 Dec
+E0,2026-12-19,Hull,Lewie Coyle,DEF,45,0,0,0.0,0.02,,,0,0.78,4,3,0.0,4.1,d,Concussion - 25% chance of playing
 E0,2026-12-19,Hull,Cody Drameh,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Genoa permanently
 E0,2026-12-19,Hull,Ryan Giles,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Calf injury - 50% chance of playing
 E0,2026-12-19,Hull,Matty Jacob,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Newport County on loan until January
@@ -10447,7 +10447,7 @@ E0,2026-12-20,Nott'm Forest,Felipe Rodrigues da Silva,DEF,0,0,0,0.0,0.0,,,0,0.0,
 E0,2026-12-20,Nott'm Forest,Nikola Milenković,DEF,90,0,1,0.32,0.1,,,0,0.81,23,9,6.0,20.6,a,
 E0,2026-12-20,Nott'm Forest,Murillo Costa dos Santos,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-20,Nott'm Forest,Ola Aina,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
-E0,2026-12-20,Nott'm Forest,Jair Paula da Cunha Filho,DEF,90,0,0,0.1,0.02,,,0,0.81,6,7,4.0,1.7,a,
+E0,2026-12-20,Nott'm Forest,Jair Paula da Cunha Filho,DEF,90,0,0,0.1,0.02,,,0,0.81,6,7,4.0,1.7,d,Knee injury - 75% chance of playing
 E0,2026-12-20,Nott'm Forest,Nicolò Savona,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Knee injury - Unknown return date
 E0,2026-12-20,Nott'm Forest,Omar Richards,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-20,Nott'm Forest,Zach Abbott,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Southampton on loan for the rest of the season
@@ -10460,7 +10460,7 @@ E0,2026-12-20,Nott'm Forest,Dan Ndoye,MID,76,1,0,0.92,0.03,,,0,0.46,25,1,46.0,3.
 E0,2026-12-20,Nott'm Forest,Omari Hutchinson,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined AC Milan on loan for the rest of the season
 E0,2026-12-20,Nott'm Forest,Dilane Bakwa,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Lille on loan for the rest of the season
 E0,2026-12-20,Nott'm Forest,James McAtee,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
-E0,2026-12-20,Nott'm Forest,Nicolás Domínguez,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Muscular injury - 75% chance of playing
+E0,2026-12-20,Nott'm Forest,Nicolás Domínguez,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-20,Nott'm Forest,Ibrahim Sangaré,MID,90,0,1,0.0,0.09,,,0,0.81,36,13,8.0,17.2,a,
 E0,2026-12-20,Nott'm Forest,Ryan Yates,MID,12,0,0,0.0,0.0,,,0,0.35,6,3,0.0,0.3,a,
 E0,2026-12-20,Nott'm Forest,Chris Wood,FWD,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Hamstring injury - Expected back 5 Jan
@@ -10470,7 +10470,7 @@ E0,2026-12-20,Nott'm Forest,Arnaud Kalimuendo,FWD,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,
 E0,2026-12-19,Tottenham,Guglielmo Vicario,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Juventus on loan for the rest of the season
 E0,2026-12-19,Tottenham,Brandon Austin,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-19,Tottenham,Antonín Kinský,GK,90,0,0,0.0,0.0,,,5,1.65,22,0,0.0,0.0,a,
-E0,2026-12-19,Tottenham,Martin Dubravka,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
+E0,2026-12-19,Tottenham,Martin Dubravka,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Unspecified injury - Expected back 3 Jan
 E0,2026-12-19,Tottenham,Marcos Senesi Barón,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-19,Tottenham,Pedro Porro Sauceda,DEF,88,0,0,0.06,0.08,,,0,1.65,8,7,6.0,13.2,a,
 E0,2026-12-19,Tottenham,Cristian Romero,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Atletico Madrid permanently
@@ -10531,7 +10531,7 @@ E0,2026-12-20,Ipswich,Kayne van Oevelen,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,H
 E0,2026-12-20,Crystal Palace,Remi Matthews,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-19,Hull,Matt Targett,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Ankle injury - Unknown return date
 E0,2026-12-20,Arsenal,Christos Tzolis,MID,90,1,0,0.08,0.04,,,0,2.84,26,4,23.0,13.1,a,
-E0,2026-12-20,Nott'm Forest,Xaver Schlager,MID,77,0,0,0.12,0.02,,,0,0.46,21,12,5.0,19.0,a,
+E0,2026-12-20,Nott'm Forest,Xaver Schlager,MID,77,0,0,0.12,0.02,,,0,0.46,21,12,5.0,19.0,d,Knee injury - 75% chance of playing
 E0,2026-12-19,Newcastle,Aladji Bamba,MID,14,0,0,0.05,0.01,,,0,0.14,5,2,7.0,1.1,a,
 E0,2026-12-21,Chelsea,Mike Penders,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-21,Chelsea,Aaron Anselmino,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Thigh injury - Unknown return date
@@ -10671,7 +10671,7 @@ E0,2026-12-27,Arsenal,Riccardo Calafiori,DEF,56,0,0,0.0,0.13,,,0,0.34,5,1,2.0,6.
 E0,2026-12-27,Arsenal,Piero Hincapié,DEF,34,0,0,0.0,0.12,,,0,0.21,7,2,0.0,15.4,a,
 E0,2026-12-27,Arsenal,Benjamin White,DEF,55,0,0,0.02,0.02,,,0,0.34,11,5,19.0,12.9,a,
 E0,2026-12-27,Arsenal,Cristhian Mosquera,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
-E0,2026-12-27,Arsenal,Bukayo Saka,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Thigh injury - Expected back 30 Dec
+E0,2026-12-27,Arsenal,Bukayo Saka,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Thigh injury - Expected back 2 Jan
 E0,2026-12-27,Arsenal,Declan Rice,MID,90,0,0,0.02,0.03,,,0,0.55,21,3,7.0,16.0,a,
 E0,2026-12-27,Arsenal,Eberechi Eze,MID,20,0,0,0.0,0.03,,,0,0.12,3,0,0.0,11.9,a,
 E0,2026-12-27,Arsenal,Martin Ødegaard,MID,90,0,1,0.0,0.39,,,0,0.55,28,4,6.0,36.3,a,
@@ -10860,7 +10860,7 @@ E0,2026-12-27,Coventry,Norman Bassette,FWD,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,H
 E0,2026-12-27,Crystal Palace,Dean Henderson,GK,90,0,0,0.0,0.0,,,6,1.33,23,0,0.0,0.0,a,
 E0,2026-12-27,Crystal Palace,Walter Benítez,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-27,Chelsea,Maxence Lacroix,DEF,90,0,0,0.0,0.01,,,0,1.35,8,10,2.0,0.6,a,
-E0,2026-12-27,Nott'm Forest,Daniel Muñoz Mejía,DEF,45,0,0,0.0,0.06,,,0,0.23,7,9,2.0,15.3,a,
+E0,2026-12-27,Nott'm Forest,Daniel Muñoz Mejía,DEF,45,0,0,0.0,0.06,,,0,0.23,7,9,2.0,15.3,d,Knee injury - 75% chance of playing
 E0,2026-12-27,Crystal Palace,Chris Richards,DEF,90,0,0,0.0,0.01,,,0,1.33,1,11,2.0,0.3,a,
 E0,2026-12-27,Crystal Palace,Jaydee Canvot,DEF,86,0,0,0.0,0.0,,,0,1.33,14,7,2.0,10.8,a,
 E0,2026-12-27,Crystal Palace,Tyrick Mitchell,DEF,90,0,0,0.0,0.0,,,0,1.33,18,6,2.0,2.1,a,
@@ -10939,7 +10939,7 @@ E0,2026-12-26,Hull,Thimothée Lo-Tutala,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,H
 E0,2026-12-26,Hull,John Egan,DEF,90,1,0,1.21,0.0,,,0,2.91,17,7,37.0,10.3,a,
 E0,2026-12-26,Hull,Charlie Hughes,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-26,Hull,Semi Ajayi,DEF,90,0,0,0.0,0.01,,,0,2.91,5,12,0.0,0.3,a,
-E0,2026-12-26,Hull,Lewie Coyle,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Concussion - Expected back 29 Dec
+E0,2026-12-26,Hull,Lewie Coyle,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Concussion - 25% chance of playing
 E0,2026-12-26,Hull,Cody Drameh,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Genoa permanently
 E0,2026-12-26,Hull,Ryan Giles,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Calf injury - 50% chance of playing
 E0,2026-12-26,Hull,Matty Jacob,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Newport County on loan until January
@@ -11133,7 +11133,7 @@ E0,2026-12-27,Nott'm Forest,Felipe Rodrigues da Silva,DEF,0,0,0,0.0,0.0,,,0,0.0,
 E0,2026-12-27,Nott'm Forest,Nikola Milenković,DEF,24,0,0,0.0,0.0,,,0,0.14,4,1,0.0,0.2,a,
 E0,2026-12-27,Nott'm Forest,Murillo Costa dos Santos,DEF,90,0,0,0.03,0.02,,,0,0.62,6,7,5.0,2.3,a,
 E0,2026-12-27,Nott'm Forest,Ola Aina,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
-E0,2026-12-27,Nott'm Forest,Jair Paula da Cunha Filho,DEF,65,0,0,0.0,0.01,,,0,0.48,5,9,2.0,0.8,a,
+E0,2026-12-27,Nott'm Forest,Jair Paula da Cunha Filho,DEF,65,0,0,0.0,0.01,,,0,0.48,5,9,2.0,0.8,d,Knee injury - 75% chance of playing
 E0,2026-12-27,Nott'm Forest,Nicolò Savona,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Knee injury - Unknown return date
 E0,2026-12-27,Nott'm Forest,Omar Richards,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-27,Nott'm Forest,Zach Abbott,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Southampton on loan for the rest of the season
@@ -11146,7 +11146,7 @@ E0,2026-12-27,Nott'm Forest,Dan Ndoye,MID,65,0,0,0.03,0.2,,,0,0.48,17,5,11.0,17.
 E0,2026-12-27,Nott'm Forest,Omari Hutchinson,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined AC Milan on loan for the rest of the season
 E0,2026-12-27,Nott'm Forest,Dilane Bakwa,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Lille on loan for the rest of the season
 E0,2026-12-27,Nott'm Forest,James McAtee,MID,24,0,0,0.0,0.09,,,0,0.14,7,4,0.0,25.3,a,
-E0,2026-12-27,Nott'm Forest,Nicolás Domínguez,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Muscular injury - 75% chance of playing
+E0,2026-12-27,Nott'm Forest,Nicolás Domínguez,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-27,Nott'm Forest,Ibrahim Sangaré,MID,90,0,0,0.04,0.02,,,0,0.62,14,11,7.0,3.3,a,
 E0,2026-12-27,Nott'm Forest,Ryan Yates,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-27,Nott'm Forest,Chris Wood,FWD,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Hamstring injury - Expected back 5 Jan
@@ -11156,7 +11156,7 @@ E0,2026-12-27,Nott'm Forest,Arnaud Kalimuendo,FWD,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,
 E0,2026-12-26,Tottenham,Guglielmo Vicario,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Juventus on loan for the rest of the season
 E0,2026-12-26,Tottenham,Brandon Austin,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-26,Tottenham,Antonín Kinský,GK,90,0,0,0.0,0.0,,,3,0.96,36,0,0.0,10.0,a,
-E0,2026-12-26,Tottenham,Martin Dubravka,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
+E0,2026-12-26,Tottenham,Martin Dubravka,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Unspecified injury - Expected back 3 Jan
 E0,2026-12-26,Tottenham,Marcos Senesi Barón,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-26,Tottenham,Pedro Porro Sauceda,DEF,90,0,0,0.12,0.26,,,0,0.96,28,9,11.0,20.3,a,
 E0,2026-12-26,Tottenham,Cristian Romero,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Atletico Madrid permanently
@@ -11217,7 +11217,7 @@ E0,2026-12-26,Ipswich,Kayne van Oevelen,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,H
 E0,2026-12-27,Crystal Palace,Remi Matthews,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-26,Hull,Matt Targett,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Ankle injury - Unknown return date
 E0,2026-12-27,Arsenal,Christos Tzolis,MID,69,0,0,0.06,0.05,,,0,0.42,14,7,23.0,8.6,a,
-E0,2026-12-27,Nott'm Forest,Xaver Schlager,MID,65,0,0,0.0,0.41,,,0,0.48,17,11,4.0,25.9,a,
+E0,2026-12-27,Nott'm Forest,Xaver Schlager,MID,65,0,0,0.0,0.41,,,0,0.48,17,11,4.0,25.9,d,Knee injury - 75% chance of playing
 E0,2026-12-26,Newcastle,Aladji Bamba,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-27,Chelsea,Mike Penders,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-27,Chelsea,Aaron Anselmino,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Thigh injury - Unknown return date
