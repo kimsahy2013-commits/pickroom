@@ -137,7 +137,7 @@ E0,2026-08-21,Coventry,Carl Rushworth,GK,90,0,0,0.0,0.01,,,2,1.88,0,0,0.0,0.0,a,
 E0,2026-08-23,Brighton,Jason Steele,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-08-22,Tottenham,Jan Paul van Hecke,DEF,90,0,0,0.0,0.03,,,0,3.87,3,9,2.0,2.8,a,
 E0,2026-08-23,Brighton,Ferdi Kadıoğlu,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
-E0,2026-08-23,Brighton,Olivier Boscagli,DEF,90,0,0,0.0,0.04,,,0,0.29,29,6,6.0,7.3,a,
+E0,2026-08-23,Brighton,Olivier Boscagli,DEF,90,0,0,0.0,0.04,,,0,0.29,29,6,6.0,7.3,d,Unspecified injury - 75% chance of playing
 E0,2026-08-23,Brighton,Maxim De Cuyper,DEF,77,1,1,1.47,0.21,,,0,0.29,46,4,43.0,45.3,a,
 E0,2026-08-23,Brighton,Lewis Dunk,DEF,90,0,0,0.0,0.04,,,0,0.29,24,2,0.0,6.4,i,Hip injury - Unknown return date
 E0,2026-08-23,Brighton,Diego Coppola,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
@@ -261,7 +261,7 @@ E0,2026-08-22,Everton,Nathan Patterson,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,H
 E0,2026-08-22,Everton,Adam Aznou,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Malaga on loan for the rest of the season
 E0,2026-08-22,Everton,Kiernan Dewsbury-Hall,MID,90,1,0,0.12,0.17,,,0,1.92,40,8,27.0,28.3,a,
 E0,2026-08-23,Man City,Iliman Ndiaye,MID,90,0,1,0.24,0.32,,,0,1.96,36,12,48.0,39.8,a,
-E0,2026-08-22,Everton,Jack Grealish,MID,8,0,0,0.0,0.0,,,0,0.0,2,1,0.0,0.6,n,Ineligible to face parent club - Expected back 1 Jan
+E0,2026-08-22,Everton,Jack Grealish,MID,8,0,0,0.0,0.0,,,0,0.0,2,1,0.0,0.6,a,
 E0,2026-08-22,Everton,James Garner,MID,11,0,0,0.0,0.03,,,0,0.34,6,1,2.0,11.8,a,
 E0,2026-08-22,Hull,Tim Iroegbunam,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Hamstring injury - Unknown return date
 E0,2026-08-22,Crystal Palace,Dwight McNeil,MID,62,0,0,0.05,0.02,,,0,0.98,11,5,2.0,4.7,a,
@@ -424,7 +424,7 @@ E0,2026-08-23,Man City,Antoine Semenyo,MID,90,0,0,0.06,0.02,,,0,0.65,16,5,31.0,8
 E0,2026-08-23,Man City,Phil Foden,MID,81,0,0,0.12,0.4,,,0,0.65,15,6,15.0,49.6,a,
 E0,2026-08-23,Man City,Rayan Cherki,MID,27,0,2,0.0,0.5,,,0,0.1,28,0,4.0,48.8,a,
 E0,2026-08-23,Man City,Jérémy Doku,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
-E0,2026-08-22,Tottenham,Omar Marmoush,FWD,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
+E0,2026-08-22,Tottenham,Omar Marmoush,FWD,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,n,Ineligible to face parent club - Expected back 6 Jan
 E0,2026-08-23,Man City,Rodrigo 'Rodri' Hernandez Cascante,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Barcelona permanently
 E0,2026-08-22,Tottenham,Sávio Moreira de Oliveira,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Hamstring injury - Unknown return date
 E0,2026-08-23,Man City,Tijjani Reijnders,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Al Qadsiah permanently
@@ -747,7 +747,7 @@ E0,2026-08-29,Coventry,Carl Rushworth,GK,90,0,0,0.0,0.0,,,1,0.72,10,0,0.0,0.0,a,
 E0,2026-08-30,Brighton,Jason Steele,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-08-29,Tottenham,Jan Paul van Hecke,DEF,90,0,0,0.11,0.03,,,0,0.72,9,8,33.0,13.7,a,
 E0,2026-08-30,Brighton,Ferdi Kadıoğlu,DEF,90,0,0,0.02,0.01,,,0,2.93,-4,0,8.0,16.7,a,
-E0,2026-08-30,Brighton,Olivier Boscagli,DEF,90,0,0,0.05,0.11,,,0,2.93,-2,3,11.0,26.6,a,
+E0,2026-08-30,Brighton,Olivier Boscagli,DEF,90,0,0,0.05,0.11,,,0,2.93,-2,3,11.0,26.6,d,Unspecified injury - 75% chance of playing
 E0,2026-08-30,Brighton,Maxim De Cuyper,DEF,90,0,0,0.03,0.05,,,0,2.93,-2,2,5.0,23.7,a,
 E0,2026-08-30,Brighton,Lewis Dunk,DEF,90,0,0,0.0,0.01,,,0,2.93,-4,3,0.0,2.0,i,Hip injury - Unknown return date
 E0,2026-08-30,Brighton,Diego Coppola,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
@@ -871,7 +871,7 @@ E0,2026-08-29,Everton,Nathan Patterson,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,H
 E0,2026-08-29,Everton,Adam Aznou,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Malaga on loan for the rest of the season
 E0,2026-08-29,Everton,Kiernan Dewsbury-Hall,MID,90,0,0,0.06,0.16,,,0,2.16,24,10,9.0,52.3,a,
 E0,2026-08-28,Man City,Iliman Ndiaye,MID,90,0,0,0.02,0.07,,,0,2.16,16,13,10.0,14.5,a,
-E0,2026-08-29,Everton,Jack Grealish,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,n,Ineligible to face parent club - Expected back 1 Jan
+E0,2026-08-29,Everton,Jack Grealish,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-08-29,Everton,James Garner,MID,61,0,0,0.0,0.0,,,0,0.58,9,10,0.0,1.1,a,
 E0,2026-08-29,Hull,Tim Iroegbunam,MID,4,0,0,0.0,0.0,,,0,0.0,2,0,0.0,0.0,i,Hamstring injury - Unknown return date
 E0,2026-08-28,Crystal Palace,Dwight McNeil,MID,22,0,0,0.0,0.0,,,0,0.2,2,2,0.0,0.3,a,
@@ -1034,7 +1034,7 @@ E0,2026-08-28,Man City,Antoine Semenyo,MID,90,0,1,0.06,0.57,,,0,0.66,33,3,40.0,4
 E0,2026-08-28,Man City,Phil Foden,MID,90,0,2,0.87,0.45,,,0,0.66,38,7,17.0,45.8,a,
 E0,2026-08-28,Man City,Rayan Cherki,MID,81,2,0,0.35,0.55,,,0,0.66,60,3,49.0,47.8,a,
 E0,2026-08-28,Man City,Jérémy Doku,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
-E0,2026-08-29,Tottenham,Omar Marmoush,FWD,90,0,0,0.17,0.07,,,0,0.72,14,4,28.0,35.1,a,
+E0,2026-08-29,Tottenham,Omar Marmoush,FWD,90,0,0,0.17,0.07,,,0,0.72,14,4,28.0,35.1,n,Ineligible to face parent club - Expected back 6 Jan
 E0,2026-08-28,Man City,Rodrigo 'Rodri' Hernandez Cascante,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Barcelona permanently
 E0,2026-08-29,Tottenham,Sávio Moreira de Oliveira,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Hamstring injury - Unknown return date
 E0,2026-08-28,Man City,Tijjani Reijnders,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Al Qadsiah permanently
@@ -1373,7 +1373,7 @@ E0,2026-09-05,Coventry,Carl Rushworth,GK,90,0,0,0.0,0.0,,,2,2.12,13,0,0.0,0.0,a,
 E0,2026-09-05,Brighton,Jason Steele,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-09-05,Tottenham,Jan Paul van Hecke,DEF,90,0,0,0.09,0.01,,,0,0.92,29,4,11.0,12.8,a,
 E0,2026-09-05,Brighton,Ferdi Kadıoğlu,DEF,77,0,0,0.06,0.01,,,0,2.4,8,5,19.0,12.5,a,
-E0,2026-09-05,Brighton,Olivier Boscagli,DEF,90,0,0,0.0,0.33,,,0,2.49,17,4,0.0,62.3,a,
+E0,2026-09-05,Brighton,Olivier Boscagli,DEF,90,0,0,0.0,0.33,,,0,2.49,17,4,0.0,62.3,d,Unspecified injury - 75% chance of playing
 E0,2026-09-05,Brighton,Maxim De Cuyper,DEF,76,0,1,0.0,0.14,,,0,2.4,17,2,2.0,22.1,a,
 E0,2026-09-05,Brighton,Lewis Dunk,DEF,90,0,0,0.0,0.01,,,0,2.49,20,12,4.0,1.9,i,Hip injury - Unknown return date
 E0,2026-09-05,Brighton,Diego Coppola,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
@@ -1497,7 +1497,7 @@ E0,2026-09-06,Everton,Nathan Patterson,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,H
 E0,2026-09-06,Everton,Adam Aznou,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Malaga on loan for the rest of the season
 E0,2026-09-06,Everton,Kiernan Dewsbury-Hall,MID,90,0,0,0.27,0.07,,,0,0.69,20,11,33.0,30.0,a,
 E0,2026-09-05,Man City,Iliman Ndiaye,MID,86,0,0,0.02,0.04,,,0,1.35,12,5,10.0,17.9,a,
-E0,2026-09-06,Everton,Jack Grealish,MID,24,0,0,0.02,0.13,,,0,0.31,8,1,10.0,12.3,n,Ineligible to face parent club - Expected back 1 Jan
+E0,2026-09-06,Everton,Jack Grealish,MID,24,0,0,0.02,0.13,,,0,0.31,8,1,10.0,12.3,a,
 E0,2026-09-06,Everton,James Garner,MID,76,0,0,0.0,0.08,,,0,0.4,19,8,0.0,31.1,a,
 E0,2026-09-05,Hull,Tim Iroegbunam,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Hamstring injury - Unknown return date
 E0,2026-09-05,Crystal Palace,Dwight McNeil,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
@@ -1660,7 +1660,7 @@ E0,2026-09-05,Man City,Antoine Semenyo,MID,90,0,1,0.05,0.34,,,0,1.37,26,4,11.0,4
 E0,2026-09-05,Man City,Phil Foden,MID,24,0,0,0.62,0.01,,,0,0.5,3,1,7.0,14.8,a,
 E0,2026-09-05,Man City,Rayan Cherki,MID,65,0,0,0.21,0.3,,,0,0.86,23,3,24.0,52.2,a,
 E0,2026-09-05,Man City,Jérémy Doku,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
-E0,2026-09-05,Tottenham,Omar Marmoush,FWD,83,0,0,0.17,0.01,,,0,0.88,6,0,10.0,2.4,a,
+E0,2026-09-05,Tottenham,Omar Marmoush,FWD,83,0,0,0.17,0.01,,,0,0.88,6,0,10.0,2.4,n,Ineligible to face parent club - Expected back 6 Jan
 E0,2026-09-05,Man City,Rodrigo 'Rodri' Hernandez Cascante,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Barcelona permanently
 E0,2026-09-05,Tottenham,Sávio Moreira de Oliveira,MID,60,0,0,0.02,0.27,,,0,0.49,15,0,15.0,17.3,i,Hamstring injury - Unknown return date
 E0,2026-09-05,Man City,Tijjani Reijnders,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Al Qadsiah permanently
@@ -2027,7 +2027,7 @@ E0,2026-09-13,Coventry,Carl Rushworth,GK,90,0,0,0.0,0.01,,,2,2.81,-5,0,0.0,0.0,a
 E0,2026-09-13,Brighton,Jason Steele,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-09-12,Tottenham,Jan Paul van Hecke,DEF,90,0,0,0.14,0.05,,,0,1.11,27,13,7.0,15.2,a,
 E0,2026-09-13,Brighton,Ferdi Kadıoğlu,DEF,90,0,0,0.0,0.09,,,0,1.33,24,2,0.0,15.4,a,
-E0,2026-09-13,Brighton,Olivier Boscagli,DEF,77,0,0,0.01,0.03,,,0,1.11,25,9,2.0,14.3,a,
+E0,2026-09-13,Brighton,Olivier Boscagli,DEF,77,0,0,0.01,0.03,,,0,1.11,25,9,2.0,14.3,d,Unspecified injury - 75% chance of playing
 E0,2026-09-13,Brighton,Maxim De Cuyper,DEF,90,0,1,0.03,0.04,,,0,1.33,41,1,3.0,46.9,a,
 E0,2026-09-13,Brighton,Lewis Dunk,DEF,90,1,0,0.03,0.03,,,0,1.33,39,6,7.0,4.3,i,Hip injury - Unknown return date
 E0,2026-09-13,Brighton,Diego Coppola,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
@@ -2151,7 +2151,7 @@ E0,2026-09-12,Everton,Nathan Patterson,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,H
 E0,2026-09-12,Everton,Adam Aznou,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Malaga on loan for the rest of the season
 E0,2026-09-12,Everton,Kiernan Dewsbury-Hall,MID,90,0,0,0.17,0.09,,,0,0.69,16,6,28.0,19.0,a,
 E0,2026-09-13,Man City,Iliman Ndiaye,MID,45,0,0,0.0,0.01,,,0,0.8,15,10,2.0,1.8,a,
-E0,2026-09-12,Everton,Jack Grealish,MID,25,0,0,0.0,0.01,,,0,0.3,4,4,2.0,1.2,n,Ineligible to face parent club - Expected back 1 Jan
+E0,2026-09-12,Everton,Jack Grealish,MID,25,0,0,0.0,0.01,,,0,0.3,4,4,2.0,1.2,a,
 E0,2026-09-12,Everton,James Garner,MID,90,0,0,0.04,0.02,,,0,0.69,23,17,7.0,5.1,a,
 E0,2026-09-12,Hull,Tim Iroegbunam,MID,21,0,0,0.0,0.0,,,0,0.35,2,2,0.0,0.2,i,Hamstring injury - Unknown return date
 E0,2026-09-12,Crystal Palace,Dwight McNeil,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
@@ -2314,7 +2314,7 @@ E0,2026-09-13,Man City,Antoine Semenyo,MID,90,0,0,0.0,0.06,,,0,1.0,7,3,6.0,16.1,
 E0,2026-09-13,Man City,Phil Foden,MID,22,0,0,0.0,0.02,,,0,0.1,-4,0,6.0,12.1,a,
 E0,2026-09-13,Man City,Rayan Cherki,MID,45,0,0,0.03,0.06,,,0,0.2,4,1,4.0,6.6,a,
 E0,2026-09-13,Man City,Jérémy Doku,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
-E0,2026-09-12,Tottenham,Omar Marmoush,FWD,76,0,0,0.02,0.03,,,0,1.08,9,5,14.0,11.6,a,
+E0,2026-09-12,Tottenham,Omar Marmoush,FWD,76,0,0,0.02,0.03,,,0,1.08,9,5,14.0,11.6,n,Ineligible to face parent club - Expected back 6 Jan
 E0,2026-09-13,Man City,Rodrigo 'Rodri' Hernandez Cascante,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Barcelona permanently
 E0,2026-09-12,Tottenham,Sávio Moreira de Oliveira,MID,90,0,0,0.1,0.26,,,0,1.11,22,6,28.0,53.7,i,Hamstring injury - Unknown return date
 E0,2026-09-13,Man City,Tijjani Reijnders,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Al Qadsiah permanently
@@ -2686,7 +2686,7 @@ E0,2026-09-19,Coventry,Carl Rushworth,GK,90,0,1,0.0,0.0,,,2,1.1,38,0,0.0,10.0,a,
 E0,2026-09-19,Brighton,Jason Steele,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-09-19,Tottenham,Jan Paul van Hecke,DEF,90,1,0,0.35,0.3,,,0,1.16,17,9,17.0,30.4,a,
 E0,2026-09-19,Brighton,Ferdi Kadıoğlu,DEF,75,0,0,0.04,0.02,,,0,0.89,18,3,5.0,13.5,a,
-E0,2026-09-19,Brighton,Olivier Boscagli,DEF,90,0,0,0.01,0.02,,,0,1.63,24,7,2.0,5.2,a,
+E0,2026-09-19,Brighton,Olivier Boscagli,DEF,90,0,0,0.01,0.02,,,0,1.63,24,7,2.0,5.2,d,Unspecified injury - 75% chance of playing
 E0,2026-09-19,Brighton,Maxim De Cuyper,DEF,90,0,0,0.02,0.23,,,0,1.63,30,7,4.0,33.8,a,
 E0,2026-09-19,Brighton,Lewis Dunk,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Hip injury - Unknown return date
 E0,2026-09-19,Brighton,Diego Coppola,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
@@ -2810,7 +2810,7 @@ E0,2026-09-19,Everton,Nathan Patterson,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,H
 E0,2026-09-19,Everton,Adam Aznou,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Malaga on loan for the rest of the season
 E0,2026-09-19,Everton,Kiernan Dewsbury-Hall,MID,90,0,0,0.37,0.34,,,0,1.28,10,7,28.0,31.2,a,
 E0,2026-09-20,Man City,Iliman Ndiaye,MID,74,0,1,0.1,0.14,,,0,3.15,31,4,10.0,28.6,a,
-E0,2026-09-19,Everton,Jack Grealish,MID,78,0,0,0.0,0.3,,,0,1.06,22,7,8.0,57.6,n,Ineligible to face parent club - Expected back 1 Jan
+E0,2026-09-19,Everton,Jack Grealish,MID,78,0,0,0.0,0.3,,,0,1.06,22,7,8.0,57.6,a,
 E0,2026-09-19,Everton,James Garner,MID,90,0,0,0.16,0.04,,,0,1.44,14,9,4.0,19.2,a,
 E0,2026-09-19,Hull,Tim Iroegbunam,MID,45,0,0,0.12,0.01,,,0,0.25,6,7,10.0,11.3,i,Hamstring injury - Unknown return date
 E0,2026-09-20,Crystal Palace,Dwight McNeil,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
@@ -2973,7 +2973,7 @@ E0,2026-09-20,Man City,Antoine Semenyo,MID,90,2,1,0.16,0.17,,,0,3.57,65,7,42.0,3
 E0,2026-09-20,Man City,Phil Foden,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-09-20,Man City,Rayan Cherki,MID,84,1,0,0.13,0.13,,,0,3.18,35,5,27.0,43.6,a,
 E0,2026-09-20,Man City,Jérémy Doku,MID,15,0,0,0.23,0.32,,,0,0.42,7,2,5.0,13.8,a,
-E0,2026-09-19,Tottenham,Omar Marmoush,FWD,90,0,0,0.02,0.04,,,0,1.16,8,4,6.0,6.4,a,
+E0,2026-09-19,Tottenham,Omar Marmoush,FWD,90,0,0,0.02,0.04,,,0,1.16,8,4,6.0,6.4,n,Ineligible to face parent club - Expected back 6 Jan
 E0,2026-09-20,Man City,Rodrigo 'Rodri' Hernandez Cascante,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Barcelona permanently
 E0,2026-09-19,Tottenham,Sávio Moreira de Oliveira,MID,90,0,0,0.29,0.17,,,0,1.16,29,5,53.0,59.0,i,Hamstring injury - Unknown return date
 E0,2026-09-20,Man City,Tijjani Reijnders,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Al Qadsiah permanently
@@ -3353,7 +3353,7 @@ E0,2026-10-12,Coventry,Carl Rushworth,GK,90,0,0,0.0,0.01,,,4,1.84,15,0,0.0,0.0,a
 E0,2026-10-10,Brighton,Jason Steele,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-10-10,Tottenham,Jan Paul van Hecke,DEF,90,0,0,0.0,0.03,,,0,0.8,7,11,4.0,1.4,a,
 E0,2026-10-10,Brighton,Ferdi Kadıoğlu,DEF,90,0,0,0.0,0.01,,,0,0.72,25,12,2.0,1.5,a,
-E0,2026-10-10,Brighton,Olivier Boscagli,DEF,67,0,0,0.0,0.06,,,0,0.57,21,4,0.0,15.2,a,
+E0,2026-10-10,Brighton,Olivier Boscagli,DEF,67,0,0,0.0,0.06,,,0,0.57,21,4,0.0,15.2,d,Unspecified injury - 75% chance of playing
 E0,2026-10-10,Brighton,Maxim De Cuyper,DEF,67,1,0,0.25,0.0,,,0,0.57,36,3,17.0,0.8,a,
 E0,2026-10-10,Brighton,Lewis Dunk,DEF,30,0,0,0.0,0.0,,,0,0.2,5,5,2.0,10.0,i,Hip injury - Unknown return date
 E0,2026-10-10,Brighton,Diego Coppola,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
@@ -3477,7 +3477,7 @@ E0,2026-10-11,Everton,Nathan Patterson,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,H
 E0,2026-10-11,Everton,Adam Aznou,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Malaga on loan for the rest of the season
 E0,2026-10-11,Everton,Kiernan Dewsbury-Hall,MID,90,1,1,0.4,0.06,,,0,1.33,60,10,37.0,47.3,a,
 E0,2026-10-11,Man City,Iliman Ndiaye,MID,55,0,0,0.0,0.01,,,0,0.74,4,1,4.0,2.9,a,
-E0,2026-10-11,Everton,Jack Grealish,MID,85,0,0,0.05,0.22,,,0,1.33,22,5,19.0,29.6,n,Ineligible to face parent club - Expected back 1 Jan
+E0,2026-10-11,Everton,Jack Grealish,MID,85,0,0,0.05,0.22,,,0,1.33,22,5,19.0,29.6,a,
 E0,2026-10-11,Everton,James Garner,MID,90,0,0,0.04,0.31,,,0,1.33,20,12,1.0,35.8,a,
 E0,2026-10-11,Hull,Tim Iroegbunam,MID,25,0,0,0.0,0.01,,,0,0.29,3,4,0.0,0.7,i,Hamstring injury - Unknown return date
 E0,2026-10-11,Crystal Palace,Dwight McNeil,MID,1,0,0,0.0,0.0,,,0,0.12,3,0,0.0,0.0,a,
@@ -3640,7 +3640,7 @@ E0,2026-10-11,Man City,Antoine Semenyo,MID,90,0,0,0.01,0.31,,,0,0.94,14,3,9.0,17
 E0,2026-10-11,Man City,Phil Foden,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-10-11,Man City,Rayan Cherki,MID,90,1,0,0.58,0.16,,,0,0.94,39,6,56.0,45.0,a,
 E0,2026-10-11,Man City,Jérémy Doku,MID,34,1,1,0.05,0.09,,,0,0.19,45,0,32.0,37.1,a,
-E0,2026-10-10,Tottenham,Omar Marmoush,FWD,24,0,0,0.0,0.0,,,0,0.57,4,4,0.0,1.3,a,
+E0,2026-10-10,Tottenham,Omar Marmoush,FWD,24,0,0,0.0,0.0,,,0,0.57,4,4,0.0,1.3,n,Ineligible to face parent club - Expected back 6 Jan
 E0,2026-10-11,Man City,Rodrigo 'Rodri' Hernandez Cascante,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Barcelona permanently
 E0,2026-10-10,Tottenham,Sávio Moreira de Oliveira,MID,90,0,0,0.13,0.25,,,0,0.8,18,5,26.0,28.4,i,Hamstring injury - Unknown return date
 E0,2026-10-11,Man City,Tijjani Reijnders,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Al Qadsiah permanently
@@ -4020,7 +4020,7 @@ E0,2026-10-19,Coventry,Carl Rushworth,GK,90,0,0,0.0,0.0,,,2,0.86,-2,0,0.0,0.0,a,
 E0,2026-10-18,Brighton,Jason Steele,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-10-19,Tottenham,Jan Paul van Hecke,DEF,90,0,0,0.0,0.05,,,0,0.77,14,11,0.0,16.6,a,
 E0,2026-10-18,Brighton,Ferdi Kadıoğlu,DEF,90,0,0,0.03,0.02,,,0,0.77,27,6,7.0,3.9,a,
-E0,2026-10-18,Brighton,Olivier Boscagli,DEF,80,0,1,0.0,0.15,,,0,0.77,38,6,2.0,33.6,a,
+E0,2026-10-18,Brighton,Olivier Boscagli,DEF,80,0,1,0.0,0.15,,,0,0.77,38,6,2.0,33.6,d,Unspecified injury - 75% chance of playing
 E0,2026-10-18,Brighton,Maxim De Cuyper,DEF,90,0,0,0.0,0.13,,,0,0.77,29,4,4.0,51.2,a,
 E0,2026-10-18,Brighton,Lewis Dunk,DEF,89,0,0,0.0,0.01,,,0,0.77,29,9,4.0,11.4,i,Hip injury - Unknown return date
 E0,2026-10-18,Brighton,Diego Coppola,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
@@ -4144,7 +4144,7 @@ E0,2026-10-17,Everton,Nathan Patterson,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,H
 E0,2026-10-17,Everton,Adam Aznou,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Malaga on loan for the rest of the season
 E0,2026-10-17,Everton,Kiernan Dewsbury-Hall,MID,90,0,0,0.0,0.09,,,0,1.47,18,7,2.0,32.3,a,
 E0,2026-10-17,Man City,Iliman Ndiaye,MID,90,0,1,0.88,0.07,,,0,1.86,30,7,28.0,22.5,a,
-E0,2026-10-17,Everton,Jack Grealish,MID,84,0,0,0.04,0.15,,,0,1.12,14,6,23.0,17.3,n,Ineligible to face parent club - Expected back 1 Jan
+E0,2026-10-17,Everton,Jack Grealish,MID,84,0,0,0.04,0.15,,,0,1.12,14,6,23.0,17.3,a,
 E0,2026-10-17,Everton,James Garner,MID,90,0,0,0.0,0.02,,,0,1.47,12,8,0.0,6.3,a,
 E0,2026-10-17,Hull,Tim Iroegbunam,MID,45,0,0,0.0,0.01,,,0,0.84,4,2,0.0,0.5,i,Hamstring injury - Unknown return date
 E0,2026-10-18,Crystal Palace,Dwight McNeil,MID,45,0,0,0.0,0.21,,,0,1.59,6,2,2.0,10.6,a,
@@ -4307,7 +4307,7 @@ E0,2026-10-17,Man City,Antoine Semenyo,MID,13,0,0,0.0,0.0,,,0,0.9,2,1,0.0,0.1,a,
 E0,2026-10-17,Man City,Phil Foden,MID,76,1,0,0.62,0.54,,,0,0.96,36,3,27.0,55.1,a,
 E0,2026-10-17,Man City,Rayan Cherki,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-10-17,Man City,Jérémy Doku,MID,76,0,1,0.13,0.36,,,0,0.96,31,4,27.0,26.8,a,
-E0,2026-10-19,Tottenham,Omar Marmoush,FWD,86,1,0,0.06,0.03,,,0,0.58,39,6,24.0,7.3,a,
+E0,2026-10-19,Tottenham,Omar Marmoush,FWD,86,1,0,0.06,0.03,,,0,0.58,39,6,24.0,7.3,n,Ineligible to face parent club - Expected back 6 Jan
 E0,2026-10-17,Man City,Rodrigo 'Rodri' Hernandez Cascante,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Barcelona permanently
 E0,2026-10-19,Tottenham,Sávio Moreira de Oliveira,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Hamstring injury - Unknown return date
 E0,2026-10-17,Man City,Tijjani Reijnders,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Al Qadsiah permanently
@@ -4688,7 +4688,7 @@ E0,2026-10-24,Coventry,Carl Rushworth,GK,90,0,0,0.0,0.0,,,2,0.55,8,0,0.0,0.0,a,
 E0,2026-10-25,Brighton,Jason Steele,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-10-24,Tottenham,Jan Paul van Hecke,DEF,90,0,0,0.0,0.01,,,0,0.47,28,8,2.0,11.3,a,
 E0,2026-10-25,Brighton,Ferdi Kadıoğlu,DEF,5,0,0,0.0,0.0,,,0,0.0,3,0,0.0,0.0,a,
-E0,2026-10-25,Brighton,Olivier Boscagli,DEF,45,0,0,0.07,0.04,,,0,0.77,-13,4,1.0,4.5,a,
+E0,2026-10-25,Brighton,Olivier Boscagli,DEF,45,0,0,0.07,0.04,,,0,0.77,-13,4,1.0,4.5,d,Unspecified injury - 75% chance of playing
 E0,2026-10-25,Brighton,Maxim De Cuyper,DEF,90,0,0,0.05,0.28,,,0,1.2,6,5,13.0,42.4,a,
 E0,2026-10-25,Brighton,Lewis Dunk,DEF,90,0,0,0.0,0.01,,,0,1.2,8,7,2.0,1.2,i,Hip injury - Unknown return date
 E0,2026-10-25,Brighton,Diego Coppola,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
@@ -4812,7 +4812,7 @@ E0,2026-10-24,Everton,Nathan Patterson,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,H
 E0,2026-10-24,Everton,Adam Aznou,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Malaga on loan for the rest of the season
 E0,2026-10-24,Everton,Kiernan Dewsbury-Hall,MID,85,0,0,0.06,0.02,,,0,1.91,13,4,4.0,18.0,a,
 E0,2026-10-24,Man City,Iliman Ndiaye,MID,68,0,1,0.06,0.37,,,0,0.61,25,5,39.0,18.6,a,
-E0,2026-10-24,Everton,Jack Grealish,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,n,Ineligible to face parent club - Expected back 1 Jan
+E0,2026-10-24,Everton,Jack Grealish,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-10-24,Everton,James Garner,MID,90,0,0,0.03,0.08,,,0,1.96,12,13,9.0,16.3,a,
 E0,2026-10-25,Hull,Tim Iroegbunam,MID,71,0,1,0.03,0.02,,,0,1.44,23,12,12.0,2.2,i,Hamstring injury - Unknown return date
 E0,2026-10-25,Crystal Palace,Dwight McNeil,MID,62,0,0,0.04,0.03,,,0,0.89,12,6,4.0,13.6,a,
@@ -4975,7 +4975,7 @@ E0,2026-10-24,Man City,Antoine Semenyo,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-10-24,Man City,Phil Foden,MID,45,0,0,0.04,0.17,,,0,0.22,6,1,10.0,20.5,a,
 E0,2026-10-24,Man City,Rayan Cherki,MID,45,0,0,0.39,0.04,,,0,0.4,0,1,19.0,29.3,a,
 E0,2026-10-24,Man City,Jérémy Doku,MID,90,0,0,0.15,0.44,,,0,0.61,27,2,42.0,37.8,a,
-E0,2026-10-24,Tottenham,Omar Marmoush,FWD,64,0,0,0.3,0.0,,,0,0.39,4,3,23.0,4.3,a,
+E0,2026-10-24,Tottenham,Omar Marmoush,FWD,64,0,0,0.3,0.0,,,0,0.39,4,3,23.0,4.3,n,Ineligible to face parent club - Expected back 6 Jan
 E0,2026-10-24,Man City,Rodrigo 'Rodri' Hernandez Cascante,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Barcelona permanently
 E0,2026-10-24,Tottenham,Sávio Moreira de Oliveira,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Hamstring injury - Unknown return date
 E0,2026-10-24,Man City,Tijjani Reijnders,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Al Qadsiah permanently
@@ -5357,7 +5357,7 @@ E0,2026-10-31,Coventry,Carl Rushworth,GK,90,0,0,0.0,0.0,,,1,1.82,7,0,0.0,0.0,a,
 E0,2026-10-31,Brighton,Jason Steele,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-10-31,Tottenham,Jan Paul van Hecke,DEF,90,1,0,0.94,0.18,,,0,0.14,38,2,80.0,45.5,a,
 E0,2026-10-31,Brighton,Ferdi Kadıoğlu,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
-E0,2026-10-31,Brighton,Olivier Boscagli,DEF,63,0,0,0.0,0.0,,,0,1.1,20,5,0.0,0.3,a,
+E0,2026-10-31,Brighton,Olivier Boscagli,DEF,63,0,0,0.0,0.0,,,0,1.1,20,5,0.0,0.3,d,Unspecified injury - 75% chance of playing
 E0,2026-10-31,Brighton,Maxim De Cuyper,DEF,71,0,1,0.24,0.0,,,0,1.17,30,3,25.0,21.8,a,
 E0,2026-10-31,Brighton,Lewis Dunk,DEF,90,0,0,0.0,0.0,,,0,1.64,26,5,0.0,0.1,i,Hip injury - Unknown return date
 E0,2026-10-31,Brighton,Diego Coppola,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
@@ -5481,7 +5481,7 @@ E0,2026-11-02,Everton,Nathan Patterson,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,H
 E0,2026-11-02,Everton,Adam Aznou,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Malaga on loan for the rest of the season
 E0,2026-11-02,Everton,Kiernan Dewsbury-Hall,MID,90,0,0,0.15,0.28,,,0,1.29,29,7,12.0,47.6,a,
 E0,2026-10-31,Man City,Iliman Ndiaye,MID,78,0,0,0.42,0.02,,,0,0.82,12,3,49.0,5.6,a,
-E0,2026-11-02,Everton,Jack Grealish,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,n,Ineligible to face parent club - Expected back 1 Jan
+E0,2026-11-02,Everton,Jack Grealish,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-11-02,Everton,James Garner,MID,90,0,0,0.21,0.1,,,0,1.29,17,11,9.0,22.6,a,
 E0,2026-10-31,Hull,Tim Iroegbunam,MID,76,1,0,0.28,0.1,,,0,0.8,32,9,20.0,0.8,i,Hamstring injury - Unknown return date
 E0,2026-10-31,Crystal Palace,Dwight McNeil,MID,76,0,0,0.11,0.0,,,0,2.4,10,11,5.0,1.3,a,
@@ -5644,7 +5644,7 @@ E0,2026-10-31,Man City,Antoine Semenyo,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-10-31,Man City,Phil Foden,MID,11,0,0,0.0,0.04,,,0,0.18,3,0,2.0,8.7,a,
 E0,2026-10-31,Man City,Rayan Cherki,MID,35,0,0,0.07,0.07,,,0,0.18,9,2,13.0,27.6,a,
 E0,2026-10-31,Man City,Jérémy Doku,MID,90,0,0,0.14,0.43,,,0,1.0,28,11,48.0,59.6,a,
-E0,2026-10-31,Tottenham,Omar Marmoush,FWD,76,0,0,0.14,0.15,,,0,0.14,16,5,32.0,38.7,a,
+E0,2026-10-31,Tottenham,Omar Marmoush,FWD,76,0,0,0.14,0.15,,,0,0.14,16,5,32.0,38.7,n,Ineligible to face parent club - Expected back 6 Jan
 E0,2026-10-31,Man City,Rodrigo 'Rodri' Hernandez Cascante,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Barcelona permanently
 E0,2026-10-31,Tottenham,Sávio Moreira de Oliveira,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Hamstring injury - Unknown return date
 E0,2026-10-31,Man City,Tijjani Reijnders,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Al Qadsiah permanently
@@ -6027,7 +6027,7 @@ E0,2026-11-06,Coventry,Carl Rushworth,GK,90,0,0,0.0,0.0,,,4,1.43,7,0,0.0,0.0,a,
 E0,2026-11-08,Brighton,Jason Steele,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-11-07,Tottenham,Jan Paul van Hecke,DEF,90,0,0,0.07,0.03,,,0,1.96,11,10,21.0,3.4,a,
 E0,2026-11-08,Brighton,Ferdi Kadıoğlu,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
-E0,2026-11-08,Brighton,Olivier Boscagli,DEF,90,0,0,0.0,0.22,,,0,0.59,30,7,4.0,65.8,a,
+E0,2026-11-08,Brighton,Olivier Boscagli,DEF,90,0,0,0.0,0.22,,,0,0.59,30,7,4.0,65.8,d,Unspecified injury - 75% chance of playing
 E0,2026-11-08,Brighton,Maxim De Cuyper,DEF,81,0,0,0.35,0.38,,,0,0.21,27,2,25.0,40.2,a,
 E0,2026-11-08,Brighton,Lewis Dunk,DEF,90,0,0,0.0,0.06,,,0,0.59,27,6,2.0,8.3,i,Hip injury - Unknown return date
 E0,2026-11-08,Brighton,Diego Coppola,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
@@ -6151,7 +6151,7 @@ E0,2026-11-06,Everton,Nathan Patterson,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,H
 E0,2026-11-06,Everton,Adam Aznou,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Malaga on loan for the rest of the season
 E0,2026-11-06,Everton,Kiernan Dewsbury-Hall,MID,90,1,0,0.18,0.11,,,0,1.21,41,9,33.0,20.3,a,
 E0,2026-11-07,Man City,Iliman Ndiaye,MID,90,0,0,0.0,0.09,,,0,1.06,20,9,8.0,32.8,a,
-E0,2026-11-06,Everton,Jack Grealish,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,n,Ineligible to face parent club - Expected back 1 Jan
+E0,2026-11-06,Everton,Jack Grealish,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-11-06,Everton,James Garner,MID,90,0,0,0.0,0.05,,,0,1.21,18,10,2.0,13.8,a,
 E0,2026-11-07,Hull,Tim Iroegbunam,MID,74,0,0,0.09,0.01,,,0,0.77,6,6,5.0,4.8,i,Hamstring injury - Unknown return date
 E0,2026-11-08,Crystal Palace,Dwight McNeil,MID,3,0,0,0.02,0.0,,,0,0.24,3,0,2.0,0.3,a,
@@ -6314,7 +6314,7 @@ E0,2026-11-07,Man City,Antoine Semenyo,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-11-07,Man City,Phil Foden,MID,12,0,0,0.04,0.0,,,0,0.0,9,4,4.0,0.4,a,
 E0,2026-11-07,Man City,Rayan Cherki,MID,90,1,0,0.16,0.05,,,0,1.06,36,5,21.0,30.8,a,
 E0,2026-11-07,Man City,Jérémy Doku,MID,90,0,0,0.16,0.05,,,0,1.06,13,3,15.0,7.4,a,
-E0,2026-11-07,Tottenham,Omar Marmoush,FWD,64,0,0,0.16,0.0,,,0,1.2,9,3,23.0,2.0,a,
+E0,2026-11-07,Tottenham,Omar Marmoush,FWD,64,0,0,0.16,0.0,,,0,1.2,9,3,23.0,2.0,n,Ineligible to face parent club - Expected back 6 Jan
 E0,2026-11-07,Man City,Rodrigo 'Rodri' Hernandez Cascante,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Barcelona permanently
 E0,2026-11-07,Tottenham,Sávio Moreira de Oliveira,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Hamstring injury - Unknown return date
 E0,2026-11-07,Man City,Tijjani Reijnders,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Al Qadsiah permanently
@@ -6699,7 +6699,7 @@ E0,2026-11-21,Coventry,Carl Rushworth,GK,90,0,0,0.0,0.0,,,3,1.73,14,0,0.0,0.0,a,
 E0,2026-11-22,Brighton,Jason Steele,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-11-21,Tottenham,Jan Paul van Hecke,DEF,90,0,0,0.07,0.05,,,0,0.47,24,3,11.0,12.4,a,
 E0,2026-11-22,Brighton,Ferdi Kadıoğlu,DEF,10,0,0,0.0,0.0,,,0,1.17,-5,0,0.0,0.5,a,
-E0,2026-11-22,Brighton,Olivier Boscagli,DEF,66,0,0,0.0,0.35,,,0,0.53,25,5,6.0,6.9,a,
+E0,2026-11-22,Brighton,Olivier Boscagli,DEF,66,0,0,0.0,0.35,,,0,0.53,25,5,6.0,6.9,d,Unspecified injury - 75% chance of playing
 E0,2026-11-22,Brighton,Maxim De Cuyper,DEF,90,0,0,0.0,0.45,,,0,1.83,10,3,8.0,42.3,a,
 E0,2026-11-22,Brighton,Lewis Dunk,DEF,90,0,0,0.02,0.04,,,0,1.83,9,6,9.0,12.7,i,Hip injury - Unknown return date
 E0,2026-11-22,Brighton,Diego Coppola,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
@@ -6823,7 +6823,7 @@ E0,2026-11-23,Everton,Nathan Patterson,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,H
 E0,2026-11-23,Everton,Adam Aznou,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Malaga on loan for the rest of the season
 E0,2026-11-23,Everton,Kiernan Dewsbury-Hall,MID,68,0,0,0.02,0.0,,,0,1.56,7,8,7.0,3.5,a,
 E0,2026-11-21,Man City,Iliman Ndiaye,MID,77,0,0,0.0,0.56,,,0,0.74,14,4,8.0,42.9,a,
-E0,2026-11-23,Everton,Jack Grealish,MID,45,0,0,0.0,0.0,,,0,1.37,8,2,0.0,10.3,n,Ineligible to face parent club - Expected back 1 Jan
+E0,2026-11-23,Everton,Jack Grealish,MID,45,0,0,0.0,0.0,,,0,1.37,8,2,0.0,10.3,a,
 E0,2026-11-23,Everton,James Garner,MID,84,0,0,0.0,0.02,,,0,1.82,22,20,0.0,15.4,a,
 E0,2026-11-22,Hull,Tim Iroegbunam,MID,44,0,0,0.0,0.0,,,0,1.51,11,7,0.0,0.1,i,Hamstring injury - Unknown return date
 E0,2026-11-21,Crystal Palace,Dwight McNeil,MID,88,0,0,0.08,0.12,,,0,2.06,14,10,10.0,37.0,a,
@@ -6986,7 +6986,7 @@ E0,2026-11-21,Man City,Antoine Semenyo,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-11-21,Man City,Phil Foden,MID,69,0,0,0.08,0.06,,,0,0.58,18,4,7.0,31.8,a,
 E0,2026-11-21,Man City,Rayan Cherki,MID,20,0,0,0.05,0.01,,,0,0.16,8,6,7.0,1.6,a,
 E0,2026-11-21,Man City,Jérémy Doku,MID,90,0,0,0.04,0.08,,,0,0.74,19,5,29.0,29.7,a,
-E0,2026-11-21,Tottenham,Omar Marmoush,FWD,26,0,0,0.04,0.0,,,0,0.13,7,3,5.0,0.4,a,
+E0,2026-11-21,Tottenham,Omar Marmoush,FWD,26,0,0,0.04,0.0,,,0,0.13,7,3,5.0,0.4,n,Ineligible to face parent club - Expected back 6 Jan
 E0,2026-11-21,Man City,Rodrigo 'Rodri' Hernandez Cascante,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Barcelona permanently
 E0,2026-11-21,Tottenham,Sávio Moreira de Oliveira,MID,25,0,0,0.05,0.0,,,0,0.13,3,3,6.0,0.1,i,Hamstring injury - Unknown return date
 E0,2026-11-21,Man City,Tijjani Reijnders,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Al Qadsiah permanently
@@ -7373,7 +7373,7 @@ E0,2026-11-28,Coventry,Carl Rushworth,GK,90,0,0,0.0,0.0,,,3,2.82,8,0,0.0,0.0,a,
 E0,2026-11-29,Brighton,Jason Steele,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-11-29,Tottenham,Jan Paul van Hecke,DEF,90,0,0,0.02,0.11,,,0,0.71,29,9,1.0,20.3,a,
 E0,2026-11-29,Brighton,Ferdi Kadıoğlu,DEF,66,0,0,0.0,0.02,,,0,0.93,13,5,0.0,23.3,a,
-E0,2026-11-29,Brighton,Olivier Boscagli,DEF,45,0,0,0.0,0.0,,,0,0.93,-5,2,0.0,0.8,a,
+E0,2026-11-29,Brighton,Olivier Boscagli,DEF,45,0,0,0.0,0.0,,,0,0.93,-5,2,0.0,0.8,d,Unspecified injury - 75% chance of playing
 E0,2026-11-29,Brighton,Maxim De Cuyper,DEF,90,0,0,0.18,0.18,,,0,1.0,2,1,21.0,40.3,a,
 E0,2026-11-29,Brighton,Lewis Dunk,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Hip injury - Unknown return date
 E0,2026-11-29,Brighton,Diego Coppola,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
@@ -7497,7 +7497,7 @@ E0,2026-11-29,Everton,Nathan Patterson,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,H
 E0,2026-11-29,Everton,Adam Aznou,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Malaga on loan for the rest of the season
 E0,2026-11-29,Everton,Kiernan Dewsbury-Hall,MID,88,0,1,0.21,0.03,,,0,1.57,24,10,19.0,18.7,a,
 E0,2026-11-29,Man City,Iliman Ndiaye,MID,76,0,0,0.09,0.05,,,0,1.8,25,3,31.0,22.8,a,
-E0,2026-11-29,Everton,Jack Grealish,MID,88,0,0,0.0,0.38,,,0,1.57,20,8,14.0,34.3,n,Ineligible to face parent club - Expected back 1 Jan
+E0,2026-11-29,Everton,Jack Grealish,MID,88,0,0,0.0,0.38,,,0,1.57,20,8,14.0,34.3,a,
 E0,2026-11-29,Everton,James Garner,MID,90,0,0,0.11,0.11,,,0,1.59,15,6,12.0,28.9,a,
 E0,2026-11-29,Hull,Tim Iroegbunam,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Hamstring injury - Unknown return date
 E0,2026-11-29,Crystal Palace,Dwight McNeil,MID,71,0,0,0.2,0.01,,,0,1.21,8,6,12.0,3.9,a,
@@ -7660,7 +7660,7 @@ E0,2026-11-29,Man City,Antoine Semenyo,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-11-29,Man City,Phil Foden,MID,23,0,0,0.0,0.1,,,0,0.59,5,1,2.0,25.9,a,
 E0,2026-11-29,Man City,Rayan Cherki,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-11-29,Man City,Jérémy Doku,MID,66,0,0,0.04,0.14,,,0,1.36,14,6,25.0,26.5,a,
-E0,2026-11-29,Tottenham,Omar Marmoush,FWD,70,0,0,0.02,0.08,,,0,0.54,14,3,11.0,9.0,a,
+E0,2026-11-29,Tottenham,Omar Marmoush,FWD,70,0,0,0.02,0.08,,,0,0.54,14,3,11.0,9.0,n,Ineligible to face parent club - Expected back 6 Jan
 E0,2026-11-29,Man City,Rodrigo 'Rodri' Hernandez Cascante,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Barcelona permanently
 E0,2026-11-29,Tottenham,Sávio Moreira de Oliveira,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Hamstring injury - Unknown return date
 E0,2026-11-29,Man City,Tijjani Reijnders,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Al Qadsiah permanently
@@ -8048,7 +8048,7 @@ E0,2026-12-01,Coventry,Carl Rushworth,GK,90,0,0,0.0,0.0,,,2,1.09,27,0,0.0,10.0,a
 E0,2026-12-02,Brighton,Jason Steele,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-03,Tottenham,Jan Paul van Hecke,DEF,45,0,0,0.02,0.01,,,0,0.59,3,2,4.0,12.4,a,
 E0,2026-12-02,Brighton,Ferdi Kadıoğlu,DEF,90,0,0,0.06,0.13,,,0,1.46,34,10,8.0,31.8,a,
-E0,2026-12-02,Brighton,Olivier Boscagli,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
+E0,2026-12-02,Brighton,Olivier Boscagli,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Unspecified injury - 75% chance of playing
 E0,2026-12-02,Brighton,Maxim De Cuyper,DEF,69,0,0,0.02,0.58,,,0,1.13,21,4,13.0,25.4,a,
 E0,2026-12-02,Brighton,Lewis Dunk,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Hip injury - Unknown return date
 E0,2026-12-02,Brighton,Diego Coppola,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
@@ -8172,7 +8172,7 @@ E0,2026-12-02,Everton,Nathan Patterson,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,H
 E0,2026-12-02,Everton,Adam Aznou,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Malaga on loan for the rest of the season
 E0,2026-12-02,Everton,Kiernan Dewsbury-Hall,MID,90,0,0,0.14,0.03,,,0,1.66,13,10,31.0,18.2,a,
 E0,2026-12-02,Man City,Iliman Ndiaye,MID,61,0,1,0.09,0.03,,,0,0.23,26,2,30.0,17.8,a,
-E0,2026-12-02,Everton,Jack Grealish,MID,90,0,0,0.06,0.51,,,0,1.66,24,13,15.0,37.6,n,Ineligible to face parent club - Expected back 1 Jan
+E0,2026-12-02,Everton,Jack Grealish,MID,90,0,0,0.06,0.51,,,0,1.66,24,13,15.0,37.6,a,
 E0,2026-12-02,Everton,James Garner,MID,90,0,0,0.02,0.41,,,0,1.66,19,14,1.0,19.1,a,
 E0,2026-12-02,Hull,Tim Iroegbunam,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Hamstring injury - Unknown return date
 E0,2026-12-02,Crystal Palace,Dwight McNeil,MID,85,0,0,0.21,0.01,,,0,1.4,-1,7,7.0,1.7,a,
@@ -8335,7 +8335,7 @@ E0,2026-12-02,Man City,Antoine Semenyo,MID,28,0,0,0.05,0.02,,,0,0.26,3,3,11.0,3.
 E0,2026-12-02,Man City,Phil Foden,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-02,Man City,Rayan Cherki,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-02,Man City,Jérémy Doku,MID,81,0,1,0.06,0.29,,,0,0.5,24,8,17.0,15.5,a,
-E0,2026-12-03,Tottenham,Omar Marmoush,FWD,83,0,1,0.08,0.01,,,0,0.85,19,2,24.0,20.6,a,
+E0,2026-12-03,Tottenham,Omar Marmoush,FWD,83,0,1,0.08,0.01,,,0,0.85,19,2,24.0,20.6,n,Ineligible to face parent club - Expected back 6 Jan
 E0,2026-12-02,Man City,Rodrigo 'Rodri' Hernandez Cascante,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Barcelona permanently
 E0,2026-12-03,Tottenham,Sávio Moreira de Oliveira,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Hamstring injury - Unknown return date
 E0,2026-12-02,Man City,Tijjani Reijnders,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Al Qadsiah permanently
@@ -8725,7 +8725,7 @@ E0,2026-12-05,Coventry,Carl Rushworth,GK,90,0,0,0.0,0.0,,,8,2.21,20,0,0.0,0.0,a,
 E0,2026-12-05,Brighton,Jason Steele,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-06,Tottenham,Jan Paul van Hecke,DEF,90,0,0,0.0,0.01,,,0,0.92,10,8,2.0,11.3,a,
 E0,2026-12-05,Brighton,Ferdi Kadıoğlu,DEF,67,0,0,0.02,0.06,,,0,1.49,25,3,1.0,29.8,a,
-E0,2026-12-05,Brighton,Olivier Boscagli,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
+E0,2026-12-05,Brighton,Olivier Boscagli,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Unspecified injury - 75% chance of playing
 E0,2026-12-05,Brighton,Maxim De Cuyper,DEF,67,0,0,0.62,0.07,,,0,1.49,14,2,26.0,20.8,a,
 E0,2026-12-05,Brighton,Lewis Dunk,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Hip injury - Unknown return date
 E0,2026-12-05,Brighton,Diego Coppola,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
@@ -8849,7 +8849,7 @@ E0,2026-12-06,Everton,Nathan Patterson,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,H
 E0,2026-12-06,Everton,Adam Aznou,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Malaga on loan for the rest of the season
 E0,2026-12-06,Everton,Kiernan Dewsbury-Hall,MID,90,1,0,1.0,0.22,,,0,1.63,47,5,80.0,48.0,a,
 E0,2026-12-05,Man City,Iliman Ndiaye,MID,54,0,0,0.16,0.19,,,0,0.72,10,8,25.0,16.8,a,
-E0,2026-12-06,Everton,Jack Grealish,MID,90,0,0,0.11,0.14,,,0,1.63,15,2,17.0,56.1,n,Ineligible to face parent club - Expected back 1 Jan
+E0,2026-12-06,Everton,Jack Grealish,MID,90,0,0,0.11,0.14,,,0,1.63,15,2,17.0,56.1,a,
 E0,2026-12-06,Everton,James Garner,MID,90,0,0,0.16,0.3,,,0,1.63,19,12,13.0,38.0,a,
 E0,2026-12-05,Hull,Tim Iroegbunam,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Hamstring injury - Unknown return date
 E0,2026-12-05,Crystal Palace,Dwight McNeil,MID,21,0,0,0.0,0.16,,,0,0.62,8,1,0.0,10.6,a,
@@ -9012,7 +9012,7 @@ E0,2026-12-05,Man City,Antoine Semenyo,MID,65,0,0,0.41,0.06,,,0,0.74,16,5,51.0,1
 E0,2026-12-05,Man City,Phil Foden,MID,35,0,0,0.14,0.02,,,0,1.51,7,3,10.0,12.6,a,
 E0,2026-12-05,Man City,Rayan Cherki,MID,13,0,0,0.07,0.01,,,0,1.1,2,2,33.0,1.3,a,
 E0,2026-12-05,Man City,Jérémy Doku,MID,24,0,0,0.0,0.0,,,0,1.49,5,3,0.0,0.5,a,
-E0,2026-12-06,Tottenham,Omar Marmoush,FWD,1,0,0,0.0,0.0,,,0,0.0,4,0,0.0,0.0,a,
+E0,2026-12-06,Tottenham,Omar Marmoush,FWD,1,0,0,0.0,0.0,,,0,0.0,4,0,0.0,0.0,n,Ineligible to face parent club - Expected back 6 Jan
 E0,2026-12-05,Man City,Rodrigo 'Rodri' Hernandez Cascante,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Barcelona permanently
 E0,2026-12-06,Tottenham,Sávio Moreira de Oliveira,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Hamstring injury - Unknown return date
 E0,2026-12-05,Man City,Tijjani Reijnders,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Al Qadsiah permanently
@@ -9404,7 +9404,7 @@ E0,2026-12-13,Coventry,Carl Rushworth,GK,90,0,0,0.0,0.0,,,2,3.3,-8,0,0.0,0.0,a,
 E0,2026-12-13,Brighton,Jason Steele,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-14,Tottenham,Jan Paul van Hecke,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-13,Brighton,Ferdi Kadıoğlu,DEF,79,0,0,0.0,0.13,,,0,0.39,13,6,2.0,26.8,a,
-E0,2026-12-13,Brighton,Olivier Boscagli,DEF,80,0,0,0.03,0.19,,,0,0.39,9,6,3.0,22.9,a,
+E0,2026-12-13,Brighton,Olivier Boscagli,DEF,80,0,0,0.03,0.19,,,0,0.39,9,6,3.0,22.9,d,Unspecified injury - 75% chance of playing
 E0,2026-12-13,Brighton,Maxim De Cuyper,DEF,90,0,0,0.23,0.13,,,0,0.73,11,4,42.0,26.5,a,
 E0,2026-12-13,Brighton,Lewis Dunk,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Hip injury - Unknown return date
 E0,2026-12-13,Brighton,Diego Coppola,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
@@ -9528,7 +9528,7 @@ E0,2026-12-13,Everton,Nathan Patterson,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,H
 E0,2026-12-13,Everton,Adam Aznou,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Malaga on loan for the rest of the season
 E0,2026-12-13,Everton,Kiernan Dewsbury-Hall,MID,90,0,0,0.02,0.05,,,0,2.05,11,3,11.0,25.0,a,
 E0,2026-12-12,Man City,Iliman Ndiaye,MID,45,1,0,1.06,0.02,,,0,0.39,29,0,52.0,8.2,a,
-E0,2026-12-13,Everton,Jack Grealish,MID,62,0,0,0.0,0.01,,,0,1.94,7,4,0.0,3.1,n,Ineligible to face parent club - Expected back 1 Jan
+E0,2026-12-13,Everton,Jack Grealish,MID,62,0,0,0.0,0.01,,,0,1.94,7,4,0.0,3.1,a,
 E0,2026-12-13,Everton,James Garner,MID,90,0,0,0.0,0.09,,,0,2.05,16,12,2.0,29.8,a,
 E0,2026-12-14,Hull,Tim Iroegbunam,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Hamstring injury - Unknown return date
 E0,2026-12-13,Crystal Palace,Dwight McNeil,MID,4,0,0,0.0,0.0,,,0,0.62,3,0,0.0,0.0,a,
@@ -9691,7 +9691,7 @@ E0,2026-12-12,Man City,Antoine Semenyo,MID,45,0,0,0.23,0.01,,,0,1.12,2,1,9.0,2.1
 E0,2026-12-12,Man City,Phil Foden,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-12,Man City,Rayan Cherki,MID,8,0,0,0.0,0.01,,,0,0.0,4,0,0.0,11.8,a,
 E0,2026-12-12,Man City,Jérémy Doku,MID,90,0,1,0.0,0.3,,,0,1.51,30,6,16.0,36.8,a,
-E0,2026-12-14,Tottenham,Omar Marmoush,FWD,10,0,0,0.0,0.01,,,0,0.08,3,1,0.0,1.2,a,
+E0,2026-12-14,Tottenham,Omar Marmoush,FWD,10,0,0,0.0,0.01,,,0,0.08,3,1,0.0,1.2,n,Ineligible to face parent club - Expected back 6 Jan
 E0,2026-12-12,Man City,Rodrigo 'Rodri' Hernandez Cascante,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Barcelona permanently
 E0,2026-12-14,Tottenham,Sávio Moreira de Oliveira,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Hamstring injury - Unknown return date
 E0,2026-12-12,Man City,Tijjani Reijnders,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Al Qadsiah permanently
@@ -10087,7 +10087,7 @@ E0,2026-12-19,Coventry,Carl Rushworth,GK,90,0,0,0.0,0.0,,,6,1.84,23,0,0.0,0.0,a,
 E0,2026-12-20,Brighton,Jason Steele,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-19,Tottenham,Jan Paul van Hecke,DEF,90,0,0,0.16,0.08,,,0,1.65,16,12,54.0,11.5,a,
 E0,2026-12-20,Brighton,Ferdi Kadıoğlu,DEF,86,0,0,0.0,0.38,,,0,1.02,31,2,2.0,61.3,a,
-E0,2026-12-20,Brighton,Olivier Boscagli,DEF,90,0,1,0.01,0.1,,,0,1.11,39,7,7.0,23.8,a,
+E0,2026-12-20,Brighton,Olivier Boscagli,DEF,90,0,1,0.01,0.1,,,0,1.11,39,7,7.0,23.8,d,Unspecified injury - 75% chance of playing
 E0,2026-12-20,Brighton,Maxim De Cuyper,DEF,86,0,2,0.55,0.28,,,0,1.02,51,3,19.0,63.3,a,
 E0,2026-12-20,Brighton,Lewis Dunk,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Hip injury - Unknown return date
 E0,2026-12-20,Brighton,Diego Coppola,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
@@ -10211,7 +10211,7 @@ E0,2026-12-20,Everton,Nathan Patterson,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,H
 E0,2026-12-20,Everton,Adam Aznou,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Malaga on loan for the rest of the season
 E0,2026-12-20,Everton,Kiernan Dewsbury-Hall,MID,90,0,0,0.09,0.02,,,0,2.67,15,11,4.0,5.3,a,
 E0,2026-12-19,Man City,Iliman Ndiaye,MID,77,0,0,0.28,0.11,,,0,0.07,15,4,49.0,29.3,a,
-E0,2026-12-20,Everton,Jack Grealish,MID,45,0,0,0.0,0.05,,,0,0.74,14,1,2.0,23.7,n,Ineligible to face parent club - Expected back 1 Jan
+E0,2026-12-20,Everton,Jack Grealish,MID,45,0,0,0.0,0.05,,,0,0.74,14,1,2.0,23.7,a,
 E0,2026-12-20,Everton,James Garner,MID,90,0,1,0.13,0.23,,,0,2.67,28,13,3.0,18.1,a,
 E0,2026-12-19,Hull,Tim Iroegbunam,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Hamstring injury - Unknown return date
 E0,2026-12-20,Crystal Palace,Dwight McNeil,MID,45,0,0,0.0,0.0,,,0,1.05,3,5,0.0,0.8,a,
@@ -10374,7 +10374,7 @@ E0,2026-12-19,Man City,Antoine Semenyo,MID,12,0,0,0.09,0.0,,,0,0.35,2,1,9.0,1.5,
 E0,2026-12-19,Man City,Phil Foden,MID,6,0,0,0.0,0.0,,,0,0.25,4,1,0.0,1.3,a,
 E0,2026-12-19,Man City,Rayan Cherki,MID,83,0,0,0.17,0.14,,,0,0.17,21,4,17.0,59.1,a,
 E0,2026-12-19,Man City,Jérémy Doku,MID,90,0,0,0.05,0.37,,,0,0.42,29,11,38.0,108.0,a,
-E0,2026-12-19,Tottenham,Omar Marmoush,FWD,19,0,0,0.11,0.01,,,0,0.29,4,1,7.0,10.5,a,
+E0,2026-12-19,Tottenham,Omar Marmoush,FWD,19,0,0,0.11,0.01,,,0,0.29,4,1,7.0,10.5,n,Ineligible to face parent club - Expected back 6 Jan
 E0,2026-12-19,Man City,Rodrigo 'Rodri' Hernandez Cascante,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Barcelona permanently
 E0,2026-12-19,Tottenham,Sávio Moreira de Oliveira,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Hamstring injury - Unknown return date
 E0,2026-12-19,Man City,Tijjani Reijnders,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Al Qadsiah permanently
@@ -10773,7 +10773,7 @@ E0,2026-12-27,Coventry,Carl Rushworth,GK,90,0,0,0.0,0.0,,,1,1.99,-1,0,0.0,0.0,a,
 E0,2026-12-26,Brighton,Jason Steele,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-26,Tottenham,Jan Paul van Hecke,DEF,90,0,0,0.0,0.01,,,0,0.96,33,14,2.0,11.0,a,
 E0,2026-12-26,Brighton,Ferdi Kadıoğlu,DEF,90,0,0,0.03,0.13,,,0,0.31,31,5,4.0,12.4,a,
-E0,2026-12-26,Brighton,Olivier Boscagli,DEF,62,0,1,0.31,0.06,,,0,0.06,29,4,36.0,15.3,a,
+E0,2026-12-26,Brighton,Olivier Boscagli,DEF,62,0,1,0.31,0.06,,,0,0.06,29,4,36.0,15.3,d,Unspecified injury - 75% chance of playing
 E0,2026-12-26,Brighton,Maxim De Cuyper,DEF,80,0,1,0.0,0.62,,,0,0.06,36,0,4.0,68.0,a,
 E0,2026-12-26,Brighton,Lewis Dunk,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Hip injury - Unknown return date
 E0,2026-12-26,Brighton,Diego Coppola,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
@@ -10897,7 +10897,7 @@ E0,2026-12-26,Everton,Nathan Patterson,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,H
 E0,2026-12-26,Everton,Adam Aznou,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Malaga on loan for the rest of the season
 E0,2026-12-26,Everton,Kiernan Dewsbury-Hall,MID,90,0,0,0.04,0.89,,,0,1.04,22,5,7.0,64.2,a,
 E0,2026-12-26,Man City,Iliman Ndiaye,MID,27,0,0,0.0,0.06,,,0,0.14,9,5,8.0,22.4,a,
-E0,2026-12-26,Everton,Jack Grealish,MID,90,0,0,0.13,0.07,,,0,1.04,12,10,14.0,16.5,n,Ineligible to face parent club - Expected back 1 Jan
+E0,2026-12-26,Everton,Jack Grealish,MID,90,0,0,0.13,0.07,,,0,1.04,12,10,14.0,16.5,a,
 E0,2026-12-26,Everton,James Garner,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-26,Hull,Tim Iroegbunam,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Hamstring injury - Unknown return date
 E0,2026-12-27,Crystal Palace,Dwight McNeil,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
@@ -11060,7 +11060,7 @@ E0,2026-12-26,Man City,Antoine Semenyo,MID,62,0,0,0.28,0.02,,,0,0.83,8,3,30.0,13
 E0,2026-12-26,Man City,Phil Foden,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-26,Man City,Rayan Cherki,MID,9,0,0,0.31,0.03,,,0,0.0,4,4,35.0,3.9,a,
 E0,2026-12-26,Man City,Jérémy Doku,MID,80,1,0,0.04,0.11,,,0,0.97,37,8,21.0,2.2,a,
-E0,2026-12-26,Tottenham,Omar Marmoush,FWD,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
+E0,2026-12-26,Tottenham,Omar Marmoush,FWD,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,n,Ineligible to face parent club - Expected back 6 Jan
 E0,2026-12-26,Man City,Rodrigo 'Rodri' Hernandez Cascante,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Barcelona permanently
 E0,2026-12-26,Tottenham,Sávio Moreira de Oliveira,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Hamstring injury - Unknown return date
 E0,2026-12-26,Man City,Tijjani Reijnders,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Al Qadsiah permanently
