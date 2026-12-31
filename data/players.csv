@@ -95,7 +95,7 @@ E0,2026-08-23,Bournemouth,Marcus Tavernier,MID,90,1,0,0.4,0.08,,,0,2.25,32,8,18.
 E0,2026-08-23,Bournemouth,Alex Scott,MID,90,0,0,0.0,0.01,,,0,2.25,17,11,0.0,4.8,a,
 E0,2026-08-23,Bournemouth,Justin Kluivert,MID,74,0,0,0.11,0.0,,,0,1.94,15,9,17.0,14.3,a,
 E0,2026-08-23,Bournemouth,Lewis Cook,MID,75,0,0,0.0,0.0,,,0,1.94,8,7,0.0,2.1,a,
-E0,2026-08-23,Bournemouth,Ben Gannon-Doak,MID,1,0,0,0.0,0.0,,,0,0.19,3,1,2.0,0.1,a,
+E0,2026-08-23,Bournemouth,Ben Gannon-Doak,MID,1,0,0,0.0,0.0,,,0,0.19,3,1,2.0,0.1,i,Concussion - Expected back 5 Jan
 E0,2026-08-23,Bournemouth,Tyler Adams,MID,15,0,0,0.0,0.0,,,0,0.31,4,3,0.0,0.6,a,
 E0,2026-08-23,Bournemouth,David Brooks,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-08-23,Bournemouth,Ryan Christie,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,s,Suspended until 5 Jan
@@ -303,7 +303,7 @@ E0,2026-08-22,Hull,Thimothée Lo-Tutala,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,H
 E0,2026-08-22,Hull,John Egan,DEF,90,0,0,0.0,0.0,,,0,1.83,27,21,2.0,0.1,a,
 E0,2026-08-22,Hull,Charlie Hughes,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-08-22,Hull,Semi Ajayi,DEF,63,1,0,0.52,0.0,,,0,0.86,39,7,35.0,0.2,a,
-E0,2026-08-22,Hull,Lewie Coyle,DEF,69,0,0,0.0,0.01,,,0,1.16,23,2,0.0,11.3,i,Concussion - Expected back 2 Jan
+E0,2026-08-22,Hull,Lewie Coyle,DEF,69,0,0,0.0,0.01,,,0,1.16,23,2,0.0,11.3,d,Concussion - 75% chance of playing
 E0,2026-08-22,Hull,Cody Drameh,DEF,20,0,0,0.05,0.0,,,0,0.67,4,3,1.0,0.0,u,Has joined Genoa permanently
 E0,2026-08-22,Hull,Ryan Giles,DEF,84,0,0,0.02,0.07,,,0,1.76,24,6,4.0,18.8,a,
 E0,2026-08-22,Hull,Matty Jacob,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Newport County on loan until January
@@ -494,7 +494,7 @@ E0,2026-08-22,Nott'm Forest,Matz Sels,GK,90,0,0,0.0,0.0,,,2,0.47,11,0,0.0,0.0,a,
 E0,2026-08-22,Nott'm Forest,John Victor Maciel Furtado,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-08-22,Nott'm Forest,Neco Williams,DEF,90,0,0,0.0,0.02,,,0,0.47,13,6,6.0,5.8,a,
 E0,2026-08-22,Nott'm Forest,Felipe Rodrigues da Silva,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined West Ham on loan for the rest of the season
-E0,2026-08-22,Nott'm Forest,Nikola Milenković,DEF,90,0,0,0.11,0.02,,,0,0.47,4,7,14.0,0.6,a,
+E0,2026-08-22,Nott'm Forest,Nikola Milenković,DEF,90,0,0,0.11,0.02,,,0,0.47,4,7,14.0,0.6,d,Ankle injury - 75% chance of playing
 E0,2026-08-22,Nott'm Forest,Murillo Costa dos Santos,DEF,90,0,0,0.0,0.28,,,0,0.47,15,14,0.0,25.9,a,
 E0,2026-08-22,Nott'm Forest,Ola Aina,DEF,73,0,0,0.04,0.17,,,0,0.34,24,2,11.0,35.6,a,
 E0,2026-08-22,Nott'm Forest,Jair Paula da Cunha Filho,DEF,90,0,0,0.0,0.0,,,0,0.47,5,8,0.0,1.3,a,
@@ -705,7 +705,7 @@ E0,2026-08-29,Bournemouth,Marcus Tavernier,MID,90,0,0,0.09,0.21,,,0,1.84,20,11,1
 E0,2026-08-29,Bournemouth,Alex Scott,MID,86,1,0,0.26,0.27,,,0,1.71,39,15,21.0,32.1,a,
 E0,2026-08-29,Bournemouth,Justin Kluivert,MID,80,0,0,0.61,0.05,,,0,1.67,12,5,57.0,26.9,a,
 E0,2026-08-29,Bournemouth,Lewis Cook,MID,68,0,0,0.0,0.01,,,0,1.67,13,2,0.0,12.8,a,
-E0,2026-08-29,Bournemouth,Ben Gannon-Doak,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
+E0,2026-08-29,Bournemouth,Ben Gannon-Doak,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Concussion - Expected back 5 Jan
 E0,2026-08-29,Bournemouth,Tyler Adams,MID,21,0,0,0.0,0.0,,,0,0.16,4,3,0.0,1.3,a,
 E0,2026-08-29,Bournemouth,David Brooks,MID,9,0,0,0.0,0.01,,,0,0.16,3,0,0.0,1.6,a,
 E0,2026-08-29,Bournemouth,Ryan Christie,MID,3,0,0,0.0,0.0,,,0,0.13,5,2,0.0,0.3,s,Suspended until 5 Jan
@@ -913,7 +913,7 @@ E0,2026-08-29,Hull,Thimothée Lo-Tutala,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,H
 E0,2026-08-29,Hull,John Egan,DEF,90,0,0,0.0,0.0,,,0,1.29,25,13,0.0,0.4,a,
 E0,2026-08-29,Hull,Charlie Hughes,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-08-29,Hull,Semi Ajayi,DEF,90,0,0,0.0,0.0,,,0,1.29,24,7,0.0,0.8,a,
-E0,2026-08-29,Hull,Lewie Coyle,DEF,45,0,0,0.0,0.0,,,0,1.09,2,4,0.0,0.3,i,Concussion - Expected back 2 Jan
+E0,2026-08-29,Hull,Lewie Coyle,DEF,45,0,0,0.0,0.0,,,0,1.09,2,4,0.0,0.3,d,Concussion - 75% chance of playing
 E0,2026-08-29,Hull,Cody Drameh,DEF,45,0,0,0.0,0.0,,,0,0.2,4,3,0.0,0.4,u,Has joined Genoa permanently
 E0,2026-08-29,Hull,Ryan Giles,DEF,90,0,0,0.0,0.07,,,0,1.29,21,2,2.0,15.0,a,
 E0,2026-08-29,Hull,Matty Jacob,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Newport County on loan until January
@@ -1104,7 +1104,7 @@ E0,2026-08-29,Nott'm Forest,Matz Sels,GK,90,0,0,0.0,0.01,,,2,1.75,6,0,0.0,0.0,a,
 E0,2026-08-29,Nott'm Forest,John Victor Maciel Furtado,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-08-29,Nott'm Forest,Neco Williams,DEF,90,0,1,0.12,0.15,,,0,1.75,16,12,6.0,25.3,a,
 E0,2026-08-29,Nott'm Forest,Felipe Rodrigues da Silva,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined West Ham on loan for the rest of the season
-E0,2026-08-29,Nott'm Forest,Nikola Milenković,DEF,90,0,0,0.0,0.0,,,0,1.75,3,13,0.0,0.0,a,
+E0,2026-08-29,Nott'm Forest,Nikola Milenković,DEF,90,0,0,0.0,0.0,,,0,1.75,3,13,0.0,0.0,d,Ankle injury - 75% chance of playing
 E0,2026-08-29,Nott'm Forest,Murillo Costa dos Santos,DEF,90,0,0,0.18,0.0,,,0,1.75,2,6,8.0,0.3,a,
 E0,2026-08-29,Nott'm Forest,Ola Aina,DEF,85,0,0,0.0,0.35,,,0,1.75,2,5,4.0,15.5,a,
 E0,2026-08-29,Nott'm Forest,Jair Paula da Cunha Filho,DEF,90,0,0,0.0,0.0,,,0,1.75,6,8,0.0,0.4,a,
@@ -1331,7 +1331,7 @@ E0,2026-09-05,Bournemouth,Marcus Tavernier,MID,88,1,0,1.01,0.05,,,0,0.66,43,9,77
 E0,2026-09-05,Bournemouth,Alex Scott,MID,90,0,2,0.07,0.02,,,0,0.71,37,11,12.0,22.9,a,
 E0,2026-09-05,Bournemouth,Justin Kluivert,MID,75,0,0,0.06,0.01,,,0,0.48,6,4,3.0,2.0,a,
 E0,2026-09-05,Bournemouth,Lewis Cook,MID,14,0,0,0.0,0.0,,,0,0.23,2,1,0.0,0.3,a,
-E0,2026-09-05,Bournemouth,Ben Gannon-Doak,MID,1,0,0,0.02,0.0,,,0,0.05,3,2,5.0,0.5,a,
+E0,2026-09-05,Bournemouth,Ben Gannon-Doak,MID,1,0,0,0.02,0.0,,,0,0.05,3,2,5.0,0.5,i,Concussion - Expected back 5 Jan
 E0,2026-09-05,Bournemouth,Tyler Adams,MID,75,0,0,0.0,0.01,,,0,0.48,15,12,0.0,11.5,a,
 E0,2026-09-05,Bournemouth,David Brooks,MID,14,0,0,0.0,0.0,,,0,0.23,2,0,0.0,0.0,a,
 E0,2026-09-05,Bournemouth,Ryan Christie,MID,1,0,0,0.0,0.0,,,0,0.0,3,0,0.0,0.0,s,Suspended until 5 Jan
@@ -1539,7 +1539,7 @@ E0,2026-09-05,Hull,Thimothée Lo-Tutala,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,H
 E0,2026-09-05,Hull,John Egan,DEF,90,0,0,0.0,0.0,,,0,1.93,18,7,0.0,0.1,a,
 E0,2026-09-05,Hull,Charlie Hughes,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-09-05,Hull,Semi Ajayi,DEF,90,0,0,0.0,0.0,,,0,1.93,17,6,0.0,0.7,a,
-E0,2026-09-05,Hull,Lewie Coyle,DEF,63,0,0,0.0,0.01,,,0,1.81,19,0,0.0,4.6,i,Concussion - Expected back 2 Jan
+E0,2026-09-05,Hull,Lewie Coyle,DEF,63,0,0,0.0,0.01,,,0,1.81,19,0,0.0,4.6,d,Concussion - 75% chance of playing
 E0,2026-09-05,Hull,Cody Drameh,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Genoa permanently
 E0,2026-09-05,Hull,Ryan Giles,DEF,90,0,0,0.0,0.04,,,0,1.93,30,4,0.0,26.4,a,
 E0,2026-09-05,Hull,Matty Jacob,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Newport County on loan until January
@@ -1730,7 +1730,7 @@ E0,2026-09-05,Nott'm Forest,Matz Sels,GK,90,0,0,0.0,0.0,,,0,1.06,21,0,0.0,0.0,a,
 E0,2026-09-05,Nott'm Forest,John Victor Maciel Furtado,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-09-05,Nott'm Forest,Neco Williams,DEF,90,0,0,0.0,0.07,,,0,1.06,28,6,4.0,10.9,a,
 E0,2026-09-05,Nott'm Forest,Felipe Rodrigues da Silva,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined West Ham on loan for the rest of the season
-E0,2026-09-05,Nott'm Forest,Nikola Milenković,DEF,90,0,0,0.0,0.01,,,0,1.06,27,11,2.0,0.8,a,
+E0,2026-09-05,Nott'm Forest,Nikola Milenković,DEF,90,0,0,0.0,0.01,,,0,1.06,27,11,2.0,0.8,d,Ankle injury - 75% chance of playing
 E0,2026-09-05,Nott'm Forest,Murillo Costa dos Santos,DEF,89,0,0,0.17,0.0,,,0,1.06,25,10,10.0,1.2,a,
 E0,2026-09-05,Nott'm Forest,Ola Aina,DEF,58,0,0,0.0,0.0,,,0,0.81,8,7,0.0,0.5,a,
 E0,2026-09-05,Nott'm Forest,Jair Paula da Cunha Filho,DEF,90,0,0,0.03,0.01,,,0,1.06,24,12,1.0,0.7,a,
@@ -1902,8 +1902,8 @@ E0,2026-09-05,Brighton,José María Andrés Baixauli,MID,0,0,0,0.0,0.0,,,0,0.0,0
 E0,2026-09-04,Ipswich,Zian Flemming,FWD,24,0,0,0.02,0.01,,,0,0.06,4,0,7.0,0.5,a,
 E0,2026-09-05,Leeds,Melvin Bard,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-09-05,Hull,Sorba Thomas,MID,27,0,0,0.0,0.04,,,0,0.12,5,1,0.0,10.8,a,
-E0,2026-09-05,Crystal Palace,Ben Chilwell,DEF,16,1,0,0.15,0.0,,,0,0.57,20,0,17.0,0.7,d,Calf injury - 50% chance of playing
-E0,2026-09-05,Crystal Palace,Quinten Timber,MID,73,0,0,0.02,0.0,,,0,2.57,8,6,1.0,0.2,i,Ankle injury - Expected back 2 Jan
+E0,2026-09-05,Crystal Palace,Ben Chilwell,DEF,16,1,0,0.15,0.0,,,0,0.57,20,0,17.0,0.7,i,Calf injury - Expected back 24 Jan
+E0,2026-09-05,Crystal Palace,Quinten Timber,MID,73,0,0,0.02,0.0,,,0,2.57,8,6,1.0,0.2,d,Ankle injury - 50% chance of playing
 E0,2026-09-05,Hull,Christos Mouzakitis,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-09-05,Sunderland,Malick Fofana,MID,16,0,0,0.0,0.0,,,0,0.39,3,0,0.0,0.5,a,
 E0,2026-09-05,Crystal Palace,Darío Osorio,MID,1,0,0,0.0,0.0,,,0,0.13,2,1,0.0,0.3,a,
@@ -1985,7 +1985,7 @@ E0,2026-09-12,Bournemouth,Marcus Tavernier,MID,82,1,0,0.2,0.47,,,0,0.39,44,8,37.
 E0,2026-09-12,Bournemouth,Alex Scott,MID,90,0,0,0.19,0.05,,,0,0.5,19,15,10.0,46.1,a,
 E0,2026-09-12,Bournemouth,Justin Kluivert,MID,65,1,0,0.21,0.02,,,0,0.39,31,4,43.0,3.3,a,
 E0,2026-09-12,Bournemouth,Lewis Cook,MID,8,0,0,0.0,0.0,,,0,0.11,-1,2,0.0,0.3,a,
-E0,2026-09-12,Bournemouth,Ben Gannon-Doak,MID,8,0,0,0.1,0.03,,,0,0.11,6,4,7.0,1.5,a,
+E0,2026-09-12,Bournemouth,Ben Gannon-Doak,MID,8,0,0,0.1,0.03,,,0,0.11,6,4,7.0,1.5,i,Concussion - Expected back 5 Jan
 E0,2026-09-12,Bournemouth,Tyler Adams,MID,81,0,0,0.03,0.02,,,0,0.39,16,10,7.0,5.9,a,
 E0,2026-09-12,Bournemouth,David Brooks,MID,7,0,0,0.0,0.0,,,0,0.11,-1,3,2.0,0.3,a,
 E0,2026-09-12,Bournemouth,Ryan Christie,MID,24,0,0,0.0,0.12,,,0,0.11,7,7,4.0,14.4,s,Suspended until 5 Jan
@@ -2193,7 +2193,7 @@ E0,2026-09-12,Hull,Thimothée Lo-Tutala,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,H
 E0,2026-09-12,Hull,John Egan,DEF,90,0,0,0.04,0.0,,,0,0.91,-1,14,6.0,0.5,a,
 E0,2026-09-12,Hull,Charlie Hughes,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-09-12,Hull,Semi Ajayi,DEF,90,0,0,0.13,0.0,,,0,0.91,-6,3,6.0,1.3,a,
-E0,2026-09-12,Hull,Lewie Coyle,DEF,81,0,0,0.13,0.01,,,0,0.72,2,3,5.0,10.9,i,Concussion - Expected back 2 Jan
+E0,2026-09-12,Hull,Lewie Coyle,DEF,81,0,0,0.13,0.01,,,0,0.72,2,3,5.0,10.9,d,Concussion - 75% chance of playing
 E0,2026-09-12,Hull,Cody Drameh,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Genoa permanently
 E0,2026-09-12,Hull,Ryan Giles,DEF,90,0,1,0.0,0.17,,,0,0.91,20,7,0.0,33.5,a,
 E0,2026-09-12,Hull,Matty Jacob,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Newport County on loan until January
@@ -2384,7 +2384,7 @@ E0,2026-09-12,Nott'm Forest,Matz Sels,GK,90,0,0,0.0,0.0,,,5,0.82,19,0,0.0,0.0,a,
 E0,2026-09-12,Nott'm Forest,John Victor Maciel Furtado,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-09-12,Nott'm Forest,Neco Williams,DEF,90,0,0,0.2,0.16,,,0,0.82,9,3,10.0,19.9,a,
 E0,2026-09-12,Nott'm Forest,Felipe Rodrigues da Silva,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined West Ham on loan for the rest of the season
-E0,2026-09-12,Nott'm Forest,Nikola Milenković,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
+E0,2026-09-12,Nott'm Forest,Nikola Milenković,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Ankle injury - 75% chance of playing
 E0,2026-09-12,Nott'm Forest,Murillo Costa dos Santos,DEF,90,0,1,0.0,0.01,,,0,0.82,18,12,0.0,10.9,a,
 E0,2026-09-12,Nott'm Forest,Ola Aina,DEF,90,0,0,0.0,0.01,,,0,0.82,11,8,0.0,1.7,a,
 E0,2026-09-12,Nott'm Forest,Jair Paula da Cunha Filho,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
@@ -2556,8 +2556,8 @@ E0,2026-09-13,Brighton,José María Andrés Baixauli,MID,25,0,1,0.24,0.01,,,0,0.
 E0,2026-09-12,Ipswich,Zian Flemming,FWD,27,1,0,0.52,0.0,,,0,0.41,32,2,44.0,1.3,a,
 E0,2026-09-14,Leeds,Melvin Bard,DEF,18,0,0,0.0,0.0,,,0,0.3,1,2,0.0,10.3,a,
 E0,2026-09-12,Hull,Sorba Thomas,MID,30,0,0,0.02,0.03,,,0,0.64,6,4,4.0,14.8,a,
-E0,2026-09-12,Crystal Palace,Ben Chilwell,DEF,13,0,0,0.12,0.01,,,0,0.55,1,1,4.0,3.5,d,Calf injury - 50% chance of playing
-E0,2026-09-12,Crystal Palace,Quinten Timber,MID,90,0,0,0.1,0.03,,,0,1.68,24,16,27.0,4.9,i,Ankle injury - Expected back 2 Jan
+E0,2026-09-12,Crystal Palace,Ben Chilwell,DEF,13,0,0,0.12,0.01,,,0,0.55,1,1,4.0,3.5,i,Calf injury - Expected back 24 Jan
+E0,2026-09-12,Crystal Palace,Quinten Timber,MID,90,0,0,0.1,0.03,,,0,1.68,24,16,27.0,4.9,d,Ankle injury - 50% chance of playing
 E0,2026-09-12,Hull,Christos Mouzakitis,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-09-12,Sunderland,Malick Fofana,MID,14,0,0,0.0,0.0,,,0,0.79,2,0,6.0,0.8,a,
 E0,2026-09-12,Crystal Palace,Darío Osorio,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
@@ -2644,7 +2644,7 @@ E0,2026-09-20,Bournemouth,Marcus Tavernier,MID,74,0,0,0.0,0.11,,,0,1.4,14,6,4.0,
 E0,2026-09-20,Bournemouth,Alex Scott,MID,90,0,0,0.12,0.07,,,0,1.65,17,8,13.0,40.5,a,
 E0,2026-09-20,Bournemouth,Justin Kluivert,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-09-20,Bournemouth,Lewis Cook,MID,15,0,0,0.0,0.0,,,0,0.25,3,2,0.0,0.3,a,
-E0,2026-09-20,Bournemouth,Ben Gannon-Doak,MID,2,0,0,0.0,0.02,,,0,0.25,3,0,2.0,0.8,a,
+E0,2026-09-20,Bournemouth,Ben Gannon-Doak,MID,2,0,0,0.0,0.02,,,0,0.25,3,0,2.0,0.8,i,Concussion - Expected back 5 Jan
 E0,2026-09-20,Bournemouth,Tyler Adams,MID,87,0,0,0.0,0.04,,,0,1.4,13,13,0.0,12.9,a,
 E0,2026-09-20,Bournemouth,David Brooks,MID,15,0,0,0.0,0.06,,,0,0.25,4,2,0.0,21.7,a,
 E0,2026-09-20,Bournemouth,Ryan Christie,MID,74,0,0,0.5,0.01,,,0,1.4,0,5,27.0,2.4,s,Suspended until 5 Jan
@@ -2852,7 +2852,7 @@ E0,2026-09-19,Hull,Thimothée Lo-Tutala,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,H
 E0,2026-09-19,Hull,John Egan,DEF,77,0,0,0.01,0.0,,,0,1.31,2,4,13.0,0.2,a,
 E0,2026-09-19,Hull,Charlie Hughes,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-09-19,Hull,Semi Ajayi,DEF,90,0,0,0.01,0.01,,,0,1.44,5,4,10.0,1.2,a,
-E0,2026-09-19,Hull,Lewie Coyle,DEF,90,0,0,0.0,0.04,,,0,1.44,3,2,6.0,2.8,i,Concussion - Expected back 2 Jan
+E0,2026-09-19,Hull,Lewie Coyle,DEF,90,0,0,0.0,0.04,,,0,1.44,3,2,6.0,2.8,d,Concussion - 75% chance of playing
 E0,2026-09-19,Hull,Cody Drameh,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Genoa permanently
 E0,2026-09-19,Hull,Ryan Giles,DEF,90,0,0,0.0,0.08,,,0,1.44,-1,5,0.0,38.8,a,
 E0,2026-09-19,Hull,Matty Jacob,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Newport County on loan until January
@@ -3043,7 +3043,7 @@ E0,2026-09-19,Nott'm Forest,Matz Sels,GK,90,0,0,0.0,0.0,,,2,0.67,10,0,0.0,0.0,a,
 E0,2026-09-19,Nott'm Forest,John Victor Maciel Furtado,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-09-19,Nott'm Forest,Neco Williams,DEF,90,0,0,0.09,0.21,,,0,0.67,19,2,16.0,61.8,a,
 E0,2026-09-19,Nott'm Forest,Felipe Rodrigues da Silva,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined West Ham on loan for the rest of the season
-E0,2026-09-19,Nott'm Forest,Nikola Milenković,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
+E0,2026-09-19,Nott'm Forest,Nikola Milenković,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Ankle injury - 75% chance of playing
 E0,2026-09-19,Nott'm Forest,Murillo Costa dos Santos,DEF,90,0,0,0.07,0.08,,,0,0.67,16,11,9.0,24.3,a,
 E0,2026-09-19,Nott'm Forest,Ola Aina,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-09-19,Nott'm Forest,Jair Paula da Cunha Filho,DEF,90,0,0,0.02,0.01,,,0,0.67,5,8,1.0,11.8,a,
@@ -3215,8 +3215,8 @@ E0,2026-09-19,Brighton,José María Andrés Baixauli,MID,84,1,0,0.28,0.11,,,0,1.
 E0,2026-09-19,Ipswich,Zian Flemming,FWD,9,0,0,0.1,0.0,,,0,0.16,-2,3,4.0,10.3,a,
 E0,2026-09-20,Leeds,Melvin Bard,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-09-19,Hull,Sorba Thomas,MID,62,0,0,0.19,0.04,,,0,1.28,2,3,8.0,15.3,a,
-E0,2026-09-20,Crystal Palace,Ben Chilwell,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Calf injury - 50% chance of playing
-E0,2026-09-20,Crystal Palace,Quinten Timber,MID,90,0,0,0.12,0.03,,,0,1.31,13,5,6.0,24.0,i,Ankle injury - Expected back 2 Jan
+E0,2026-09-20,Crystal Palace,Ben Chilwell,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Calf injury - Expected back 24 Jan
+E0,2026-09-20,Crystal Palace,Quinten Timber,MID,90,0,0,0.12,0.03,,,0,1.31,13,5,6.0,24.0,d,Ankle injury - 50% chance of playing
 E0,2026-09-19,Hull,Christos Mouzakitis,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-09-20,Sunderland,Malick Fofana,MID,30,0,0,0.39,0.01,,,0,2.07,6,3,38.0,0.8,a,
 E0,2026-09-20,Crystal Palace,Darío Osorio,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
@@ -3311,7 +3311,7 @@ E0,2026-10-10,Bournemouth,Marcus Tavernier,MID,72,0,0,0.0,0.04,,,0,1.1,5,5,4.0,1
 E0,2026-10-10,Bournemouth,Alex Scott,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-10-10,Bournemouth,Justin Kluivert,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-10-10,Bournemouth,Lewis Cook,MID,17,0,0,0.0,0.0,,,0,0.0,3,4,0.0,1.7,a,
-E0,2026-10-10,Bournemouth,Ben Gannon-Doak,MID,45,0,0,0.0,0.05,,,0,0.66,10,5,2.0,30.3,a,
+E0,2026-10-10,Bournemouth,Ben Gannon-Doak,MID,45,0,0,0.0,0.05,,,0,0.66,10,5,2.0,30.3,i,Concussion - Expected back 5 Jan
 E0,2026-10-10,Bournemouth,Tyler Adams,MID,90,0,0,0.0,0.02,,,0,1.1,6,6,0.0,5.8,a,
 E0,2026-10-10,Bournemouth,David Brooks,MID,45,0,0,0.0,0.01,,,0,0.43,5,3,2.0,4.6,a,
 E0,2026-10-10,Bournemouth,Ryan Christie,MID,72,0,0,0.03,0.4,,,0,1.1,21,13,13.0,14.7,s,Suspended until 5 Jan
@@ -3519,7 +3519,7 @@ E0,2026-10-11,Hull,Thimothée Lo-Tutala,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,H
 E0,2026-10-11,Hull,John Egan,DEF,90,0,0,0.04,0.16,,,0,1.68,0,6,6.0,13.6,a,
 E0,2026-10-11,Hull,Charlie Hughes,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-10-11,Hull,Semi Ajayi,DEF,90,0,0,0.0,0.02,,,0,1.68,4,7,0.0,0.6,a,
-E0,2026-10-11,Hull,Lewie Coyle,DEF,90,0,0,0.0,0.0,,,0,1.68,2,2,2.0,1.8,i,Concussion - Expected back 2 Jan
+E0,2026-10-11,Hull,Lewie Coyle,DEF,90,0,0,0.0,0.0,,,0,1.68,2,2,2.0,1.8,d,Concussion - 75% chance of playing
 E0,2026-10-11,Hull,Cody Drameh,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Genoa permanently
 E0,2026-10-11,Hull,Ryan Giles,DEF,63,0,0,0.0,0.0,,,0,1.39,3,0,0.0,11.4,a,
 E0,2026-10-11,Hull,Matty Jacob,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Newport County on loan until January
@@ -3710,7 +3710,7 @@ E0,2026-10-11,Nott'm Forest,Matz Sels,GK,90,0,0,0.0,0.0,,,4,2.41,13,0,0.0,10.0,a
 E0,2026-10-11,Nott'm Forest,John Victor Maciel Furtado,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-10-11,Nott'm Forest,Neco Williams,DEF,90,0,0,0.17,0.29,,,0,2.41,4,2,5.0,29.5,a,
 E0,2026-10-11,Nott'm Forest,Felipe Rodrigues da Silva,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined West Ham on loan for the rest of the season
-E0,2026-10-11,Nott'm Forest,Nikola Milenković,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
+E0,2026-10-11,Nott'm Forest,Nikola Milenković,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Ankle injury - 75% chance of playing
 E0,2026-10-11,Nott'm Forest,Murillo Costa dos Santos,DEF,90,0,0,0.28,0.01,,,0,2.41,5,10,45.0,1.5,a,
 E0,2026-10-11,Nott'm Forest,Ola Aina,DEF,82,0,0,0.02,0.01,,,0,2.35,5,9,1.0,1.6,a,
 E0,2026-10-11,Nott'm Forest,Jair Paula da Cunha Filho,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
@@ -3882,8 +3882,8 @@ E0,2026-10-10,Brighton,José María Andrés Baixauli,MID,90,0,0,0.0,0.01,,,0,0.7
 E0,2026-10-10,Ipswich,Zian Flemming,FWD,19,0,0,0.0,0.0,,,0,0.21,3,1,0.0,0.8,a,
 E0,2026-10-10,Leeds,Melvin Bard,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-10-11,Hull,Sorba Thomas,MID,85,0,1,0.01,0.53,,,0,1.67,33,10,9.0,58.6,a,
-E0,2026-10-11,Crystal Palace,Ben Chilwell,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Calf injury - 50% chance of playing
-E0,2026-10-11,Crystal Palace,Quinten Timber,MID,90,0,1,0.14,0.08,,,0,3.34,26,14,11.0,15.1,i,Ankle injury - Expected back 2 Jan
+E0,2026-10-11,Crystal Palace,Ben Chilwell,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Calf injury - Expected back 24 Jan
+E0,2026-10-11,Crystal Palace,Quinten Timber,MID,90,0,1,0.14,0.08,,,0,3.34,26,14,11.0,15.1,d,Ankle injury - 50% chance of playing
 E0,2026-10-11,Hull,Christos Mouzakitis,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-10-10,Sunderland,Malick Fofana,MID,56,0,0,0.03,0.01,,,0,0.95,10,6,21.0,3.6,a,
 E0,2026-10-11,Crystal Palace,Darío Osorio,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
@@ -3978,7 +3978,7 @@ E0,2026-10-18,Bournemouth,Marcus Tavernier,MID,78,1,0,1.19,0.16,,,0,0.05,33,10,4
 E0,2026-10-18,Bournemouth,Alex Scott,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-10-18,Bournemouth,Justin Kluivert,MID,28,0,0,0.29,0.01,,,0,0.03,-3,1,15.0,1.7,a,
 E0,2026-10-18,Bournemouth,Lewis Cook,MID,61,0,0,0.08,0.33,,,0,0.04,15,5,8.0,44.3,a,
-E0,2026-10-18,Bournemouth,Ben Gannon-Doak,MID,1,0,0,0.0,0.18,,,0,0.0,4,0,6.0,12.2,a,
+E0,2026-10-18,Bournemouth,Ben Gannon-Doak,MID,1,0,0,0.0,0.18,,,0,0.0,4,0,6.0,12.2,i,Concussion - Expected back 5 Jan
 E0,2026-10-18,Bournemouth,Tyler Adams,MID,88,0,0,0.12,0.02,,,0,0.07,12,11,6.0,3.3,a,
 E0,2026-10-18,Bournemouth,David Brooks,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-10-18,Bournemouth,Ryan Christie,MID,90,0,0,0.3,0.21,,,0,0.07,15,8,26.0,43.2,s,Suspended until 5 Jan
@@ -4186,7 +4186,7 @@ E0,2026-10-17,Hull,Thimothée Lo-Tutala,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,H
 E0,2026-10-17,Hull,John Egan,DEF,90,0,0,0.0,0.0,,,0,1.38,12,12,0.0,0.1,a,
 E0,2026-10-17,Hull,Charlie Hughes,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-10-17,Hull,Semi Ajayi,DEF,90,0,0,0.0,0.0,,,0,1.38,5,7,0.0,0.4,a,
-E0,2026-10-17,Hull,Lewie Coyle,DEF,90,0,0,0.05,0.0,,,0,1.38,2,6,4.0,0.7,i,Concussion - Expected back 2 Jan
+E0,2026-10-17,Hull,Lewie Coyle,DEF,90,0,0,0.05,0.0,,,0,1.38,2,6,4.0,0.7,d,Concussion - 75% chance of playing
 E0,2026-10-17,Hull,Cody Drameh,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Genoa permanently
 E0,2026-10-17,Hull,Ryan Giles,DEF,22,0,0,0.0,0.0,,,0,0.58,3,3,0.0,0.0,a,
 E0,2026-10-17,Hull,Matty Jacob,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Newport County on loan until January
@@ -4377,7 +4377,7 @@ E0,2026-10-18,Nott'm Forest,Matz Sels,GK,90,0,0,0.0,0.01,,,0,1.14,4,0,0.0,0.0,a,
 E0,2026-10-18,Nott'm Forest,John Victor Maciel Furtado,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-10-18,Nott'm Forest,Neco Williams,DEF,90,0,0,0.08,0.0,,,0,1.14,7,10,2.0,10.8,a,
 E0,2026-10-18,Nott'm Forest,Felipe Rodrigues da Silva,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined West Ham on loan for the rest of the season
-E0,2026-10-18,Nott'm Forest,Nikola Milenković,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
+E0,2026-10-18,Nott'm Forest,Nikola Milenković,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Ankle injury - 75% chance of playing
 E0,2026-10-18,Nott'm Forest,Murillo Costa dos Santos,DEF,90,0,0,0.22,0.18,,,0,1.14,15,9,26.0,23.4,a,
 E0,2026-10-18,Nott'm Forest,Ola Aina,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-10-18,Nott'm Forest,Jair Paula da Cunha Filho,DEF,84,0,0,0.0,0.01,,,0,1.14,5,3,2.0,10.5,a,
@@ -4549,8 +4549,8 @@ E0,2026-10-18,Brighton,José María Andrés Baixauli,MID,90,0,0,0.0,0.02,,,0,0.7
 E0,2026-10-17,Ipswich,Zian Flemming,FWD,12,1,0,0.9,0.01,,,0,1.31,18,1,34.0,0.6,a,
 E0,2026-10-18,Leeds,Melvin Bard,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-10-17,Hull,Sorba Thomas,MID,67,0,0,0.0,0.0,,,0,0.8,10,6,2.0,0.1,a,
-E0,2026-10-18,Crystal Palace,Ben Chilwell,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Calf injury - 50% chance of playing
-E0,2026-10-18,Crystal Palace,Quinten Timber,MID,45,0,0,0.0,0.0,,,0,0.42,4,3,0.0,0.2,i,Ankle injury - Expected back 2 Jan
+E0,2026-10-18,Crystal Palace,Ben Chilwell,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Calf injury - Expected back 24 Jan
+E0,2026-10-18,Crystal Palace,Quinten Timber,MID,45,0,0,0.0,0.0,,,0,0.42,4,3,0.0,0.2,d,Ankle injury - 50% chance of playing
 E0,2026-10-17,Hull,Christos Mouzakitis,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-10-18,Sunderland,Malick Fofana,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-10-18,Crystal Palace,Darío Osorio,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
@@ -4646,7 +4646,7 @@ E0,2026-10-25,Bournemouth,Marcus Tavernier,MID,86,1,0,0.72,0.21,,,0,1.02,40,6,19
 E0,2026-10-25,Bournemouth,Alex Scott,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-10-25,Bournemouth,Justin Kluivert,MID,62,0,1,0.0,0.18,,,0,0.38,22,5,0.0,41.6,a,
 E0,2026-10-25,Bournemouth,Lewis Cook,MID,74,0,1,0.0,0.0,,,0,0.66,22,7,0.0,12.1,a,
-E0,2026-10-25,Bournemouth,Ben Gannon-Doak,MID,27,0,0,0.0,0.0,,,0,0.8,6,5,2.0,0.5,a,
+E0,2026-10-25,Bournemouth,Ben Gannon-Doak,MID,27,0,0,0.0,0.0,,,0,0.8,6,5,2.0,0.5,i,Concussion - Expected back 5 Jan
 E0,2026-10-25,Bournemouth,Tyler Adams,MID,90,0,0,0.0,0.02,,,0,1.17,11,13,0.0,11.3,a,
 E0,2026-10-25,Bournemouth,David Brooks,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-10-25,Bournemouth,Ryan Christie,MID,15,0,0,0.0,0.0,,,0,0.52,10,11,0.0,0.8,s,Suspended until 5 Jan
@@ -4854,7 +4854,7 @@ E0,2026-10-25,Hull,Thimothée Lo-Tutala,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,H
 E0,2026-10-25,Hull,John Egan,DEF,90,0,0,0.05,0.0,,,0,1.74,7,10,9.0,0.3,a,
 E0,2026-10-25,Hull,Charlie Hughes,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-10-25,Hull,Semi Ajayi,DEF,90,0,0,0.0,0.0,,,0,1.74,15,12,0.0,10.2,a,
-E0,2026-10-25,Hull,Lewie Coyle,DEF,64,0,0,0.0,0.01,,,0,1.4,10,7,0.0,5.8,i,Concussion - Expected back 2 Jan
+E0,2026-10-25,Hull,Lewie Coyle,DEF,64,0,0,0.0,0.01,,,0,1.4,10,7,0.0,5.8,d,Concussion - 75% chance of playing
 E0,2026-10-25,Hull,Cody Drameh,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Genoa permanently
 E0,2026-10-25,Hull,Ryan Giles,DEF,64,0,0,0.0,0.02,,,0,1.4,2,3,6.0,4.8,a,
 E0,2026-10-25,Hull,Matty Jacob,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Newport County on loan until January
@@ -5045,7 +5045,7 @@ E0,2026-10-23,Nott'm Forest,Matz Sels,GK,90,0,0,0.0,0.0,,,2,0.46,10,0,0.0,0.0,a,
 E0,2026-10-23,Nott'm Forest,John Victor Maciel Furtado,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-10-23,Nott'm Forest,Neco Williams,DEF,83,1,0,0.3,0.21,,,0,0.4,21,2,22.0,30.5,a,
 E0,2026-10-23,Nott'm Forest,Felipe Rodrigues da Silva,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined West Ham on loan for the rest of the season
-E0,2026-10-23,Nott'm Forest,Nikola Milenković,DEF,90,0,0,0.1,0.08,,,0,0.46,7,6,8.0,11.2,a,
+E0,2026-10-23,Nott'm Forest,Nikola Milenković,DEF,90,0,0,0.1,0.08,,,0,0.46,7,6,8.0,11.2,d,Ankle injury - 75% chance of playing
 E0,2026-10-23,Nott'm Forest,Murillo Costa dos Santos,DEF,90,0,0,0.19,0.03,,,0,0.46,6,4,21.0,2.3,a,
 E0,2026-10-23,Nott'm Forest,Ola Aina,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-10-23,Nott'm Forest,Jair Paula da Cunha Filho,DEF,90,0,0,0.13,0.01,,,0,0.46,10,3,17.0,2.0,a,
@@ -5217,8 +5217,8 @@ E0,2026-10-25,Brighton,José María Andrés Baixauli,MID,53,0,0,0.02,0.01,,,0,0.
 E0,2026-10-23,Ipswich,Zian Flemming,FWD,30,0,0,0.0,0.01,,,0,0.78,5,4,0.0,0.6,a,
 E0,2026-10-25,Leeds,Melvin Bard,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-10-25,Hull,Sorba Thomas,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
-E0,2026-10-25,Crystal Palace,Ben Chilwell,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Calf injury - 50% chance of playing
-E0,2026-10-25,Crystal Palace,Quinten Timber,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Ankle injury - Expected back 2 Jan
+E0,2026-10-25,Crystal Palace,Ben Chilwell,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Calf injury - Expected back 24 Jan
+E0,2026-10-25,Crystal Palace,Quinten Timber,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Ankle injury - 50% chance of playing
 E0,2026-10-25,Hull,Christos Mouzakitis,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-10-25,Sunderland,Malick Fofana,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-10-25,Crystal Palace,Darío Osorio,MID,27,0,0,0.17,0.1,,,0,0.06,8,5,16.0,22.5,a,
@@ -5315,7 +5315,7 @@ E0,2026-10-31,Bournemouth,Marcus Tavernier,MID,90,0,0,0.1,0.03,,,0,0.71,12,3,16.
 E0,2026-10-31,Bournemouth,Alex Scott,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-10-31,Bournemouth,Justin Kluivert,MID,67,0,1,0.12,0.01,,,0,0.47,19,5,9.0,25.9,a,
 E0,2026-10-31,Bournemouth,Lewis Cook,MID,22,0,0,0.0,0.0,,,0,0.24,4,6,0.0,0.3,a,
-E0,2026-10-31,Bournemouth,Ben Gannon-Doak,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
+E0,2026-10-31,Bournemouth,Ben Gannon-Doak,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Concussion - Expected back 5 Jan
 E0,2026-10-31,Bournemouth,Tyler Adams,MID,90,0,0,0.01,0.01,,,0,0.71,6,10,1.0,2.9,a,
 E0,2026-10-31,Bournemouth,David Brooks,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-10-31,Bournemouth,Ryan Christie,MID,67,0,0,0.07,0.03,,,0,0.47,16,15,2.0,13.3,s,Suspended until 5 Jan
@@ -5523,7 +5523,7 @@ E0,2026-10-31,Hull,Thimothée Lo-Tutala,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,H
 E0,2026-10-31,Hull,John Egan,DEF,45,0,0,0.12,0.0,,,0,0.46,0,6,13.0,0.3,a,
 E0,2026-10-31,Hull,Charlie Hughes,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-10-31,Hull,Semi Ajayi,DEF,90,0,0,0.0,0.01,,,0,1.06,3,11,2.0,0.5,a,
-E0,2026-10-31,Hull,Lewie Coyle,DEF,76,0,0,0.06,0.01,,,0,0.8,-1,2,3.0,0.8,i,Concussion - Expected back 2 Jan
+E0,2026-10-31,Hull,Lewie Coyle,DEF,76,0,0,0.06,0.01,,,0,0.8,-1,2,3.0,0.8,d,Concussion - 75% chance of playing
 E0,2026-10-31,Hull,Cody Drameh,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Genoa permanently
 E0,2026-10-31,Hull,Ryan Giles,DEF,90,0,0,0.0,0.03,,,0,1.06,1,5,0.0,1.1,a,
 E0,2026-10-31,Hull,Matty Jacob,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Newport County on loan until January
@@ -5714,7 +5714,7 @@ E0,2026-10-31,Nott'm Forest,Matz Sels,GK,90,0,0,0.0,0.0,,,0,0.46,0,0,0.0,0.0,a,
 E0,2026-10-31,Nott'm Forest,John Victor Maciel Furtado,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-10-31,Nott'm Forest,Neco Williams,DEF,90,0,0,0.0,0.05,,,0,0.46,5,5,4.0,11.2,a,
 E0,2026-10-31,Nott'm Forest,Felipe Rodrigues da Silva,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined West Ham on loan for the rest of the season
-E0,2026-10-31,Nott'm Forest,Nikola Milenković,DEF,90,0,0,0.0,0.0,,,0,0.46,0,9,0.0,0.9,a,
+E0,2026-10-31,Nott'm Forest,Nikola Milenković,DEF,90,0,0,0.0,0.0,,,0,0.46,0,9,0.0,0.9,d,Ankle injury - 75% chance of playing
 E0,2026-10-31,Nott'm Forest,Murillo Costa dos Santos,DEF,90,0,0,0.04,0.01,,,0,0.46,11,15,1.0,1.8,a,
 E0,2026-10-31,Nott'm Forest,Ola Aina,DEF,45,0,0,0.0,0.0,,,0,0.15,4,2,0.0,12.0,a,
 E0,2026-10-31,Nott'm Forest,Jair Paula da Cunha Filho,DEF,90,0,0,0.0,0.05,,,0,0.46,10,6,8.0,32.2,a,
@@ -5886,8 +5886,8 @@ E0,2026-10-31,Brighton,José María Andrés Baixauli,MID,63,0,0,0.0,0.0,,,0,1.1,
 E0,2026-10-31,Ipswich,Zian Flemming,FWD,13,0,0,0.0,0.0,,,0,0.13,3,1,0.0,0.1,a,
 E0,2026-10-31,Leeds,Melvin Bard,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-10-31,Hull,Sorba Thomas,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
-E0,2026-10-31,Crystal Palace,Ben Chilwell,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Calf injury - 50% chance of playing
-E0,2026-10-31,Crystal Palace,Quinten Timber,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Ankle injury - Expected back 2 Jan
+E0,2026-10-31,Crystal Palace,Ben Chilwell,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Calf injury - Expected back 24 Jan
+E0,2026-10-31,Crystal Palace,Quinten Timber,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Ankle injury - 50% chance of playing
 E0,2026-10-31,Hull,Christos Mouzakitis,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-10-31,Sunderland,Malick Fofana,MID,15,0,0,0.0,0.01,,,0,0.24,5,2,2.0,0.8,a,
 E0,2026-10-31,Crystal Palace,Darío Osorio,MID,13,0,0,0.0,0.0,,,0,1.07,7,5,0.0,0.0,a,
@@ -5985,7 +5985,7 @@ E0,2026-11-08,Bournemouth,Marcus Tavernier,MID,90,0,0,0.5,0.09,,,0,1.26,12,12,37
 E0,2026-11-08,Bournemouth,Alex Scott,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-11-08,Bournemouth,Justin Kluivert,MID,67,0,0,0.03,0.01,,,0,0.12,6,1,14.0,2.0,a,
 E0,2026-11-08,Bournemouth,Lewis Cook,MID,23,0,0,0.0,0.0,,,0,1.14,-1,1,0.0,0.7,a,
-E0,2026-11-08,Bournemouth,Ben Gannon-Doak,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
+E0,2026-11-08,Bournemouth,Ben Gannon-Doak,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Concussion - Expected back 5 Jan
 E0,2026-11-08,Bournemouth,Tyler Adams,MID,90,0,0,0.0,0.01,,,0,1.26,13,15,0.0,1.3,a,
 E0,2026-11-08,Bournemouth,David Brooks,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-11-08,Bournemouth,Ryan Christie,MID,66,0,1,0.13,0.01,,,0,0.12,18,6,13.0,2.4,s,Suspended until 5 Jan
@@ -6193,7 +6193,7 @@ E0,2026-11-07,Hull,Thimothée Lo-Tutala,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,H
 E0,2026-11-07,Hull,John Egan,DEF,90,0,0,0.06,0.0,,,0,1.26,4,9,9.0,0.3,a,
 E0,2026-11-07,Hull,Charlie Hughes,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-11-07,Hull,Semi Ajayi,DEF,68,0,0,0.12,0.0,,,0,0.52,28,8,23.0,0.7,a,
-E0,2026-11-07,Hull,Lewie Coyle,DEF,60,0,0,0.0,0.0,,,0,0.52,14,1,0.0,0.2,i,Concussion - Expected back 2 Jan
+E0,2026-11-07,Hull,Lewie Coyle,DEF,60,0,0,0.0,0.0,,,0,0.52,14,1,0.0,0.2,d,Concussion - 75% chance of playing
 E0,2026-11-07,Hull,Cody Drameh,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Genoa permanently
 E0,2026-11-07,Hull,Ryan Giles,DEF,15,0,0,0.0,0.02,,,0,0.49,6,2,0.0,4.5,a,
 E0,2026-11-07,Hull,Matty Jacob,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Newport County on loan until January
@@ -6384,7 +6384,7 @@ E0,2026-11-07,Nott'm Forest,Matz Sels,GK,90,0,0,0.0,0.0,,,2,1.76,12,0,0.0,0.0,a,
 E0,2026-11-07,Nott'm Forest,John Victor Maciel Furtado,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-11-07,Nott'm Forest,Neco Williams,DEF,90,0,0,0.0,0.0,,,0,1.76,7,7,2.0,4.3,a,
 E0,2026-11-07,Nott'm Forest,Felipe Rodrigues da Silva,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined West Ham on loan for the rest of the season
-E0,2026-11-07,Nott'm Forest,Nikola Milenković,DEF,90,0,0,0.0,0.0,,,0,1.76,3,8,0.0,0.0,a,
+E0,2026-11-07,Nott'm Forest,Nikola Milenković,DEF,90,0,0,0.0,0.0,,,0,1.76,3,8,0.0,0.0,d,Ankle injury - 75% chance of playing
 E0,2026-11-07,Nott'm Forest,Murillo Costa dos Santos,DEF,90,0,0,0.1,0.06,,,0,1.76,8,11,9.0,21.1,a,
 E0,2026-11-07,Nott'm Forest,Ola Aina,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-11-07,Nott'm Forest,Jair Paula da Cunha Filho,DEF,90,1,0,0.47,0.0,,,0,1.76,29,7,38.0,0.1,a,
@@ -6556,8 +6556,8 @@ E0,2026-11-08,Brighton,José María Andrés Baixauli,MID,45,0,0,0.0,0.15,,,0,0.2
 E0,2026-11-08,Ipswich,Zian Flemming,FWD,36,0,0,0.18,0.0,,,0,0.85,-4,2,6.0,1.3,a,
 E0,2026-11-07,Leeds,Melvin Bard,DEF,45,0,0,0.0,0.0,,,0,0.52,3,5,2.0,0.9,a,
 E0,2026-11-07,Hull,Sorba Thomas,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
-E0,2026-11-08,Crystal Palace,Ben Chilwell,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Calf injury - 50% chance of playing
-E0,2026-11-08,Crystal Palace,Quinten Timber,MID,59,0,0,0.11,0.02,,,0,2.0,11,5,13.0,8.8,i,Ankle injury - Expected back 2 Jan
+E0,2026-11-08,Crystal Palace,Ben Chilwell,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Calf injury - Expected back 24 Jan
+E0,2026-11-08,Crystal Palace,Quinten Timber,MID,59,0,0,0.11,0.02,,,0,2.0,11,5,13.0,8.8,d,Ankle injury - 50% chance of playing
 E0,2026-11-07,Hull,Christos Mouzakitis,MID,15,0,0,0.0,0.01,,,0,0.49,4,2,0.0,0.8,a,
 E0,2026-11-08,Sunderland,Malick Fofana,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-11-08,Crystal Palace,Darío Osorio,MID,30,0,1,0.07,0.21,,,0,0.65,17,1,8.0,26.1,a,
@@ -6657,7 +6657,7 @@ E0,2026-11-21,Bournemouth,Marcus Tavernier,MID,90,0,1,0.06,0.91,,,0,1.99,39,7,16
 E0,2026-11-21,Bournemouth,Alex Scott,MID,21,0,0,0.07,0.0,,,0,1.18,3,1,5.0,0.1,a,
 E0,2026-11-21,Bournemouth,Justin Kluivert,MID,68,1,0,0.84,0.25,,,0,0.81,35,1,51.0,37.4,a,
 E0,2026-11-21,Bournemouth,Lewis Cook,MID,21,0,0,0.0,0.0,,,0,1.18,2,2,0.0,0.3,a,
-E0,2026-11-21,Bournemouth,Ben Gannon-Doak,MID,1,0,0,0.0,0.02,,,0,0.02,3,0,0.0,1.5,a,
+E0,2026-11-21,Bournemouth,Ben Gannon-Doak,MID,1,0,0,0.0,0.02,,,0,0.02,3,0,0.0,1.5,i,Concussion - Expected back 5 Jan
 E0,2026-11-21,Bournemouth,Tyler Adams,MID,68,0,0,0.02,0.0,,,0,0.81,13,11,1.0,11.3,a,
 E0,2026-11-21,Bournemouth,David Brooks,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-11-21,Bournemouth,Ryan Christie,MID,68,0,0,0.04,0.05,,,0,0.81,13,4,2.0,12.4,s,Suspended until 5 Jan
@@ -6865,7 +6865,7 @@ E0,2026-11-22,Hull,Thimothée Lo-Tutala,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,H
 E0,2026-11-22,Hull,John Egan,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-11-22,Hull,Charlie Hughes,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-11-22,Hull,Semi Ajayi,DEF,90,0,0,0.0,0.0,,,0,2.23,22,6,0.0,10.1,a,
-E0,2026-11-22,Hull,Lewie Coyle,DEF,83,0,0,0.0,0.0,,,0,2.23,23,4,0.0,0.4,i,Concussion - Expected back 2 Jan
+E0,2026-11-22,Hull,Lewie Coyle,DEF,83,0,0,0.0,0.0,,,0,2.23,23,4,0.0,0.4,d,Concussion - 75% chance of playing
 E0,2026-11-22,Hull,Cody Drameh,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Genoa permanently
 E0,2026-11-22,Hull,Ryan Giles,DEF,23,0,0,0.0,0.0,,,0,0.3,5,3,0.0,0.3,a,
 E0,2026-11-22,Hull,Matty Jacob,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Newport County on loan until January
@@ -7056,7 +7056,7 @@ E0,2026-11-21,Nott'm Forest,Matz Sels,GK,90,0,0,0.0,0.04,,,5,2.89,16,0,0.0,0.0,a
 E0,2026-11-21,Nott'm Forest,John Victor Maciel Furtado,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-11-21,Nott'm Forest,Neco Williams,DEF,71,0,0,0.06,0.01,,,0,2.53,2,8,11.0,1.3,a,
 E0,2026-11-21,Nott'm Forest,Felipe Rodrigues da Silva,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined West Ham on loan for the rest of the season
-E0,2026-11-21,Nott'm Forest,Nikola Milenković,DEF,90,0,0,0.0,0.03,,,0,2.89,6,9,2.0,11.0,a,
+E0,2026-11-21,Nott'm Forest,Nikola Milenković,DEF,90,0,0,0.0,0.03,,,0,2.89,6,9,2.0,11.0,d,Ankle injury - 75% chance of playing
 E0,2026-11-21,Nott'm Forest,Murillo Costa dos Santos,DEF,90,0,0,0.03,0.01,,,0,2.89,0,6,5.0,2.3,a,
 E0,2026-11-21,Nott'm Forest,Ola Aina,DEF,8,0,0,0.0,0.0,,,0,0.34,3,1,0.0,0.3,a,
 E0,2026-11-21,Nott'm Forest,Jair Paula da Cunha Filho,DEF,90,0,0,0.0,0.03,,,0,2.89,13,9,0.0,2.1,a,
@@ -7228,8 +7228,8 @@ E0,2026-11-22,Brighton,José María Andrés Baixauli,MID,90,0,0,0.0,0.03,,,0,0.9
 E0,2026-11-21,Ipswich,Zian Flemming,FWD,73,0,0,0.1,0.01,,,0,2.65,13,4,23.0,21.2,a,
 E0,2026-11-21,Leeds,Melvin Bard,DEF,1,0,0,0.0,0.0,,,0,0.0,3,0,0.0,0.0,a,
 E0,2026-11-22,Hull,Sorba Thomas,MID,45,0,0,0.0,0.0,,,0,0.51,7,3,4.0,0.3,a,
-E0,2026-11-21,Crystal Palace,Ben Chilwell,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Calf injury - 50% chance of playing
-E0,2026-11-21,Crystal Palace,Quinten Timber,MID,72,0,0,0.0,0.02,,,0,1.3,23,11,4.0,5.4,i,Ankle injury - Expected back 2 Jan
+E0,2026-11-21,Crystal Palace,Ben Chilwell,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Calf injury - Expected back 24 Jan
+E0,2026-11-21,Crystal Palace,Quinten Timber,MID,72,0,0,0.0,0.02,,,0,1.3,23,11,4.0,5.4,d,Ankle injury - 50% chance of playing
 E0,2026-11-22,Hull,Christos Mouzakitis,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-11-21,Sunderland,Malick Fofana,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-11-21,Crystal Palace,Darío Osorio,MID,1,0,0,0.0,0.0,,,0,0.0,3,0,0.0,0.0,a,
@@ -7331,7 +7331,7 @@ E0,2026-11-29,Bournemouth,Marcus Tavernier,MID,90,1,0,0.37,0.2,,,0,1.6,38,5,31.0
 E0,2026-11-29,Bournemouth,Alex Scott,MID,30,0,1,0.11,0.86,,,0,0.75,19,6,21.0,14.5,a,
 E0,2026-11-29,Bournemouth,Justin Kluivert,MID,30,1,0,0.44,0.02,,,0,0.75,19,2,35.0,11.0,a,
 E0,2026-11-29,Bournemouth,Lewis Cook,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
-E0,2026-11-29,Bournemouth,Ben Gannon-Doak,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
+E0,2026-11-29,Bournemouth,Ben Gannon-Doak,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Concussion - Expected back 5 Jan
 E0,2026-11-29,Bournemouth,Tyler Adams,MID,90,0,0,0.0,0.03,,,0,1.6,14,10,2.0,5.0,a,
 E0,2026-11-29,Bournemouth,David Brooks,MID,13,0,0,0.0,0.01,,,0,0.51,5,1,0.0,0.6,a,
 E0,2026-11-29,Bournemouth,Ryan Christie,MID,59,0,0,0.0,0.12,,,0,0.85,9,6,2.0,15.9,s,Suspended until 5 Jan
@@ -7539,7 +7539,7 @@ E0,2026-11-29,Hull,Thimothée Lo-Tutala,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,H
 E0,2026-11-29,Hull,John Egan,DEF,90,0,0,0.03,0.04,,,0,1.14,-3,8,3.0,10.5,a,
 E0,2026-11-29,Hull,Charlie Hughes,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-11-29,Hull,Semi Ajayi,DEF,90,0,0,0.0,0.01,,,0,1.14,2,10,0.0,0.7,a,
-E0,2026-11-29,Hull,Lewie Coyle,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Concussion - Expected back 2 Jan
+E0,2026-11-29,Hull,Lewie Coyle,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Concussion - 75% chance of playing
 E0,2026-11-29,Hull,Cody Drameh,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Genoa permanently
 E0,2026-11-29,Hull,Ryan Giles,DEF,13,0,0,0.0,0.0,,,0,0.61,-5,1,0.0,0.3,a,
 E0,2026-11-29,Hull,Matty Jacob,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Newport County on loan until January
@@ -7730,7 +7730,7 @@ E0,2026-11-27,Nott'm Forest,Matz Sels,GK,90,0,0,0.0,0.01,,,1,1.19,2,0,0.0,0.0,a,
 E0,2026-11-27,Nott'm Forest,John Victor Maciel Furtado,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-11-27,Nott'm Forest,Neco Williams,DEF,90,0,0,0.0,0.01,,,0,1.19,2,6,2.0,1.3,a,
 E0,2026-11-27,Nott'm Forest,Felipe Rodrigues da Silva,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined West Ham on loan for the rest of the season
-E0,2026-11-27,Nott'm Forest,Nikola Milenković,DEF,90,0,0,0.0,0.0,,,0,1.19,8,9,2.0,0.3,a,
+E0,2026-11-27,Nott'm Forest,Nikola Milenković,DEF,90,0,0,0.0,0.0,,,0,1.19,8,9,2.0,0.3,d,Ankle injury - 75% chance of playing
 E0,2026-11-27,Nott'm Forest,Murillo Costa dos Santos,DEF,90,0,0,0.01,0.01,,,0,1.19,10,10,7.0,0.4,a,
 E0,2026-11-27,Nott'm Forest,Ola Aina,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-11-27,Nott'm Forest,Jair Paula da Cunha Filho,DEF,90,0,0,0.0,0.02,,,0,1.19,14,8,0.0,11.8,a,
@@ -7902,8 +7902,8 @@ E0,2026-11-29,Brighton,José María Andrés Baixauli,MID,90,0,0,0.0,0.04,,,0,1.0
 E0,2026-11-28,Ipswich,Zian Flemming,FWD,16,0,0,0.08,0.0,,,0,0.13,6,1,5.0,0.3,a,
 E0,2026-11-28,Leeds,Melvin Bard,DEF,7,0,0,0.0,0.0,,,0,0.03,4,3,0.0,0.0,a,
 E0,2026-11-29,Hull,Sorba Thomas,MID,76,1,0,0.1,0.01,,,0,0.53,22,2,23.0,11.5,a,
-E0,2026-11-29,Crystal Palace,Ben Chilwell,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Calf injury - 50% chance of playing
-E0,2026-11-29,Crystal Palace,Quinten Timber,MID,45,0,1,0.0,0.21,,,0,0.62,22,5,0.0,24.3,i,Ankle injury - Expected back 2 Jan
+E0,2026-11-29,Crystal Palace,Ben Chilwell,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Calf injury - Expected back 24 Jan
+E0,2026-11-29,Crystal Palace,Quinten Timber,MID,45,0,1,0.0,0.21,,,0,0.62,22,5,0.0,24.3,d,Ankle injury - 50% chance of playing
 E0,2026-11-29,Hull,Christos Mouzakitis,MID,3,0,0,0.0,0.0,,,0,0.58,3,0,0.0,0.8,a,
 E0,2026-11-29,Sunderland,Malick Fofana,MID,14,0,0,0.0,0.0,,,0,0.0,3,0,0.0,0.0,a,
 E0,2026-11-29,Crystal Palace,Darío Osorio,MID,18,0,1,0.03,0.0,,,0,0.07,13,1,11.0,0.8,a,
@@ -8006,7 +8006,7 @@ E0,2026-12-02,Bournemouth,Marcus Tavernier,MID,28,0,0,0.0,0.12,,,0,0.33,5,0,2.0,
 E0,2026-12-02,Bournemouth,Alex Scott,MID,67,0,0,0.0,0.08,,,0,0.89,19,7,2.0,33.6,a,
 E0,2026-12-02,Bournemouth,Justin Kluivert,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-02,Bournemouth,Lewis Cook,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
-E0,2026-12-02,Bournemouth,Ben Gannon-Doak,MID,11,0,0,0.0,0.0,,,0,0.03,2,1,0.0,0.0,a,
+E0,2026-12-02,Bournemouth,Ben Gannon-Doak,MID,11,0,0,0.0,0.0,,,0,0.03,2,1,0.0,0.0,i,Concussion - Expected back 5 Jan
 E0,2026-12-02,Bournemouth,Tyler Adams,MID,90,0,0,0.0,0.01,,,0,1.2,17,17,0.0,2.3,a,
 E0,2026-12-02,Bournemouth,David Brooks,MID,22,0,0,0.17,0.14,,,0,0.31,4,3,25.0,10.8,a,
 E0,2026-12-02,Bournemouth,Ryan Christie,MID,22,0,0,0.0,0.02,,,0,0.31,3,4,0.0,1.3,s,Suspended until 5 Jan
@@ -8214,7 +8214,7 @@ E0,2026-12-02,Hull,Thimothée Lo-Tutala,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,H
 E0,2026-12-02,Hull,John Egan,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-02,Hull,Charlie Hughes,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-02,Hull,Semi Ajayi,DEF,90,0,0,0.12,0.0,,,0,1.09,19,12,11.0,10.2,a,
-E0,2026-12-02,Hull,Lewie Coyle,DEF,75,0,0,0.07,0.01,,,0,1.01,5,2,18.0,1.4,i,Concussion - Expected back 2 Jan
+E0,2026-12-02,Hull,Lewie Coyle,DEF,75,0,0,0.07,0.01,,,0,1.01,5,2,18.0,1.4,d,Concussion - 75% chance of playing
 E0,2026-12-02,Hull,Cody Drameh,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Genoa permanently
 E0,2026-12-02,Hull,Ryan Giles,DEF,45,0,0,0.0,0.02,,,0,0.41,6,3,0.0,15.3,a,
 E0,2026-12-02,Hull,Matty Jacob,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Newport County on loan until January
@@ -8405,7 +8405,7 @@ E0,2026-12-02,Nott'm Forest,Matz Sels,GK,90,0,0,0.0,0.0,,,5,1.96,19,0,0.0,0.0,a,
 E0,2026-12-02,Nott'm Forest,John Victor Maciel Furtado,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-02,Nott'm Forest,Neco Williams,DEF,90,0,0,0.02,0.01,,,0,1.96,9,5,21.0,2.3,a,
 E0,2026-12-02,Nott'm Forest,Felipe Rodrigues da Silva,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined West Ham on loan for the rest of the season
-E0,2026-12-02,Nott'm Forest,Nikola Milenković,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
+E0,2026-12-02,Nott'm Forest,Nikola Milenković,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Ankle injury - 75% chance of playing
 E0,2026-12-02,Nott'm Forest,Murillo Costa dos Santos,DEF,90,0,0,0.11,0.03,,,0,1.96,10,10,2.0,1.3,a,
 E0,2026-12-02,Nott'm Forest,Ola Aina,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-02,Nott'm Forest,Jair Paula da Cunha Filho,DEF,90,0,0,0.0,0.01,,,0,1.96,14,10,2.0,5.8,a,
@@ -8577,8 +8577,8 @@ E0,2026-12-02,Brighton,José María Andrés Baixauli,MID,90,0,0,0.03,0.09,,,0,1.
 E0,2026-12-01,Ipswich,Zian Flemming,FWD,19,0,0,0.02,0.0,,,0,0.72,2,1,4.0,0.0,a,
 E0,2026-12-02,Leeds,Melvin Bard,DEF,90,0,0,0.0,0.04,,,0,1.03,11,11,2.0,7.5,a,
 E0,2026-12-02,Hull,Sorba Thomas,MID,90,0,0,0.41,0.22,,,0,1.09,18,7,53.0,40.3,a,
-E0,2026-12-02,Crystal Palace,Ben Chilwell,DEF,40,0,0,0.0,0.0,,,0,1.36,-2,8,0.0,0.3,d,Calf injury - 50% chance of playing
-E0,2026-12-02,Crystal Palace,Quinten Timber,MID,21,0,0,0.0,0.01,,,0,1.18,8,5,0.0,10.8,i,Ankle injury - Expected back 2 Jan
+E0,2026-12-02,Crystal Palace,Ben Chilwell,DEF,40,0,0,0.0,0.0,,,0,1.36,-2,8,0.0,0.3,i,Calf injury - Expected back 24 Jan
+E0,2026-12-02,Crystal Palace,Quinten Timber,MID,21,0,0,0.0,0.01,,,0,1.18,8,5,0.0,10.8,d,Ankle injury - 50% chance of playing
 E0,2026-12-02,Hull,Christos Mouzakitis,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-02,Sunderland,Malick Fofana,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-02,Crystal Palace,Darío Osorio,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
@@ -8683,7 +8683,7 @@ E0,2026-12-05,Bournemouth,Marcus Tavernier,MID,75,0,0,0.18,0.13,,,0,0.82,22,4,40
 E0,2026-12-05,Bournemouth,Alex Scott,MID,62,0,0,0.11,0.02,,,0,0.36,15,10,12.0,28.6,a,
 E0,2026-12-05,Bournemouth,Justin Kluivert,MID,90,0,0,0.14,0.05,,,0,0.82,16,3,19.0,34.7,a,
 E0,2026-12-05,Bournemouth,Lewis Cook,MID,27,0,0,0.0,0.04,,,0,0.47,8,6,0.0,7.1,a,
-E0,2026-12-05,Bournemouth,Ben Gannon-Doak,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
+E0,2026-12-05,Bournemouth,Ben Gannon-Doak,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Concussion - Expected back 5 Jan
 E0,2026-12-05,Bournemouth,Tyler Adams,MID,62,0,0,0.0,0.02,,,0,0.36,12,7,4.0,7.0,a,
 E0,2026-12-05,Bournemouth,David Brooks,MID,19,0,0,0.0,0.04,,,0,0.0,7,3,2.0,2.4,a,
 E0,2026-12-05,Bournemouth,Ryan Christie,MID,27,0,0,0.0,0.01,,,0,0.47,5,0,0.0,1.7,s,Suspended until 5 Jan
@@ -8891,7 +8891,7 @@ E0,2026-12-05,Hull,Thimothée Lo-Tutala,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,H
 E0,2026-12-05,Hull,John Egan,DEF,90,0,0,0.0,0.0,,,0,1.46,24,10,2.0,0.2,a,
 E0,2026-12-05,Hull,Charlie Hughes,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-05,Hull,Semi Ajayi,DEF,90,0,0,0.21,0.0,,,0,1.46,24,13,21.0,0.3,a,
-E0,2026-12-05,Hull,Lewie Coyle,DEF,19,0,0,0.0,0.0,,,0,0.8,5,5,0.0,0.0,i,Concussion - Expected back 2 Jan
+E0,2026-12-05,Hull,Lewie Coyle,DEF,19,0,0,0.0,0.0,,,0,0.8,5,5,0.0,0.0,d,Concussion - 75% chance of playing
 E0,2026-12-05,Hull,Cody Drameh,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Genoa permanently
 E0,2026-12-05,Hull,Ryan Giles,DEF,88,0,0,0.0,0.17,,,0,1.14,22,7,0.0,25.3,a,
 E0,2026-12-05,Hull,Matty Jacob,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Newport County on loan until January
@@ -9082,7 +9082,7 @@ E0,2026-12-05,Nott'm Forest,Matz Sels,GK,90,0,0,0.0,0.0,,,1,1.56,24,0,0.0,0.0,a,
 E0,2026-12-05,Nott'm Forest,John Victor Maciel Furtado,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-05,Nott'm Forest,Neco Williams,DEF,68,0,0,0.02,0.16,,,0,1.53,20,7,4.0,14.1,a,
 E0,2026-12-05,Nott'm Forest,Felipe Rodrigues da Silva,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined West Ham on loan for the rest of the season
-E0,2026-12-05,Nott'm Forest,Nikola Milenković,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
+E0,2026-12-05,Nott'm Forest,Nikola Milenković,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Ankle injury - 75% chance of playing
 E0,2026-12-05,Nott'm Forest,Murillo Costa dos Santos,DEF,90,0,0,0.0,0.01,,,0,1.56,31,15,2.0,10.8,a,
 E0,2026-12-05,Nott'm Forest,Ola Aina,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-05,Nott'm Forest,Jair Paula da Cunha Filho,DEF,90,0,0,0.0,0.01,,,0,1.56,24,4,4.0,2.3,a,
@@ -9254,8 +9254,8 @@ E0,2026-12-05,Brighton,José María Andrés Baixauli,MID,90,0,0,0.06,0.02,,,0,1.
 E0,2026-12-05,Ipswich,Zian Flemming,FWD,15,0,0,0.0,0.01,,,0,0.59,6,0,0.0,10.1,a,
 E0,2026-12-05,Leeds,Melvin Bard,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-05,Hull,Sorba Thomas,MID,70,0,0,0.06,0.02,,,0,0.66,14,7,9.0,1.1,a,
-E0,2026-12-05,Crystal Palace,Ben Chilwell,DEF,76,0,0,0.0,0.03,,,0,1.49,17,5,0.0,1.3,d,Calf injury - 50% chance of playing
-E0,2026-12-05,Crystal Palace,Quinten Timber,MID,13,0,0,0.0,0.0,,,0,0.46,3,1,0.0,0.0,i,Ankle injury - Expected back 2 Jan
+E0,2026-12-05,Crystal Palace,Ben Chilwell,DEF,76,0,0,0.0,0.03,,,0,1.49,17,5,0.0,1.3,i,Calf injury - Expected back 24 Jan
+E0,2026-12-05,Crystal Palace,Quinten Timber,MID,13,0,0,0.0,0.0,,,0,0.46,3,1,0.0,0.0,d,Ankle injury - 50% chance of playing
 E0,2026-12-05,Hull,Christos Mouzakitis,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-06,Sunderland,Malick Fofana,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-05,Crystal Palace,Darío Osorio,MID,68,0,1,0.06,0.03,,,0,1.33,19,7,8.0,11.8,a,
@@ -9362,7 +9362,7 @@ E0,2026-12-13,Bournemouth,Marcus Tavernier,MID,71,0,0,0.0,0.04,,,0,2.8,13,6,2.0,
 E0,2026-12-13,Bournemouth,Alex Scott,MID,90,0,0,0.39,0.03,,,0,3.71,7,11,16.0,14.8,a,
 E0,2026-12-13,Bournemouth,Justin Kluivert,MID,63,0,1,0.07,0.79,,,0,2.73,29,2,5.0,94.6,a,
 E0,2026-12-13,Bournemouth,Lewis Cook,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
-E0,2026-12-13,Bournemouth,Ben Gannon-Doak,MID,8,0,0,0.0,0.0,,,0,0.63,6,5,0.0,0.6,a,
+E0,2026-12-13,Bournemouth,Ben Gannon-Doak,MID,8,0,0,0.0,0.0,,,0,0.63,6,5,0.0,0.6,i,Concussion - Expected back 5 Jan
 E0,2026-12-13,Bournemouth,Tyler Adams,MID,90,0,0,0.0,0.39,,,0,3.71,9,12,2.0,16.4,a,
 E0,2026-12-13,Bournemouth,David Brooks,MID,18,0,0,0.15,0.0,,,0,0.91,4,2,4.0,2.8,a,
 E0,2026-12-13,Bournemouth,Ryan Christie,MID,26,0,0,0.11,0.01,,,0,0.98,1,5,8.0,3.5,s,Suspended until 5 Jan
@@ -9570,7 +9570,7 @@ E0,2026-12-14,Hull,Thimothée Lo-Tutala,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,H
 E0,2026-12-14,Hull,John Egan,DEF,90,0,0,0.0,0.0,,,0,1.63,21,12,0.0,0.1,a,
 E0,2026-12-14,Hull,Charlie Hughes,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-14,Hull,Semi Ajayi,DEF,90,0,0,0.0,0.0,,,0,1.63,26,11,0.0,0.3,a,
-E0,2026-12-14,Hull,Lewie Coyle,DEF,77,0,0,0.02,0.04,,,0,1.04,21,5,1.0,14.3,i,Concussion - Expected back 2 Jan
+E0,2026-12-14,Hull,Lewie Coyle,DEF,77,0,0,0.02,0.04,,,0,1.04,21,5,1.0,14.3,d,Concussion - 75% chance of playing
 E0,2026-12-14,Hull,Cody Drameh,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Genoa permanently
 E0,2026-12-14,Hull,Ryan Giles,DEF,67,0,1,0.0,0.14,,,0,0.7,27,4,0.0,14.5,a,
 E0,2026-12-14,Hull,Matty Jacob,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Newport County on loan until January
@@ -9761,7 +9761,7 @@ E0,2026-12-13,Nott'm Forest,Matz Sels,GK,90,0,0,0.0,0.0,,,1,2.27,3,0,0.0,0.0,a,
 E0,2026-12-13,Nott'm Forest,John Victor Maciel Furtado,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-13,Nott'm Forest,Neco Williams,DEF,90,0,0,0.0,0.05,,,0,2.27,5,5,4.0,20.2,a,
 E0,2026-12-13,Nott'm Forest,Felipe Rodrigues da Silva,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined West Ham on loan for the rest of the season
-E0,2026-12-13,Nott'm Forest,Nikola Milenković,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
+E0,2026-12-13,Nott'm Forest,Nikola Milenković,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Ankle injury - 75% chance of playing
 E0,2026-12-13,Nott'm Forest,Murillo Costa dos Santos,DEF,90,0,0,0.0,0.03,,,0,2.27,-1,9,0.0,1.9,a,
 E0,2026-12-13,Nott'm Forest,Ola Aina,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-13,Nott'm Forest,Jair Paula da Cunha Filho,DEF,90,0,0,0.0,0.05,,,0,2.27,6,3,4.0,15.7,a,
@@ -9933,8 +9933,8 @@ E0,2026-12-13,Brighton,José María Andrés Baixauli,MID,0,0,0,0.0,0.0,,,0,0.0,0
 E0,2026-12-12,Ipswich,Zian Flemming,FWD,45,0,0,0.15,0.01,,,0,0.18,10,4,20.0,0.7,a,
 E0,2026-12-12,Leeds,Melvin Bard,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-14,Hull,Sorba Thomas,MID,68,0,0,0.0,0.0,,,0,0.7,9,4,0.0,0.8,a,
-E0,2026-12-13,Crystal Palace,Ben Chilwell,DEF,90,0,0,0.0,0.07,,,0,2.78,12,8,0.0,24.9,d,Calf injury - 50% chance of playing
-E0,2026-12-13,Crystal Palace,Quinten Timber,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Ankle injury - Expected back 2 Jan
+E0,2026-12-13,Crystal Palace,Ben Chilwell,DEF,90,0,0,0.0,0.07,,,0,2.78,12,8,0.0,24.9,i,Calf injury - Expected back 24 Jan
+E0,2026-12-13,Crystal Palace,Quinten Timber,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Ankle injury - 50% chance of playing
 E0,2026-12-14,Hull,Christos Mouzakitis,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-13,Sunderland,Malick Fofana,MID,50,0,0,0.0,0.0,,,0,1.73,6,3,6.0,0.5,a,
 E0,2026-12-13,Crystal Palace,Darío Osorio,MID,76,0,2,0.0,0.72,,,0,1.21,37,9,6.0,34.2,a,
@@ -10045,7 +10045,7 @@ E0,2026-12-19,Bournemouth,Marcus Tavernier,MID,80,0,0,0.11,0.14,,,0,0.87,16,4,27
 E0,2026-12-19,Bournemouth,Alex Scott,MID,56,0,0,0.0,0.02,,,0,0.01,13,7,6.0,19.8,a,
 E0,2026-12-19,Bournemouth,Justin Kluivert,MID,90,0,0,0.03,0.62,,,0,1.24,23,4,7.0,54.1,a,
 E0,2026-12-19,Bournemouth,Lewis Cook,MID,33,0,0,0.0,0.01,,,0,1.23,-2,1,2.0,1.2,a,
-E0,2026-12-19,Bournemouth,Ben Gannon-Doak,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
+E0,2026-12-19,Bournemouth,Ben Gannon-Doak,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Concussion - Expected back 5 Jan
 E0,2026-12-19,Bournemouth,Tyler Adams,MID,90,0,0,0.02,0.07,,,0,1.24,24,17,7.0,18.5,a,
 E0,2026-12-19,Bournemouth,David Brooks,MID,9,0,0,0.28,0.0,,,0,0.36,-1,1,7.0,0.5,a,
 E0,2026-12-19,Bournemouth,Ryan Christie,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,s,Suspended until 5 Jan
@@ -10253,7 +10253,7 @@ E0,2026-12-19,Hull,Thimothée Lo-Tutala,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,H
 E0,2026-12-19,Hull,John Egan,DEF,82,0,0,0.0,0.0,,,0,2.06,-3,5,2.0,10.2,a,
 E0,2026-12-19,Hull,Charlie Hughes,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-19,Hull,Semi Ajayi,DEF,90,0,0,0.0,0.07,,,0,2.19,0,3,2.0,0.6,a,
-E0,2026-12-19,Hull,Lewie Coyle,DEF,45,0,0,0.0,0.02,,,0,0.78,4,3,0.0,4.1,i,Concussion - Expected back 2 Jan
+E0,2026-12-19,Hull,Lewie Coyle,DEF,45,0,0,0.0,0.02,,,0,0.78,4,3,0.0,4.1,d,Concussion - 75% chance of playing
 E0,2026-12-19,Hull,Cody Drameh,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Genoa permanently
 E0,2026-12-19,Hull,Ryan Giles,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-19,Hull,Matty Jacob,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Newport County on loan until January
@@ -10444,7 +10444,7 @@ E0,2026-12-20,Nott'm Forest,Matz Sels,GK,90,0,0,0.0,0.0,,,2,0.81,12,0,0.0,0.0,a,
 E0,2026-12-20,Nott'm Forest,John Victor Maciel Furtado,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-20,Nott'm Forest,Neco Williams,DEF,6,0,0,0.0,0.01,,,0,0.22,3,0,0.0,0.5,a,
 E0,2026-12-20,Nott'm Forest,Felipe Rodrigues da Silva,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined West Ham on loan for the rest of the season
-E0,2026-12-20,Nott'm Forest,Nikola Milenković,DEF,90,0,1,0.32,0.1,,,0,0.81,23,9,6.0,20.6,a,
+E0,2026-12-20,Nott'm Forest,Nikola Milenković,DEF,90,0,1,0.32,0.1,,,0,0.81,23,9,6.0,20.6,d,Ankle injury - 75% chance of playing
 E0,2026-12-20,Nott'm Forest,Murillo Costa dos Santos,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-20,Nott'm Forest,Ola Aina,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-20,Nott'm Forest,Jair Paula da Cunha Filho,DEF,90,0,0,0.1,0.02,,,0,0.81,6,7,4.0,1.7,a,
@@ -10616,8 +10616,8 @@ E0,2026-12-20,Brighton,José María Andrés Baixauli,MID,90,0,1,0.0,0.05,,,0,1.1
 E0,2026-12-20,Ipswich,Zian Flemming,FWD,62,0,0,0.0,0.01,,,0,1.9,4,2,0.0,0.5,a,
 E0,2026-12-19,Leeds,Melvin Bard,DEF,28,0,0,0.0,0.3,,,0,0.07,7,2,2.0,12.9,a,
 E0,2026-12-19,Hull,Sorba Thomas,MID,45,0,0,0.0,0.0,,,0,0.78,-3,0,0.0,0.3,a,
-E0,2026-12-20,Crystal Palace,Ben Chilwell,DEF,79,0,0,0.0,0.0,,,0,0.9,9,6,0.0,0.8,d,Calf injury - 50% chance of playing
-E0,2026-12-20,Crystal Palace,Quinten Timber,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Ankle injury - Expected back 2 Jan
+E0,2026-12-20,Crystal Palace,Ben Chilwell,DEF,79,0,0,0.0,0.0,,,0,0.9,9,6,0.0,0.8,i,Calf injury - Expected back 24 Jan
+E0,2026-12-20,Crystal Palace,Quinten Timber,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Ankle injury - 50% chance of playing
 E0,2026-12-19,Hull,Christos Mouzakitis,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-20,Sunderland,Malick Fofana,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-20,Crystal Palace,Darío Osorio,MID,45,2,0,0.55,0.05,,,0,0.13,38,3,52.0,10.9,a,
@@ -10731,7 +10731,7 @@ E0,2026-12-26,Bournemouth,Marcus Tavernier,MID,90,0,0,0.0,0.4,,,0,1.34,18,10,2.0
 E0,2026-12-26,Bournemouth,Alex Scott,MID,80,0,0,0.0,0.03,,,0,1.11,19,10,6.0,12.5,a,
 E0,2026-12-26,Bournemouth,Justin Kluivert,MID,61,0,0,0.06,0.19,,,0,1.11,19,4,11.0,20.7,a,
 E0,2026-12-26,Bournemouth,Lewis Cook,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
-E0,2026-12-26,Bournemouth,Ben Gannon-Doak,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
+E0,2026-12-26,Bournemouth,Ben Gannon-Doak,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Concussion - Expected back 5 Jan
 E0,2026-12-26,Bournemouth,Tyler Adams,MID,90,0,0,0.0,0.18,,,0,1.34,17,14,0.0,16.9,a,
 E0,2026-12-26,Bournemouth,David Brooks,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-26,Bournemouth,Ryan Christie,MID,9,0,0,0.05,0.04,,,0,0.22,3,0,5.0,2.3,s,Suspended until 5 Jan
@@ -10939,7 +10939,7 @@ E0,2026-12-26,Hull,Thimothée Lo-Tutala,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,H
 E0,2026-12-26,Hull,John Egan,DEF,90,1,0,1.21,0.0,,,0,2.91,17,7,37.0,10.3,a,
 E0,2026-12-26,Hull,Charlie Hughes,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-26,Hull,Semi Ajayi,DEF,90,0,0,0.0,0.01,,,0,2.91,5,12,0.0,0.3,a,
-E0,2026-12-26,Hull,Lewie Coyle,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Concussion - Expected back 2 Jan
+E0,2026-12-26,Hull,Lewie Coyle,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Concussion - 75% chance of playing
 E0,2026-12-26,Hull,Cody Drameh,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Genoa permanently
 E0,2026-12-26,Hull,Ryan Giles,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-26,Hull,Matty Jacob,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Newport County on loan until January
@@ -11130,7 +11130,7 @@ E0,2026-12-27,Nott'm Forest,Matz Sels,GK,90,0,0,0.0,0.0,,,2,0.62,5,0,0.0,0.0,a,
 E0,2026-12-27,Nott'm Forest,John Victor Maciel Furtado,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-27,Nott'm Forest,Neco Williams,DEF,45,0,0,0.0,0.04,,,0,0.38,2,3,0.0,19.3,a,
 E0,2026-12-27,Nott'm Forest,Felipe Rodrigues da Silva,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined West Ham on loan for the rest of the season
-E0,2026-12-27,Nott'm Forest,Nikola Milenković,DEF,24,0,0,0.0,0.0,,,0,0.14,4,1,0.0,0.2,a,
+E0,2026-12-27,Nott'm Forest,Nikola Milenković,DEF,24,0,0,0.0,0.0,,,0,0.14,4,1,0.0,0.2,d,Ankle injury - 75% chance of playing
 E0,2026-12-27,Nott'm Forest,Murillo Costa dos Santos,DEF,90,0,0,0.03,0.02,,,0,0.62,6,7,5.0,2.3,a,
 E0,2026-12-27,Nott'm Forest,Ola Aina,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-27,Nott'm Forest,Jair Paula da Cunha Filho,DEF,65,0,0,0.0,0.01,,,0,0.48,5,9,2.0,0.8,a,
@@ -11302,8 +11302,8 @@ E0,2026-12-26,Brighton,José María Andrés Baixauli,MID,80,0,0,0.3,0.03,,,0,0.0
 E0,2026-12-26,Ipswich,Zian Flemming,FWD,66,0,0,0.0,0.0,,,0,0.7,7,1,0.0,1.4,a,
 E0,2026-12-26,Leeds,Melvin Bard,DEF,61,0,0,0.0,0.01,,,0,1.15,-6,3,0.0,2.8,a,
 E0,2026-12-26,Hull,Sorba Thomas,MID,90,0,1,0.03,0.28,,,0,2.91,30,10,5.0,29.5,a,
-E0,2026-12-27,Crystal Palace,Ben Chilwell,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Calf injury - 50% chance of playing
-E0,2026-12-27,Crystal Palace,Quinten Timber,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Ankle injury - Expected back 2 Jan
+E0,2026-12-27,Crystal Palace,Ben Chilwell,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Calf injury - Expected back 24 Jan
+E0,2026-12-27,Crystal Palace,Quinten Timber,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Ankle injury - 50% chance of playing
 E0,2026-12-26,Hull,Christos Mouzakitis,MID,3,0,0,0.0,0.0,,,0,0.14,3,2,0.0,0.0,a,
 E0,2026-12-26,Sunderland,Malick Fofana,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-27,Crystal Palace,Darío Osorio,MID,86,0,0,0.05,0.27,,,0,1.33,8,8,2.0,24.2,a,
@@ -11422,7 +11422,7 @@ E0,2026-12-30,Bournemouth,Marcus Tavernier,MID,27,0,0,0.04,0.3,,,0,0.38,11,6,5.0
 E0,2026-12-30,Bournemouth,Alex Scott,MID,28,0,0,0.0,0.01,,,0,0.38,7,4,2.0,2.6,a,
 E0,2026-12-30,Bournemouth,Justin Kluivert,MID,90,1,1,0.87,0.04,,,0,0.65,35,7,30.0,7.3,a,
 E0,2026-12-30,Bournemouth,Lewis Cook,MID,90,0,0,0.03,0.07,,,0,0.65,15,9,2.0,26.9,a,
-E0,2026-12-30,Bournemouth,Ben Gannon-Doak,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
+E0,2026-12-30,Bournemouth,Ben Gannon-Doak,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Concussion - Expected back 5 Jan
 E0,2026-12-30,Bournemouth,Tyler Adams,MID,90,0,0,0.02,0.04,,,0,0.65,21,16,2.0,28.7,a,
 E0,2026-12-30,Bournemouth,David Brooks,MID,28,1,0,0.86,0.01,,,0,0.38,23,2,25.0,3.8,a,
 E0,2026-12-30,Bournemouth,Ryan Christie,MID,61,0,0,0.04,0.39,,,0,0.27,14,9,11.0,30.1,s,Suspended until 5 Jan
@@ -11630,7 +11630,7 @@ E0,2026-12-29,Hull,Thimothée Lo-Tutala,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,H
 E0,2026-12-29,Hull,John Egan,DEF,68,0,0,0.0,0.0,,,0,2.08,-3,6,0.0,0.1,a,
 E0,2026-12-29,Hull,Charlie Hughes,DEF,45,0,0,0.0,0.0,,,0,0.55,0,7,0.0,1.2,a,
 E0,2026-12-29,Hull,Semi Ajayi,DEF,90,0,0,0.0,0.0,,,0,2.31,-16,6,0.0,0.0,a,
-E0,2026-12-29,Hull,Lewie Coyle,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Concussion - Expected back 2 Jan
+E0,2026-12-29,Hull,Lewie Coyle,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Concussion - 75% chance of playing
 E0,2026-12-29,Hull,Cody Drameh,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Genoa permanently
 E0,2026-12-29,Hull,Ryan Giles,DEF,90,0,0,0.0,0.06,,,0,2.31,-8,4,0.0,15.2,a,
 E0,2026-12-29,Hull,Matty Jacob,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Newport County on loan until January
@@ -11821,7 +11821,7 @@ E0,2026-12-30,Nott'm Forest,Matz Sels,GK,90,0,0,0.0,0.01,,,5,1.49,18,0,0.0,0.0,a
 E0,2026-12-30,Nott'm Forest,John Victor Maciel Furtado,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-30,Nott'm Forest,Neco Williams,DEF,90,0,1,0.12,0.05,,,0,1.49,21,9,39.0,23.5,a,
 E0,2026-12-30,Nott'm Forest,Felipe Rodrigues da Silva,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined West Ham on loan for the rest of the season
-E0,2026-12-30,Nott'm Forest,Nikola Milenković,DEF,90,0,0,0.0,0.01,,,0,1.49,-2,12,0.0,0.3,a,
+E0,2026-12-30,Nott'm Forest,Nikola Milenković,DEF,90,0,0,0.0,0.01,,,0,1.49,-2,12,0.0,0.3,d,Ankle injury - 75% chance of playing
 E0,2026-12-30,Nott'm Forest,Murillo Costa dos Santos,DEF,90,0,0,0.17,0.05,,,0,1.49,5,9,29.0,4.6,a,
 E0,2026-12-30,Nott'm Forest,Ola Aina,DEF,9,0,0,0.0,0.0,,,0,0.08,3,2,0.0,0.1,a,
 E0,2026-12-30,Nott'm Forest,Jair Paula da Cunha Filho,DEF,90,0,0,0.3,0.02,,,0,1.49,-1,7,9.0,1.8,a,
@@ -11993,8 +11993,8 @@ E0,2026-12-29,Brighton,José María Andrés Baixauli,MID,90,0,0,0.0,0.05,,,0,2.2
 E0,2026-12-30,Ipswich,Zian Flemming,FWD,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-29,Leeds,Melvin Bard,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-29,Hull,Sorba Thomas,MID,45,0,0,0.0,0.0,,,0,1.76,-2,6,0.0,1.3,a,
-E0,2026-12-30,Crystal Palace,Ben Chilwell,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Calf injury - 50% chance of playing
-E0,2026-12-30,Crystal Palace,Quinten Timber,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Ankle injury - Expected back 2 Jan
+E0,2026-12-30,Crystal Palace,Ben Chilwell,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Calf injury - Expected back 24 Jan
+E0,2026-12-30,Crystal Palace,Quinten Timber,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Ankle injury - 50% chance of playing
 E0,2026-12-29,Hull,Christos Mouzakitis,MID,14,0,0,0.0,0.03,,,0,0.18,4,1,0.0,6.3,a,
 E0,2026-12-30,Sunderland,Malick Fofana,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-30,Crystal Palace,Darío Osorio,MID,70,0,0,0.0,0.04,,,0,1.34,10,6,2.0,0.7,a,

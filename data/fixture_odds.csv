@@ -1,11 +1,40 @@
 Div,Date,Home,Away,HG,AG,HST,AST,OH,OD,OA
-E0,2026-12-29,Hull,Leeds,,,,,4.75,3.6,1.8
-E0,2026-12-29,Tottenham,Brighton,,,,,3.2,3.4,2.25
-E0,2026-12-29,Everton,Man City,,,,,5.0,4.33,1.57
-E0,2026-12-30,Coventry,Brentford,,,,,4.2,4.1,1.75
-E0,2026-12-30,Crystal Palace,Bournemouth,,,,,3.6,3.75,2.0
-E0,2026-12-30,Fulham,Arsenal,,,,,6.5,4.33,1.5
-E0,2026-12-30,Man United,Sunderland,,,,,1.57,4.33,5.5
-E0,2026-12-30,Newcastle,Nott'm Forest,,,,,2.1,3.5,3.4
-E0,2026-12-30,Aston Villa,Liverpool,,,,,2.55,3.8,2.5
-E0,2026-12-30,Ipswich,Chelsea,,,,,5.25,4.33,1.6
+E0,2027-01-01,Leeds,Everton,,,,,1.8,3.5,4.75
+E0,2027-01-02,Brighton,Man United,,,,,1.83,4.0,3.9
+E0,2027-01-02,Arsenal,Ipswich,,,,,1.17,8.0,15.0
+E0,2027-01-02,Brentford,Crystal Palace,,,,,1.57,4.33,5.5
+E0,2027-01-02,Liverpool,Coventry,,,,,1.25,6.25,12.0
+E0,2027-01-02,Nott'm Forest,Fulham,,,,,1.9,3.5,4.1
+E0,2027-01-02,Sunderland,Hull,,,,,2.0,3.3,4.0
+E0,2027-01-02,Bournemouth,Aston Villa,,,,,2.25,3.7,2.9
+E0,2027-01-03,Chelsea,Newcastle,,,,,1.75,4.1,4.2
+E0,2027-01-03,Man City,Tottenham,,,,,1.65,4.2,5.0
+F1,2027-01-02,Brest,Marseille,,,,,2.7,3.6,2.45
+F1,2027-01-02,Lorient,Auxerre,,,,,1.7,3.6,5.25
+F1,2027-01-02,Monaco,Nice,,,,,1.91,3.7,3.9
+F1,2027-01-02,Toulouse,Angers,,,,,1.5,4.33,6.5
+F1,2027-01-02,Troyes,Rennes,,,,,3.75,3.6,1.95
+F1,2027-01-03,Le Mans,Lyon,,,,,3.9,3.4,2.0
+F1,2027-01-03,Lille,Strasbourg,,,,,1.91,3.4,4.2
+F1,2027-01-03,Paris FC,Le Havre,,,,,1.33,5.25,9.0
+F1,2027-01-03,Lens,Paris SG,,,,,5.25,4.2,1.6
+I1,2027-01-02,Cagliari,Genoa,,,,,2.7,3.0,2.88
+I1,2027-01-02,Fiorentina,Lazio,,,,,3.6,3.9,1.91
+I1,2027-01-02,Torino,Venezia,,,,,2.25,3.25,3.3
+I1,2027-01-02,Roma,Frosinone,,,,,1.45,5.0,6.0
+I1,2027-01-02,Monza,Milan,,,,,4.75,3.7,1.75
+I1,2027-01-03,Inter,Sassuolo,,,,,1.22,7.0,11.0
+I1,2027-01-03,Como,Lecce,,,,,1.25,6.0,11.0
+I1,2027-01-03,Udinese,Atalanta,,,,,3.4,3.6,2.1
+I1,2027-01-03,Parma,Napoli,,,,,8.0,4.75,1.4
+I1,2027-01-03,Bologna,Juventus,,,,,4.1,3.4,1.95
+SP1,2027-01-02,Vallecano,Ath Madrid,,,,,5.0,4.0,1.67
+SP1,2027-01-02,Levante,Valencia,,,,,2.6,3.3,2.7
+SP1,2027-01-02,Sociedad,Osasuna,,,,,1.6,4.33,5.0
+SP1,2027-01-02,Espanol,Barcelona,,,,,12.0,9.0,1.17
+SP1,2027-01-03,Villarreal,Sevilla,,,,,1.9,3.9,3.75
+SP1,2027-01-03,Real Madrid,Getafe,,,,,1.09,11.0,23.0
+SP1,2027-01-03,Malaga,Elche,,,,,2.55,3.4,2.7
+SP1,2027-01-03,Santander,Ath Bilbao,,,,,4.5,4.1,1.7
+SP1,2027-01-03,Celta,La Coruna,,,,,1.91,3.4,4.2
+SP1,2027-01-04,Betis,Alaves,,,,,1.7,3.9,4.75
