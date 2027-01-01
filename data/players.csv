@@ -100,7 +100,7 @@ E0,2026-08-23,Bournemouth,Tyler Adams,MID,15,0,0,0.0,0.0,,,0,0.31,4,3,0.0,0.6,a,
 E0,2026-08-23,Bournemouth,David Brooks,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-08-23,Bournemouth,Ryan Christie,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,s,Suspended until 5 Jan
 E0,2026-08-23,Bournemouth,Alex Tóth,MID,15,0,0,0.0,0.0,,,0,0.31,5,2,0.0,0.6,i,Hamstring injury - Unknown return date
-E0,2026-08-23,Bournemouth,Amine Adli,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
+E0,2026-08-23,Bournemouth,Amine Adli,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Illness - 75% chance of playing
 E0,2026-08-23,Bournemouth,Junior Kroupi,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-08-23,Bournemouth,Francisco Evanilson de Lima Barbosa,FWD,74,0,1,0.0,0.21,,,0,1.94,17,8,2.0,11.9,a,
 E0,2026-08-23,Bournemouth,Enes Ünal,FWD,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Getafe permanently
@@ -253,10 +253,10 @@ E0,2026-08-22,Everton,Jordan Pickford,GK,90,0,0,0.0,0.02,,,4,1.96,34,0,0.0,0.0,a
 E0,2026-08-22,Everton,Mark Travers,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-08-22,Everton,Tom King,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-08-22,Everton,James Tarkowski,DEF,90,0,0,0.05,0.0,,,0,1.96,25,9,4.0,0.8,a,
-E0,2026-08-22,Everton,Jarrad Branthwaite,DEF,90,0,0,0.0,0.01,,,0,1.96,27,8,6.0,0.8,a,
+E0,2026-08-22,Everton,Jarrad Branthwaite,DEF,90,0,0,0.0,0.01,,,0,1.96,27,8,6.0,0.8,d,Leg injury - 75% chance of playing
 E0,2026-08-22,Everton,Michael Keane,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-08-22,Everton,Jake O'Brien,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
-E0,2026-08-22,Everton,Vitalii Mykolenko,DEF,90,0,0,0.0,0.05,,,0,1.96,27,4,2.0,13.8,a,
+E0,2026-08-22,Everton,Vitalii Mykolenko,DEF,90,0,0,0.0,0.05,,,0,1.96,27,4,2.0,13.8,s,Suspended until 16 Jan
 E0,2026-08-22,Everton,Nathan Patterson,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Torino permanently
 E0,2026-08-22,Everton,Adam Aznou,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Malaga on loan for the rest of the season
 E0,2026-08-22,Everton,Kiernan Dewsbury-Hall,MID,90,1,0,0.12,0.17,,,0,1.92,40,8,27.0,28.3,a,
@@ -290,7 +290,7 @@ E0,2026-08-24,Fulham,Kevin Santos Lopes de Macedo,MID,17,0,0,0.0,0.01,,,0,0.03,2
 E0,2026-08-24,Fulham,Oscar Bobb,MID,66,0,0,0.0,0.26,,,0,2.21,10,6,6.0,13.8,i,Groin injury - Expected back 16 Jan
 E0,2026-08-24,Fulham,Sander Berge,MID,72,0,0,0.03,0.03,,,0,2.21,14,4,7.0,23.1,a,
 E0,2026-08-24,Fulham,Tom Cairney,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
-E0,2026-08-22,Ipswich,Saša Lukić,MID,90,0,1,0.0,0.02,,,0,0.66,22,6,2.0,14.8,d,Unspecified injury - 75% chance of playing
+E0,2026-08-22,Ipswich,Saša Lukić,MID,90,0,1,0.0,0.02,,,0,0.66,22,6,2.0,14.8,d,Hamstring injury - 50% chance of playing
 E0,2026-08-24,Fulham,Josh King,MID,90,1,0,0.17,0.04,,,0,2.24,34,8,41.0,15.6,i,Ankle injury - Expected back 16 Jan
 E0,2026-08-24,Fulham,Ryan Sessegnon,DEF,17,0,0,0.03,0.0,,,0,0.03,7,1,19.0,0.5,i,Thigh injury - Unknown return date
 E0,2026-08-24,Fulham,Harrison Reed,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
@@ -303,7 +303,7 @@ E0,2026-08-22,Hull,Thimothée Lo-Tutala,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,H
 E0,2026-08-22,Hull,John Egan,DEF,90,0,0,0.0,0.0,,,0,1.83,27,21,2.0,0.1,a,
 E0,2026-08-22,Hull,Charlie Hughes,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-08-22,Hull,Semi Ajayi,DEF,63,1,0,0.52,0.0,,,0,0.86,39,7,35.0,0.2,a,
-E0,2026-08-22,Hull,Lewie Coyle,DEF,69,0,0,0.0,0.01,,,0,1.16,23,2,0.0,11.3,d,Concussion - 75% chance of playing
+E0,2026-08-22,Hull,Lewie Coyle,DEF,69,0,0,0.0,0.01,,,0,1.16,23,2,0.0,11.3,a,
 E0,2026-08-22,Hull,Cody Drameh,DEF,20,0,0,0.05,0.0,,,0,0.67,4,3,1.0,0.0,u,Has joined Genoa permanently
 E0,2026-08-22,Hull,Ryan Giles,DEF,84,0,0,0.02,0.07,,,0,1.76,24,6,4.0,18.8,a,
 E0,2026-08-22,Hull,Matty Jacob,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Newport County on loan until January
@@ -379,9 +379,9 @@ E0,2026-08-23,Liverpool,Freddie Woodman,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-08-23,Liverpool,Armin Pecsi,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined TSV Hartberg on loan for the rest of the season
 E0,2026-08-23,Liverpool,Vitezslav Jaros,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Knee injury - Unknown return date
 E0,2026-08-23,Liverpool,Harvey Davies,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
-E0,2026-08-23,Liverpool,Virgil van Dijk,DEF,90,0,0,0.25,0.01,,,0,1.58,8,11,24.0,1.6,d,Knee injury - 50% chance of playing
+E0,2026-08-23,Liverpool,Virgil van Dijk,DEF,90,0,0,0.25,0.01,,,0,1.58,8,11,24.0,1.6,d,Knee injury - 25% chance of playing
 E0,2026-08-23,Liverpool,Jeremie Frimpong,DEF,90,0,0,0.01,0.09,,,0,1.58,3,2,10.0,37.8,a,
-E0,2026-08-23,Liverpool,Milos Kerkez,DEF,90,0,0,0.02,0.02,,,0,1.58,3,7,12.0,13.8,a,
+E0,2026-08-23,Liverpool,Milos Kerkez,DEF,90,0,0,0.02,0.02,,,0,1.58,3,7,12.0,13.8,d,Illness - 75% chance of playing
 E0,2026-08-23,Liverpool,Joe Gomez,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-08-23,Liverpool,Conor Bradley,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Knee injury - Unknown return date
 E0,2026-08-23,Liverpool,Wellity Lucky,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
@@ -394,7 +394,7 @@ E0,2026-08-23,Liverpool,Cody Gakpo,MID,90,1,0,0.3,0.15,,,0,1.58,33,12,37.0,34.0,
 E0,2026-08-23,Liverpool,Dominik Szoboszlai,MID,90,1,0,0.85,0.27,,,0,1.58,29,7,21.0,47.1,a,
 E0,2026-08-23,Liverpool,Rio Ngumoha,MID,62,0,0,0.04,0.02,,,0,0.51,9,3,5.0,6.0,a,
 E0,2026-08-23,Liverpool,Federico Chiesa,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
-E0,2026-08-23,Liverpool,Ryan Gravenberch,MID,77,0,1,0.06,0.05,,,0,1.1,26,11,4.0,16.0,i,Foot injury - Unknown return date
+E0,2026-08-23,Liverpool,Ryan Gravenberch,MID,77,0,1,0.06,0.05,,,0,1.1,26,11,4.0,16.0,d,Foot injury - 50% chance of playing
 E0,2026-08-23,Liverpool,Alexis Mac Allister,MID,27,0,0,0.0,0.01,,,0,1.07,9,3,0.0,1.4,a,
 E0,2026-08-23,Liverpool,Curtis Jones,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Internazionale permanently
 E0,2026-08-23,Liverpool,Endo Wataru,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Muscular injury - Expected back 30 Jan
@@ -506,7 +506,7 @@ E0,2026-08-22,Nott'm Forest,Tyler Bindon,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u
 E0,2026-08-22,Nott'm Forest,Morgan Gibbs-White,MID,90,0,0,0.13,0.06,,,0,0.47,10,3,16.0,9.3,a,
 E0,2026-08-23,Man City,Elliot Anderson,MID,62,0,0,0.0,0.25,,,0,0.55,14,6,0.0,20.8,a,
 E0,2026-08-22,Nott'm Forest,Callum Hudson-Odoi,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
-E0,2026-08-22,Nott'm Forest,Dan Ndoye,MID,61,0,0,0.0,0.0,,,0,0.25,5,3,0.0,2.5,d,Thigh injury - 25% chance of playing
+E0,2026-08-22,Nott'm Forest,Dan Ndoye,MID,61,0,0,0.0,0.0,,,0,0.25,5,3,0.0,2.5,d,Hip injury - 25% chance of playing
 E0,2026-08-22,Nott'm Forest,Omari Hutchinson,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined AC Milan on loan for the rest of the season
 E0,2026-08-22,Nott'm Forest,Dilane Bakwa,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Lille on loan for the rest of the season
 E0,2026-08-22,Nott'm Forest,James McAtee,MID,73,0,0,0.0,0.16,,,0,0.34,18,8,0.0,42.5,a,
@@ -564,14 +564,14 @@ E0,2026-08-22,Sunderland,Jenson Seelt,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Ha
 E0,2026-08-22,Sunderland,Leo Fuhr Hjelde,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined KV Mechelen on loan for the rest of the season
 E0,2026-08-22,Sunderland,Luke O'Nien,DEF,66,0,0,0.01,0.01,,,0,1.69,1,5,4.0,1.4,a,
 E0,2026-08-22,Sunderland,Arthur Masuaku,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Konyaspor permanently
-E0,2026-08-22,Sunderland,Thomas Meunier,DEF,90,0,0,0.08,0.08,,,0,1.8,5,4,11.0,5.3,d,Muscular injury - 25% chance of playing
+E0,2026-08-22,Sunderland,Thomas Meunier,DEF,90,0,0,0.08,0.08,,,0,1.8,5,4,11.0,5.3,d,Muscular injury - 50% chance of playing
 E0,2026-08-22,Sunderland,Enzo Le Fée,MID,79,0,0,0.0,0.03,,,0,1.69,13,2,0.0,9.9,a,
 E0,2026-08-22,Sunderland,Habib Diarra,MID,10,0,0,0.03,0.0,,,0,0.1,3,0,2.0,0.6,d,Unspecified injury - 50% chance of playing
 E0,2026-08-22,Sunderland,Granit Xhaka,MID,90,0,1,0.0,0.09,,,0,1.8,31,13,0.0,31.4,i,Calf injury - Unknown return date
 E0,2026-08-22,Sunderland,Noah Sadiki,MID,90,0,0,0.06,0.03,,,0,1.8,18,2,25.0,32.1,a,
 E0,2026-08-22,Sunderland,Simon Adingra,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Ajax on loan for the rest of the season
-E0,2026-08-22,Sunderland,Romaine Mundle,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Knee injury - Expected back 2 Jan
-E0,2026-08-22,Sunderland,Chris Rigg,MID,10,0,0,0.0,0.0,,,0,0.1,3,1,0.0,0.3,d,Unspecified injury - 50% chance of playing
+E0,2026-08-22,Sunderland,Romaine Mundle,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Knee injury - 50% chance of playing
+E0,2026-08-22,Sunderland,Chris Rigg,MID,10,0,0,0.0,0.0,,,0,0.1,3,1,0.0,0.3,d,Unspecified injury - 75% chance of playing
 E0,2026-08-22,Sunderland,Chemsdine Talbi,MID,31,0,0,0.0,0.0,,,0,0.14,1,2,0.0,0.9,i,Hamstring injury - Expected back 16 Jan
 E0,2026-08-22,Sunderland,Djiamgone Jocelin Ta Bi,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-08-22,Sunderland,Nilson Angulo,MID,58,1,0,0.15,0.01,,,0,1.66,23,7,16.0,3.3,a,
@@ -599,7 +599,7 @@ E0,2026-08-22,Hull,Konstantinos Tzolakis,GK,90,0,0,0.0,0.0,,,5,1.83,41,0,0.0,0.0
 E0,2026-08-23,Bournemouth,Juanlu Sánchez,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Ankle injury - Unknown return date
 E0,2026-08-22,Hull,Jens Hjertø-Dahl,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-08-21,Coventry,Caleb Yirenkyi,MID,61,0,0,0.0,0.0,,,0,1.56,2,3,0.0,3.1,a,
-E0,2026-08-22,Hull,Elliot Stroud,MID,70,0,0,0.0,0.03,,,0,1.16,11,6,0.0,4.8,i,Calf injury - Unknown return date
+E0,2026-08-22,Hull,Elliot Stroud,MID,70,0,0,0.0,0.03,,,0,1.16,11,6,0.0,4.8,d,Calf injury - 50% chance of playing
 E0,2026-08-22,Crystal Palace,Takehiro Tomiyasu,DEF,18,0,0,0.0,0.01,,,0,0.14,3,1,0.0,2.4,a,
 E0,2026-08-22,Tottenham,Mykhailo Mudryk,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Ankle injury - Unknown return date
 E0,2026-08-23,Liverpool,Ronald Araujo,DEF,20,0,0,0.0,0.03,,,0,0.54,3,4,0.0,1.2,a,
@@ -710,7 +710,7 @@ E0,2026-08-29,Bournemouth,Tyler Adams,MID,21,0,0,0.0,0.0,,,0,0.16,4,3,0.0,1.3,a,
 E0,2026-08-29,Bournemouth,David Brooks,MID,9,0,0,0.0,0.01,,,0,0.16,3,0,0.0,1.6,a,
 E0,2026-08-29,Bournemouth,Ryan Christie,MID,3,0,0,0.0,0.0,,,0,0.13,5,2,0.0,0.3,s,Suspended until 5 Jan
 E0,2026-08-29,Bournemouth,Alex Tóth,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Hamstring injury - Unknown return date
-E0,2026-08-29,Bournemouth,Amine Adli,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
+E0,2026-08-29,Bournemouth,Amine Adli,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Illness - 75% chance of playing
 E0,2026-08-29,Bournemouth,Junior Kroupi,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-08-29,Bournemouth,Francisco Evanilson de Lima Barbosa,FWD,80,0,1,0.58,0.04,,,0,1.67,11,3,22.0,22.2,a,
 E0,2026-08-29,Bournemouth,Enes Ünal,FWD,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Getafe permanently
@@ -863,10 +863,10 @@ E0,2026-08-29,Everton,Jordan Pickford,GK,90,0,0,0.0,0.0,,,4,2.16,22,0,0.0,0.0,a,
 E0,2026-08-29,Everton,Mark Travers,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-08-29,Everton,Tom King,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-08-29,Everton,James Tarkowski,DEF,90,1,0,0.1,0.01,,,0,2.16,27,10,19.0,11.3,a,
-E0,2026-08-29,Everton,Jarrad Branthwaite,DEF,90,0,0,0.09,0.01,,,0,2.16,6,12,33.0,1.5,a,
+E0,2026-08-29,Everton,Jarrad Branthwaite,DEF,90,0,0,0.09,0.01,,,0,2.16,6,12,33.0,1.5,d,Leg injury - 75% chance of playing
 E0,2026-08-29,Everton,Michael Keane,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-08-29,Everton,Jake O'Brien,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
-E0,2026-08-29,Everton,Vitalii Mykolenko,DEF,90,0,0,0.0,0.01,,,0,2.16,7,12,0.0,1.0,a,
+E0,2026-08-29,Everton,Vitalii Mykolenko,DEF,90,0,0,0.0,0.01,,,0,2.16,7,12,0.0,1.0,s,Suspended until 16 Jan
 E0,2026-08-29,Everton,Nathan Patterson,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Torino permanently
 E0,2026-08-29,Everton,Adam Aznou,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Malaga on loan for the rest of the season
 E0,2026-08-29,Everton,Kiernan Dewsbury-Hall,MID,90,0,0,0.06,0.16,,,0,2.16,24,10,9.0,52.3,a,
@@ -900,7 +900,7 @@ E0,2026-08-30,Fulham,Kevin Santos Lopes de Macedo,MID,7,0,0,0.0,0.04,,,0,0.17,2,
 E0,2026-08-30,Fulham,Oscar Bobb,MID,67,0,0,0.0,0.01,,,0,0.26,8,5,6.0,12.4,i,Groin injury - Expected back 16 Jan
 E0,2026-08-30,Fulham,Sander Berge,MID,82,0,0,0.0,0.2,,,0,1.85,14,2,2.0,27.9,a,
 E0,2026-08-30,Fulham,Tom Cairney,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
-E0,2026-08-30,Ipswich,Saša Lukić,MID,72,0,0,0.02,0.02,,,0,3.91,11,11,2.0,11.9,d,Unspecified injury - 75% chance of playing
+E0,2026-08-30,Ipswich,Saša Lukić,MID,72,0,0,0.02,0.02,,,0,3.91,11,11,2.0,11.9,d,Hamstring injury - 50% chance of playing
 E0,2026-08-30,Fulham,Josh King,MID,90,0,0,0.47,0.03,,,0,2.02,8,4,21.0,4.5,i,Ankle injury - Expected back 16 Jan
 E0,2026-08-30,Fulham,Ryan Sessegnon,DEF,22,0,0,0.02,0.12,,,0,1.77,3,1,8.0,11.0,i,Thigh injury - Unknown return date
 E0,2026-08-30,Fulham,Harrison Reed,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
@@ -913,7 +913,7 @@ E0,2026-08-29,Hull,Thimothée Lo-Tutala,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,H
 E0,2026-08-29,Hull,John Egan,DEF,90,0,0,0.0,0.0,,,0,1.29,25,13,0.0,0.4,a,
 E0,2026-08-29,Hull,Charlie Hughes,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-08-29,Hull,Semi Ajayi,DEF,90,0,0,0.0,0.0,,,0,1.29,24,7,0.0,0.8,a,
-E0,2026-08-29,Hull,Lewie Coyle,DEF,45,0,0,0.0,0.0,,,0,1.09,2,4,0.0,0.3,d,Concussion - 75% chance of playing
+E0,2026-08-29,Hull,Lewie Coyle,DEF,45,0,0,0.0,0.0,,,0,1.09,2,4,0.0,0.3,a,
 E0,2026-08-29,Hull,Cody Drameh,DEF,45,0,0,0.0,0.0,,,0,0.2,4,3,0.0,0.4,u,Has joined Genoa permanently
 E0,2026-08-29,Hull,Ryan Giles,DEF,90,0,0,0.0,0.07,,,0,1.29,21,2,2.0,15.0,a,
 E0,2026-08-29,Hull,Matty Jacob,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Newport County on loan until January
@@ -989,9 +989,9 @@ E0,2026-08-29,Liverpool,Freddie Woodman,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-08-29,Liverpool,Armin Pecsi,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined TSV Hartberg on loan for the rest of the season
 E0,2026-08-29,Liverpool,Vitezslav Jaros,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Knee injury - Unknown return date
 E0,2026-08-29,Liverpool,Harvey Davies,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
-E0,2026-08-29,Liverpool,Virgil van Dijk,DEF,90,0,0,0.0,0.03,,,0,2.3,5,7,2.0,4.3,d,Knee injury - 50% chance of playing
+E0,2026-08-29,Liverpool,Virgil van Dijk,DEF,90,0,0,0.0,0.03,,,0,2.3,5,7,2.0,4.3,d,Knee injury - 25% chance of playing
 E0,2026-08-29,Liverpool,Jeremie Frimpong,DEF,70,0,0,0.0,0.02,,,0,2.23,9,6,4.0,13.8,a,
-E0,2026-08-29,Liverpool,Milos Kerkez,DEF,70,0,0,0.0,0.01,,,0,2.23,9,8,0.0,12.8,a,
+E0,2026-08-29,Liverpool,Milos Kerkez,DEF,70,0,0,0.0,0.01,,,0,2.23,9,8,0.0,12.8,d,Illness - 75% chance of playing
 E0,2026-08-29,Liverpool,Joe Gomez,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-08-29,Liverpool,Conor Bradley,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Knee injury - Unknown return date
 E0,2026-08-29,Liverpool,Wellity Lucky,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
@@ -1004,7 +1004,7 @@ E0,2026-08-29,Liverpool,Cody Gakpo,MID,70,0,1,0.0,0.65,,,0,2.23,21,3,6.0,27.8,d,
 E0,2026-08-29,Liverpool,Dominik Szoboszlai,MID,90,0,0,0.16,0.17,,,0,2.3,24,13,4.0,40.7,a,
 E0,2026-08-29,Liverpool,Rio Ngumoha,MID,19,0,0,0.0,0.03,,,0,0.07,5,0,2.0,1.3,a,
 E0,2026-08-29,Liverpool,Federico Chiesa,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
-E0,2026-08-29,Liverpool,Ryan Gravenberch,MID,19,0,0,0.0,0.01,,,0,0.07,7,1,0.0,12.1,i,Foot injury - Unknown return date
+E0,2026-08-29,Liverpool,Ryan Gravenberch,MID,19,0,0,0.0,0.01,,,0,0.07,7,1,0.0,12.1,d,Foot injury - 50% chance of playing
 E0,2026-08-29,Liverpool,Alexis Mac Allister,MID,76,0,0,0.0,0.39,,,0,2.23,10,10,0.0,7.7,a,
 E0,2026-08-29,Liverpool,Curtis Jones,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Internazionale permanently
 E0,2026-08-29,Liverpool,Endo Wataru,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Muscular injury - Expected back 30 Jan
@@ -1116,7 +1116,7 @@ E0,2026-08-29,Nott'm Forest,Tyler Bindon,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u
 E0,2026-08-29,Nott'm Forest,Morgan Gibbs-White,MID,90,1,1,0.79,0.04,,,0,1.75,36,5,17.0,12.5,a,
 E0,2026-08-28,Man City,Elliot Anderson,MID,81,0,0,0.07,0.22,,,0,0.66,25,14,13.0,20.2,a,
 E0,2026-08-29,Nott'm Forest,Callum Hudson-Odoi,MID,1,0,0,0.0,0.0,,,0,0.0,2,0,0.0,0.3,a,
-E0,2026-08-29,Nott'm Forest,Dan Ndoye,MID,65,1,0,0.35,0.63,,,0,1.42,30,9,36.0,23.0,d,Thigh injury - 25% chance of playing
+E0,2026-08-29,Nott'm Forest,Dan Ndoye,MID,65,1,0,0.35,0.63,,,0,1.42,30,9,36.0,23.0,d,Hip injury - 25% chance of playing
 E0,2026-08-29,Nott'm Forest,Omari Hutchinson,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined AC Milan on loan for the rest of the season
 E0,2026-08-29,Nott'm Forest,Dilane Bakwa,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Lille on loan for the rest of the season
 E0,2026-08-29,Nott'm Forest,James McAtee,MID,90,0,0,0.0,0.16,,,0,1.75,16,8,0.0,18.5,a,
@@ -1174,14 +1174,14 @@ E0,2026-08-30,Sunderland,Jenson Seelt,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Ha
 E0,2026-08-30,Sunderland,Leo Fuhr Hjelde,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined KV Mechelen on loan for the rest of the season
 E0,2026-08-30,Sunderland,Luke O'Nien,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-08-30,Sunderland,Arthur Masuaku,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Konyaspor permanently
-E0,2026-08-30,Sunderland,Thomas Meunier,DEF,90,0,0,0.02,0.05,,,0,0.95,27,8,9.0,20.0,d,Muscular injury - 25% chance of playing
+E0,2026-08-30,Sunderland,Thomas Meunier,DEF,90,0,0,0.02,0.05,,,0,0.95,27,8,9.0,20.0,d,Muscular injury - 50% chance of playing
 E0,2026-08-30,Sunderland,Enzo Le Fée,MID,89,0,0,0.37,0.17,,,0,0.86,13,6,30.0,21.2,a,
 E0,2026-08-30,Sunderland,Habib Diarra,MID,18,0,1,0.0,0.16,,,0,0.02,15,0,0.0,10.3,d,Unspecified injury - 50% chance of playing
 E0,2026-08-30,Sunderland,Granit Xhaka,MID,90,0,0,0.0,0.36,,,0,0.95,29,7,0.0,57.9,i,Calf injury - Unknown return date
 E0,2026-08-30,Sunderland,Noah Sadiki,MID,90,0,0,0.02,0.02,,,0,0.95,21,11,6.0,7.8,a,
 E0,2026-08-30,Sunderland,Simon Adingra,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Ajax on loan for the rest of the season
-E0,2026-08-30,Sunderland,Romaine Mundle,MID,1,0,0,0.17,0.0,,,0,0.09,2,1,17.0,0.1,i,Knee injury - Expected back 2 Jan
-E0,2026-08-30,Sunderland,Chris Rigg,MID,7,0,0,0.0,0.0,,,0,0.34,3,0,0.0,0.0,d,Unspecified injury - 50% chance of playing
+E0,2026-08-30,Sunderland,Romaine Mundle,MID,1,0,0,0.17,0.0,,,0,0.09,2,1,17.0,0.1,d,Knee injury - 50% chance of playing
+E0,2026-08-30,Sunderland,Chris Rigg,MID,7,0,0,0.0,0.0,,,0,0.34,3,0,0.0,0.0,d,Unspecified injury - 75% chance of playing
 E0,2026-08-30,Sunderland,Chemsdine Talbi,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Hamstring injury - Expected back 16 Jan
 E0,2026-08-30,Sunderland,Djiamgone Jocelin Ta Bi,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-08-30,Sunderland,Nilson Angulo,MID,64,0,0,0.0,0.04,,,0,0.58,13,5,0.0,16.7,a,
@@ -1209,7 +1209,7 @@ E0,2026-08-29,Hull,Konstantinos Tzolakis,GK,90,0,0,0.0,0.0,,,3,1.29,32,0,0.0,0.0
 E0,2026-08-29,Bournemouth,Juanlu Sánchez,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Ankle injury - Unknown return date
 E0,2026-08-29,Hull,Jens Hjertø-Dahl,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-08-29,Coventry,Caleb Yirenkyi,MID,70,0,0,0.03,0.13,,,0,0.02,17,7,7.0,16.0,a,
-E0,2026-08-29,Hull,Elliot Stroud,MID,58,0,0,0.01,0.01,,,0,1.09,-2,7,7.0,4.3,i,Calf injury - Unknown return date
+E0,2026-08-29,Hull,Elliot Stroud,MID,58,0,0,0.01,0.01,,,0,1.09,-2,7,7.0,4.3,d,Calf injury - 50% chance of playing
 E0,2026-08-28,Crystal Palace,Takehiro Tomiyasu,DEF,73,0,0,0.0,0.0,,,0,2.01,-3,8,2.0,1.3,a,
 E0,2026-08-29,Tottenham,Mykhailo Mudryk,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Ankle injury - Unknown return date
 E0,2026-08-29,Liverpool,Ronald Araujo,DEF,13,0,0,0.0,0.01,,,0,0.07,-1,1,0.0,2.3,a,
@@ -1336,7 +1336,7 @@ E0,2026-09-05,Bournemouth,Tyler Adams,MID,75,0,0,0.0,0.01,,,0,0.48,15,12,0.0,11.
 E0,2026-09-05,Bournemouth,David Brooks,MID,14,0,0,0.0,0.0,,,0,0.23,2,0,0.0,0.0,a,
 E0,2026-09-05,Bournemouth,Ryan Christie,MID,1,0,0,0.0,0.0,,,0,0.0,3,0,0.0,0.0,s,Suspended until 5 Jan
 E0,2026-09-05,Bournemouth,Alex Tóth,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Hamstring injury - Unknown return date
-E0,2026-09-05,Bournemouth,Amine Adli,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
+E0,2026-09-05,Bournemouth,Amine Adli,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Illness - 75% chance of playing
 E0,2026-09-05,Bournemouth,Junior Kroupi,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-09-05,Bournemouth,Francisco Evanilson de Lima Barbosa,FWD,90,0,0,0.13,0.01,,,0,0.71,4,7,21.0,5.1,a,
 E0,2026-09-05,Bournemouth,Enes Ünal,FWD,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Getafe permanently
@@ -1489,10 +1489,10 @@ E0,2026-09-06,Everton,Jordan Pickford,GK,90,0,0,0.0,0.0,,,1,0.69,6,0,0.0,0.0,a,
 E0,2026-09-06,Everton,Mark Travers,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-09-06,Everton,Tom King,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-09-06,Everton,James Tarkowski,DEF,90,0,0,0.02,0.01,,,0,0.69,11,12,6.0,1.0,a,
-E0,2026-09-06,Everton,Jarrad Branthwaite,DEF,90,0,0,0.08,0.0,,,0,0.69,10,11,34.0,0.6,a,
+E0,2026-09-06,Everton,Jarrad Branthwaite,DEF,90,0,0,0.08,0.0,,,0,0.69,10,11,34.0,0.6,d,Leg injury - 75% chance of playing
 E0,2026-09-06,Everton,Michael Keane,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-09-06,Everton,Jake O'Brien,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
-E0,2026-09-06,Everton,Vitalii Mykolenko,DEF,90,0,0,0.0,0.01,,,0,0.69,8,6,0.0,2.5,a,
+E0,2026-09-06,Everton,Vitalii Mykolenko,DEF,90,0,0,0.0,0.01,,,0,0.69,8,6,0.0,2.5,s,Suspended until 16 Jan
 E0,2026-09-06,Everton,Nathan Patterson,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Torino permanently
 E0,2026-09-06,Everton,Adam Aznou,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Malaga on loan for the rest of the season
 E0,2026-09-06,Everton,Kiernan Dewsbury-Hall,MID,90,0,0,0.27,0.07,,,0,0.69,20,11,33.0,30.0,a,
@@ -1526,7 +1526,7 @@ E0,2026-09-05,Fulham,Kevin Santos Lopes de Macedo,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,
 E0,2026-09-05,Fulham,Oscar Bobb,MID,78,0,0,0.32,0.65,,,0,1.97,17,4,53.0,58.8,i,Groin injury - Expected back 16 Jan
 E0,2026-09-05,Fulham,Sander Berge,MID,29,0,0,0.0,0.1,,,0,0.84,9,2,0.0,2.9,a,
 E0,2026-09-05,Fulham,Tom Cairney,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
-E0,2026-09-04,Ipswich,Saša Lukić,MID,90,0,0,0.0,0.02,,,0,0.69,13,4,0.0,14.2,d,Unspecified injury - 75% chance of playing
+E0,2026-09-04,Ipswich,Saša Lukić,MID,90,0,0,0.0,0.02,,,0,0.69,13,4,0.0,14.2,d,Hamstring injury - 50% chance of playing
 E0,2026-09-05,Fulham,Josh King,MID,90,1,0,0.31,0.27,,,0,1.97,38,7,34.0,26.0,i,Ankle injury - Expected back 16 Jan
 E0,2026-09-05,Fulham,Ryan Sessegnon,DEF,11,0,0,0.08,0.32,,,0,0.0,3,1,4.0,14.8,i,Thigh injury - Unknown return date
 E0,2026-09-05,Fulham,Harrison Reed,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
@@ -1539,7 +1539,7 @@ E0,2026-09-05,Hull,Thimothée Lo-Tutala,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,H
 E0,2026-09-05,Hull,John Egan,DEF,90,0,0,0.0,0.0,,,0,1.93,18,7,0.0,0.1,a,
 E0,2026-09-05,Hull,Charlie Hughes,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-09-05,Hull,Semi Ajayi,DEF,90,0,0,0.0,0.0,,,0,1.93,17,6,0.0,0.7,a,
-E0,2026-09-05,Hull,Lewie Coyle,DEF,63,0,0,0.0,0.01,,,0,1.81,19,0,0.0,4.6,d,Concussion - 75% chance of playing
+E0,2026-09-05,Hull,Lewie Coyle,DEF,63,0,0,0.0,0.01,,,0,1.81,19,0,0.0,4.6,a,
 E0,2026-09-05,Hull,Cody Drameh,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Genoa permanently
 E0,2026-09-05,Hull,Ryan Giles,DEF,90,0,0,0.0,0.04,,,0,1.93,30,4,0.0,26.4,a,
 E0,2026-09-05,Hull,Matty Jacob,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Newport County on loan until January
@@ -1615,9 +1615,9 @@ E0,2026-09-04,Liverpool,Freddie Woodman,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-09-04,Liverpool,Armin Pecsi,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined TSV Hartberg on loan for the rest of the season
 E0,2026-09-04,Liverpool,Vitezslav Jaros,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Knee injury - Unknown return date
 E0,2026-09-04,Liverpool,Harvey Davies,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
-E0,2026-09-04,Liverpool,Virgil van Dijk,DEF,90,0,0,0.0,0.02,,,0,0.75,32,7,0.0,1.8,d,Knee injury - 50% chance of playing
+E0,2026-09-04,Liverpool,Virgil van Dijk,DEF,90,0,0,0.0,0.02,,,0,0.75,32,7,0.0,1.8,d,Knee injury - 25% chance of playing
 E0,2026-09-04,Liverpool,Jeremie Frimpong,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
-E0,2026-09-04,Liverpool,Milos Kerkez,DEF,90,0,0,0.0,0.03,,,0,0.75,23,5,0.0,11.3,a,
+E0,2026-09-04,Liverpool,Milos Kerkez,DEF,90,0,0,0.0,0.03,,,0,0.75,23,5,0.0,11.3,d,Illness - 75% chance of playing
 E0,2026-09-04,Liverpool,Joe Gomez,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-09-04,Liverpool,Conor Bradley,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Knee injury - Unknown return date
 E0,2026-09-04,Liverpool,Wellity Lucky,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
@@ -1630,7 +1630,7 @@ E0,2026-09-04,Liverpool,Cody Gakpo,MID,90,0,2,0.06,0.4,,,0,0.75,43,10,13.0,42.7,
 E0,2026-09-04,Liverpool,Dominik Szoboszlai,MID,90,0,0,0.16,0.08,,,0,0.75,20,9,21.0,29.9,a,
 E0,2026-09-04,Liverpool,Rio Ngumoha,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-09-04,Liverpool,Federico Chiesa,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
-E0,2026-09-04,Liverpool,Ryan Gravenberch,MID,26,0,0,0.0,0.0,,,0,0.17,2,2,0.0,1.7,i,Foot injury - Unknown return date
+E0,2026-09-04,Liverpool,Ryan Gravenberch,MID,26,0,0,0.0,0.0,,,0,0.17,2,2,0.0,1.7,d,Foot injury - 50% chance of playing
 E0,2026-09-04,Liverpool,Alexis Mac Allister,MID,83,0,0,0.08,0.02,,,0,0.6,14,11,18.0,12.8,a,
 E0,2026-09-04,Liverpool,Curtis Jones,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Internazionale permanently
 E0,2026-09-04,Liverpool,Endo Wataru,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Muscular injury - Expected back 30 Jan
@@ -1742,7 +1742,7 @@ E0,2026-09-05,Nott'm Forest,Tyler Bindon,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u
 E0,2026-09-05,Nott'm Forest,Morgan Gibbs-White,MID,90,0,0,0.48,0.01,,,0,1.06,3,7,13.0,3.0,a,
 E0,2026-09-05,Man City,Elliot Anderson,MID,90,0,0,0.02,0.17,,,0,1.37,23,11,5.0,28.1,a,
 E0,2026-09-05,Nott'm Forest,Callum Hudson-Odoi,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
-E0,2026-09-05,Nott'm Forest,Dan Ndoye,MID,58,0,0,0.0,0.0,,,0,0.81,5,5,0.0,0.3,d,Thigh injury - 25% chance of playing
+E0,2026-09-05,Nott'm Forest,Dan Ndoye,MID,58,0,0,0.0,0.0,,,0,0.81,5,5,0.0,0.3,d,Hip injury - 25% chance of playing
 E0,2026-09-05,Nott'm Forest,Omari Hutchinson,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined AC Milan on loan for the rest of the season
 E0,2026-09-05,Nott'm Forest,Dilane Bakwa,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Lille on loan for the rest of the season
 E0,2026-09-05,Nott'm Forest,James McAtee,MID,90,0,0,0.13,0.22,,,0,1.06,22,7,10.0,59.5,a,
@@ -1800,14 +1800,14 @@ E0,2026-09-05,Sunderland,Jenson Seelt,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Ha
 E0,2026-09-05,Sunderland,Leo Fuhr Hjelde,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined KV Mechelen on loan for the rest of the season
 E0,2026-09-05,Sunderland,Luke O'Nien,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-09-05,Sunderland,Arthur Masuaku,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Konyaspor permanently
-E0,2026-09-05,Sunderland,Thomas Meunier,DEF,63,0,0,0.11,0.0,,,0,0.76,0,2,6.0,1.5,d,Muscular injury - 25% chance of playing
+E0,2026-09-05,Sunderland,Thomas Meunier,DEF,63,0,0,0.11,0.0,,,0,0.76,0,2,6.0,1.5,d,Muscular injury - 50% chance of playing
 E0,2026-09-05,Sunderland,Enzo Le Fée,MID,90,1,0,0.84,0.03,,,0,1.21,25,6,24.0,3.7,a,
 E0,2026-09-05,Sunderland,Habib Diarra,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Unspecified injury - 50% chance of playing
 E0,2026-09-05,Sunderland,Granit Xhaka,MID,90,0,0,0.06,0.12,,,0,1.21,12,15,3.0,20.5,i,Calf injury - Unknown return date
 E0,2026-09-05,Sunderland,Noah Sadiki,MID,73,0,0,0.28,0.18,,,0,0.82,16,3,48.0,15.0,a,
 E0,2026-09-05,Sunderland,Simon Adingra,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Ajax on loan for the rest of the season
-E0,2026-09-05,Sunderland,Romaine Mundle,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Knee injury - Expected back 2 Jan
-E0,2026-09-05,Sunderland,Chris Rigg,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Unspecified injury - 50% chance of playing
+E0,2026-09-05,Sunderland,Romaine Mundle,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Knee injury - 50% chance of playing
+E0,2026-09-05,Sunderland,Chris Rigg,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Unspecified injury - 75% chance of playing
 E0,2026-09-05,Sunderland,Chemsdine Talbi,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Hamstring injury - Expected back 16 Jan
 E0,2026-09-05,Sunderland,Djiamgone Jocelin Ta Bi,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-09-05,Sunderland,Nilson Angulo,MID,63,0,0,0.0,0.07,,,0,0.76,11,5,16.0,5.7,a,
@@ -1835,7 +1835,7 @@ E0,2026-09-05,Hull,Konstantinos Tzolakis,GK,90,0,0,0.0,0.0,,,1,1.93,25,0,0.0,0.0
 E0,2026-09-05,Bournemouth,Juanlu Sánchez,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Ankle injury - Unknown return date
 E0,2026-09-05,Hull,Jens Hjertø-Dahl,MID,8,0,0,0.0,0.0,,,0,0.0,4,1,0.0,0.0,a,
 E0,2026-09-05,Coventry,Caleb Yirenkyi,MID,27,0,0,0.0,0.0,,,0,0.95,4,6,0.0,0.3,a,
-E0,2026-09-05,Hull,Elliot Stroud,MID,62,0,0,0.04,0.01,,,0,1.81,5,2,4.0,11.8,i,Calf injury - Unknown return date
+E0,2026-09-05,Hull,Elliot Stroud,MID,62,0,0,0.04,0.01,,,0,1.81,5,2,4.0,11.8,d,Calf injury - 50% chance of playing
 E0,2026-09-05,Crystal Palace,Takehiro Tomiyasu,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-09-05,Tottenham,Mykhailo Mudryk,MID,16,0,0,0.0,0.0,,,0,0.16,3,0,2.0,0.1,i,Ankle injury - Unknown return date
 E0,2026-09-04,Liverpool,Ronald Araujo,DEF,90,0,0,0.0,0.01,,,0,0.75,27,10,2.0,2.4,a,
@@ -1990,7 +1990,7 @@ E0,2026-09-12,Bournemouth,Tyler Adams,MID,81,0,0,0.03,0.02,,,0,0.39,16,10,7.0,5.
 E0,2026-09-12,Bournemouth,David Brooks,MID,7,0,0,0.0,0.0,,,0,0.11,-1,3,2.0,0.3,a,
 E0,2026-09-12,Bournemouth,Ryan Christie,MID,24,0,0,0.0,0.12,,,0,0.11,7,7,4.0,14.4,s,Suspended until 5 Jan
 E0,2026-09-12,Bournemouth,Alex Tóth,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Hamstring injury - Unknown return date
-E0,2026-09-12,Bournemouth,Amine Adli,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
+E0,2026-09-12,Bournemouth,Amine Adli,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Illness - 75% chance of playing
 E0,2026-09-12,Bournemouth,Junior Kroupi,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-09-12,Bournemouth,Francisco Evanilson de Lima Barbosa,FWD,90,0,1,0.0,0.25,,,0,0.48,22,4,4.0,40.0,a,
 E0,2026-09-12,Bournemouth,Enes Ünal,FWD,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Getafe permanently
@@ -2143,10 +2143,10 @@ E0,2026-09-12,Everton,Jordan Pickford,GK,90,0,0,0.0,0.0,,,2,0.69,25,0,0.0,0.0,a,
 E0,2026-09-12,Everton,Mark Travers,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-09-12,Everton,Tom King,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-09-12,Everton,James Tarkowski,DEF,90,0,0,0.0,0.01,,,0,0.69,32,8,0.0,1.8,a,
-E0,2026-09-12,Everton,Jarrad Branthwaite,DEF,90,0,0,0.0,0.0,,,0,0.69,27,9,0.0,3.4,a,
+E0,2026-09-12,Everton,Jarrad Branthwaite,DEF,90,0,0,0.0,0.0,,,0,0.69,27,9,0.0,3.4,d,Leg injury - 75% chance of playing
 E0,2026-09-12,Everton,Michael Keane,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-09-12,Everton,Jake O'Brien,DEF,15,0,0,0.0,0.0,,,0,0.26,2,1,0.0,0.0,a,
-E0,2026-09-12,Everton,Vitalii Mykolenko,DEF,90,0,0,0.0,0.07,,,0,0.69,38,11,4.0,11.3,a,
+E0,2026-09-12,Everton,Vitalii Mykolenko,DEF,90,0,0,0.0,0.07,,,0,0.69,38,11,4.0,11.3,s,Suspended until 16 Jan
 E0,2026-09-12,Everton,Nathan Patterson,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Torino permanently
 E0,2026-09-12,Everton,Adam Aznou,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Malaga on loan for the rest of the season
 E0,2026-09-12,Everton,Kiernan Dewsbury-Hall,MID,90,0,0,0.17,0.09,,,0,0.69,16,6,28.0,19.0,a,
@@ -2180,7 +2180,7 @@ E0,2026-09-12,Fulham,Kevin Santos Lopes de Macedo,MID,18,0,0,0.03,0.07,,,0,0.54,
 E0,2026-09-12,Fulham,Oscar Bobb,MID,62,0,0,0.0,0.13,,,0,0.63,12,7,4.0,30.0,i,Groin injury - Expected back 16 Jan
 E0,2026-09-12,Fulham,Sander Berge,MID,90,0,0,0.0,0.01,,,0,1.28,14,9,6.0,11.7,a,
 E0,2026-09-12,Fulham,Tom Cairney,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
-E0,2026-09-12,Ipswich,Saša Lukić,MID,76,0,0,0.0,0.1,,,0,0.35,8,10,2.0,23.5,d,Unspecified injury - 75% chance of playing
+E0,2026-09-12,Ipswich,Saša Lukić,MID,76,0,0,0.0,0.1,,,0,0.35,8,10,2.0,23.5,d,Hamstring injury - 50% chance of playing
 E0,2026-09-12,Fulham,Josh King,MID,76,0,0,0.21,0.09,,,0,0.81,19,4,37.0,14.3,i,Ankle injury - Expected back 16 Jan
 E0,2026-09-12,Fulham,Ryan Sessegnon,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Thigh injury - Unknown return date
 E0,2026-09-12,Fulham,Harrison Reed,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
@@ -2193,7 +2193,7 @@ E0,2026-09-12,Hull,Thimothée Lo-Tutala,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,H
 E0,2026-09-12,Hull,John Egan,DEF,90,0,0,0.04,0.0,,,0,0.91,-1,14,6.0,0.5,a,
 E0,2026-09-12,Hull,Charlie Hughes,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-09-12,Hull,Semi Ajayi,DEF,90,0,0,0.13,0.0,,,0,0.91,-6,3,6.0,1.3,a,
-E0,2026-09-12,Hull,Lewie Coyle,DEF,81,0,0,0.13,0.01,,,0,0.72,2,3,5.0,10.9,d,Concussion - 75% chance of playing
+E0,2026-09-12,Hull,Lewie Coyle,DEF,81,0,0,0.13,0.01,,,0,0.72,2,3,5.0,10.9,a,
 E0,2026-09-12,Hull,Cody Drameh,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Genoa permanently
 E0,2026-09-12,Hull,Ryan Giles,DEF,90,0,1,0.0,0.17,,,0,0.91,20,7,0.0,33.5,a,
 E0,2026-09-12,Hull,Matty Jacob,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Newport County on loan until January
@@ -2269,9 +2269,9 @@ E0,2026-09-12,Liverpool,Freddie Woodman,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-09-12,Liverpool,Armin Pecsi,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined TSV Hartberg on loan for the rest of the season
 E0,2026-09-12,Liverpool,Vitezslav Jaros,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Knee injury - Unknown return date
 E0,2026-09-12,Liverpool,Harvey Davies,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
-E0,2026-09-12,Liverpool,Virgil van Dijk,DEF,90,0,0,0.0,0.01,,,0,0.7,25,10,0.0,12.8,d,Knee injury - 50% chance of playing
+E0,2026-09-12,Liverpool,Virgil van Dijk,DEF,90,0,0,0.0,0.01,,,0,0.7,25,10,0.0,12.8,d,Knee injury - 25% chance of playing
 E0,2026-09-12,Liverpool,Jeremie Frimpong,DEF,18,0,0,0.0,0.12,,,0,0.1,12,4,2.0,24.9,a,
-E0,2026-09-12,Liverpool,Milos Kerkez,DEF,45,0,0,0.0,0.01,,,0,0.3,6,3,0.0,7.1,a,
+E0,2026-09-12,Liverpool,Milos Kerkez,DEF,45,0,0,0.0,0.01,,,0,0.3,6,3,0.0,7.1,d,Illness - 75% chance of playing
 E0,2026-09-12,Liverpool,Joe Gomez,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-09-12,Liverpool,Conor Bradley,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Knee injury - Unknown return date
 E0,2026-09-12,Liverpool,Wellity Lucky,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
@@ -2284,7 +2284,7 @@ E0,2026-09-12,Liverpool,Cody Gakpo,MID,30,0,0,0.08,0.02,,,0,0.16,3,2,7.0,1.3,d,U
 E0,2026-09-12,Liverpool,Dominik Szoboszlai,MID,90,0,0,0.12,0.28,,,0,0.7,25,6,9.0,55.7,a,
 E0,2026-09-12,Liverpool,Rio Ngumoha,MID,18,0,0,0.11,0.0,,,0,0.1,-1,1,4.0,0.8,a,
 E0,2026-09-12,Liverpool,Federico Chiesa,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
-E0,2026-09-12,Liverpool,Ryan Gravenberch,MID,59,0,0,0.04,0.01,,,0,0.54,13,10,2.0,11.4,i,Foot injury - Unknown return date
+E0,2026-09-12,Liverpool,Ryan Gravenberch,MID,59,0,0,0.04,0.01,,,0,0.54,13,10,2.0,11.4,d,Foot injury - 50% chance of playing
 E0,2026-09-12,Liverpool,Alexis Mac Allister,MID,30,0,0,0.02,0.02,,,0,0.16,7,4,4.0,22.4,a,
 E0,2026-09-12,Liverpool,Curtis Jones,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Internazionale permanently
 E0,2026-09-12,Liverpool,Endo Wataru,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Muscular injury - Expected back 30 Jan
@@ -2396,7 +2396,7 @@ E0,2026-09-12,Nott'm Forest,Tyler Bindon,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u
 E0,2026-09-12,Nott'm Forest,Morgan Gibbs-White,MID,90,0,1,0.16,0.91,,,0,0.82,42,4,26.0,98.5,a,
 E0,2026-09-13,Man City,Elliot Anderson,MID,90,0,0,0.0,0.01,,,0,1.0,18,14,0.0,3.3,a,
 E0,2026-09-12,Nott'm Forest,Callum Hudson-Odoi,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
-E0,2026-09-12,Nott'm Forest,Dan Ndoye,MID,74,0,0,0.7,0.25,,,0,0.73,1,2,38.0,12.5,d,Thigh injury - 25% chance of playing
+E0,2026-09-12,Nott'm Forest,Dan Ndoye,MID,74,0,0,0.7,0.25,,,0,0.73,1,2,38.0,12.5,d,Hip injury - 25% chance of playing
 E0,2026-09-12,Nott'm Forest,Omari Hutchinson,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined AC Milan on loan for the rest of the season
 E0,2026-09-12,Nott'm Forest,Dilane Bakwa,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Lille on loan for the rest of the season
 E0,2026-09-12,Nott'm Forest,James McAtee,MID,81,0,0,0.03,0.38,,,0,0.73,18,12,10.0,27.3,a,
@@ -2454,14 +2454,14 @@ E0,2026-09-12,Sunderland,Jenson Seelt,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Ha
 E0,2026-09-12,Sunderland,Leo Fuhr Hjelde,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined KV Mechelen on loan for the rest of the season
 E0,2026-09-12,Sunderland,Luke O'Nien,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-09-12,Sunderland,Arthur Masuaku,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Konyaspor permanently
-E0,2026-09-12,Sunderland,Thomas Meunier,DEF,75,0,0,0.13,0.0,,,0,1.09,5,2,15.0,1.8,d,Muscular injury - 25% chance of playing
+E0,2026-09-12,Sunderland,Thomas Meunier,DEF,75,0,0,0.13,0.0,,,0,1.09,5,2,15.0,1.8,d,Muscular injury - 50% chance of playing
 E0,2026-09-12,Sunderland,Enzo Le Fée,MID,90,0,0,0.85,0.59,,,0,1.88,6,4,26.0,29.7,a,
 E0,2026-09-12,Sunderland,Habib Diarra,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Unspecified injury - 50% chance of playing
 E0,2026-09-12,Sunderland,Granit Xhaka,MID,90,0,0,0.0,0.37,,,0,1.88,19,11,0.0,44.0,i,Calf injury - Unknown return date
 E0,2026-09-12,Sunderland,Noah Sadiki,MID,90,0,0,0.04,0.0,,,0,1.88,11,10,1.0,1.3,a,
 E0,2026-09-12,Sunderland,Simon Adingra,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Ajax on loan for the rest of the season
-E0,2026-09-12,Sunderland,Romaine Mundle,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Knee injury - Expected back 2 Jan
-E0,2026-09-12,Sunderland,Chris Rigg,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Unspecified injury - 50% chance of playing
+E0,2026-09-12,Sunderland,Romaine Mundle,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Knee injury - 50% chance of playing
+E0,2026-09-12,Sunderland,Chris Rigg,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Unspecified injury - 75% chance of playing
 E0,2026-09-12,Sunderland,Chemsdine Talbi,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Hamstring injury - Expected back 16 Jan
 E0,2026-09-12,Sunderland,Djiamgone Jocelin Ta Bi,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-09-12,Sunderland,Nilson Angulo,MID,69,0,0,0.0,0.0,,,0,0.81,7,3,2.0,0.9,a,
@@ -2489,7 +2489,7 @@ E0,2026-09-12,Hull,Konstantinos Tzolakis,GK,90,0,0,0.0,0.0,,,5,0.91,15,0,0.0,0.0
 E0,2026-09-12,Bournemouth,Juanlu Sánchez,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Ankle injury - Unknown return date
 E0,2026-09-12,Hull,Jens Hjertø-Dahl,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-09-13,Coventry,Caleb Yirenkyi,MID,17,0,0,0.0,0.01,,,0,0.64,3,0,0.0,10.5,a,
-E0,2026-09-12,Hull,Elliot Stroud,MID,59,0,0,0.01,0.0,,,0,0.26,3,5,1.0,1.8,i,Calf injury - Unknown return date
+E0,2026-09-12,Hull,Elliot Stroud,MID,59,0,0,0.01,0.0,,,0,0.26,3,5,1.0,1.8,d,Calf injury - 50% chance of playing
 E0,2026-09-12,Crystal Palace,Takehiro Tomiyasu,DEF,53,0,0,0.0,0.01,,,0,1.29,6,5,4.0,1.3,a,
 E0,2026-09-12,Tottenham,Mykhailo Mudryk,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Ankle injury - Unknown return date
 E0,2026-09-12,Liverpool,Ronald Araujo,DEF,71,0,0,0.0,0.0,,,0,0.6,24,4,2.0,1.8,a,
@@ -2649,7 +2649,7 @@ E0,2026-09-20,Bournemouth,Tyler Adams,MID,87,0,0,0.0,0.04,,,0,1.4,13,13,0.0,12.9
 E0,2026-09-20,Bournemouth,David Brooks,MID,15,0,0,0.0,0.06,,,0,0.25,4,2,0.0,21.7,a,
 E0,2026-09-20,Bournemouth,Ryan Christie,MID,74,0,0,0.5,0.01,,,0,1.4,0,5,27.0,2.4,s,Suspended until 5 Jan
 E0,2026-09-20,Bournemouth,Alex Tóth,MID,2,0,0,0.0,0.0,,,0,0.25,3,0,0.0,0.1,i,Hamstring injury - Unknown return date
-E0,2026-09-20,Bournemouth,Amine Adli,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
+E0,2026-09-20,Bournemouth,Amine Adli,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Illness - 75% chance of playing
 E0,2026-09-20,Bournemouth,Junior Kroupi,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-09-20,Bournemouth,Francisco Evanilson de Lima Barbosa,FWD,90,0,0,0.16,0.01,,,0,1.65,12,5,50.0,3.4,a,
 E0,2026-09-20,Bournemouth,Enes Ünal,FWD,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Getafe permanently
@@ -2802,10 +2802,10 @@ E0,2026-09-19,Everton,Jordan Pickford,GK,90,0,0,0.0,0.0,,,4,1.44,34,0,0.0,0.0,a,
 E0,2026-09-19,Everton,Mark Travers,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-09-19,Everton,Tom King,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-09-19,Everton,James Tarkowski,DEF,90,0,1,0.01,0.01,,,0,1.44,43,12,1.0,10.7,a,
-E0,2026-09-19,Everton,Jarrad Branthwaite,DEF,90,0,0,0.0,0.0,,,0,1.44,27,14,0.0,0.9,a,
+E0,2026-09-19,Everton,Jarrad Branthwaite,DEF,90,0,0,0.0,0.0,,,0,1.44,27,14,0.0,0.9,d,Leg injury - 75% chance of playing
 E0,2026-09-19,Everton,Michael Keane,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-09-19,Everton,Jake O'Brien,DEF,1,0,0,0.0,0.0,,,0,0.16,3,1,0.0,0.0,a,
-E0,2026-09-19,Everton,Vitalii Mykolenko,DEF,90,0,0,0.04,0.02,,,0,1.44,29,6,7.0,7.1,a,
+E0,2026-09-19,Everton,Vitalii Mykolenko,DEF,90,0,0,0.04,0.02,,,0,1.44,29,6,7.0,7.1,s,Suspended until 16 Jan
 E0,2026-09-19,Everton,Nathan Patterson,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Torino permanently
 E0,2026-09-19,Everton,Adam Aznou,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Malaga on loan for the rest of the season
 E0,2026-09-19,Everton,Kiernan Dewsbury-Hall,MID,90,0,0,0.37,0.34,,,0,1.28,10,7,28.0,31.2,a,
@@ -2839,7 +2839,7 @@ E0,2026-09-20,Fulham,Kevin Santos Lopes de Macedo,MID,19,0,0,0.04,0.0,,,0,0.49,6
 E0,2026-09-20,Fulham,Oscar Bobb,MID,70,0,0,0.22,0.09,,,0,1.12,6,6,8.0,3.7,i,Groin injury - Expected back 16 Jan
 E0,2026-09-20,Fulham,Sander Berge,MID,76,0,0,0.05,0.02,,,0,1.18,16,2,7.0,15.4,a,
 E0,2026-09-20,Fulham,Tom Cairney,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
-E0,2026-09-19,Ipswich,Saša Lukić,MID,72,0,0,0.0,0.25,,,0,1.76,14,6,0.0,16.8,d,Unspecified injury - 75% chance of playing
+E0,2026-09-19,Ipswich,Saša Lukić,MID,72,0,0,0.0,0.25,,,0,1.76,14,6,0.0,16.8,d,Hamstring injury - 50% chance of playing
 E0,2026-09-20,Fulham,Josh King,MID,79,0,0,0.38,0.03,,,0,1.25,10,5,46.0,6.8,i,Ankle injury - Expected back 16 Jan
 E0,2026-09-20,Fulham,Ryan Sessegnon,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Thigh injury - Unknown return date
 E0,2026-09-20,Fulham,Harrison Reed,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
@@ -2852,7 +2852,7 @@ E0,2026-09-19,Hull,Thimothée Lo-Tutala,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,H
 E0,2026-09-19,Hull,John Egan,DEF,77,0,0,0.01,0.0,,,0,1.31,2,4,13.0,0.2,a,
 E0,2026-09-19,Hull,Charlie Hughes,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-09-19,Hull,Semi Ajayi,DEF,90,0,0,0.01,0.01,,,0,1.44,5,4,10.0,1.2,a,
-E0,2026-09-19,Hull,Lewie Coyle,DEF,90,0,0,0.0,0.04,,,0,1.44,3,2,6.0,2.8,d,Concussion - 75% chance of playing
+E0,2026-09-19,Hull,Lewie Coyle,DEF,90,0,0,0.0,0.04,,,0,1.44,3,2,6.0,2.8,a,
 E0,2026-09-19,Hull,Cody Drameh,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Genoa permanently
 E0,2026-09-19,Hull,Ryan Giles,DEF,90,0,0,0.0,0.08,,,0,1.44,-1,5,0.0,38.8,a,
 E0,2026-09-19,Hull,Matty Jacob,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Newport County on loan until January
@@ -2928,9 +2928,9 @@ E0,2026-09-20,Liverpool,Freddie Woodman,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-09-20,Liverpool,Armin Pecsi,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined TSV Hartberg on loan for the rest of the season
 E0,2026-09-20,Liverpool,Vitezslav Jaros,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Knee injury - Unknown return date
 E0,2026-09-20,Liverpool,Harvey Davies,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
-E0,2026-09-20,Liverpool,Virgil van Dijk,DEF,90,0,0,0.0,0.01,,,0,0.79,26,13,0.0,1.8,d,Knee injury - 50% chance of playing
+E0,2026-09-20,Liverpool,Virgil van Dijk,DEF,90,0,0,0.0,0.01,,,0,0.79,26,13,0.0,1.8,d,Knee injury - 25% chance of playing
 E0,2026-09-20,Liverpool,Jeremie Frimpong,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
-E0,2026-09-20,Liverpool,Milos Kerkez,DEF,90,0,0,0.05,0.01,,,0,0.79,22,7,2.0,2.3,a,
+E0,2026-09-20,Liverpool,Milos Kerkez,DEF,90,0,0,0.05,0.01,,,0,0.79,22,7,2.0,2.3,d,Illness - 75% chance of playing
 E0,2026-09-20,Liverpool,Joe Gomez,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-09-20,Liverpool,Conor Bradley,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Knee injury - Unknown return date
 E0,2026-09-20,Liverpool,Wellity Lucky,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
@@ -2943,7 +2943,7 @@ E0,2026-09-20,Liverpool,Cody Gakpo,MID,90,0,0,0.2,0.49,,,0,0.79,13,5,7.0,43.0,d,
 E0,2026-09-20,Liverpool,Dominik Szoboszlai,MID,80,0,0,0.13,0.02,,,0,0.66,5,6,2.0,4.6,a,
 E0,2026-09-20,Liverpool,Rio Ngumoha,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-09-20,Liverpool,Federico Chiesa,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
-E0,2026-09-20,Liverpool,Ryan Gravenberch,MID,9,0,0,0.0,0.01,,,0,0.14,3,1,0.0,1.5,i,Foot injury - Unknown return date
+E0,2026-09-20,Liverpool,Ryan Gravenberch,MID,9,0,0,0.0,0.01,,,0,0.14,3,1,0.0,1.5,d,Foot injury - 50% chance of playing
 E0,2026-09-20,Liverpool,Alexis Mac Allister,MID,90,0,0,0.0,0.05,,,0,0.79,19,13,4.0,6.5,a,
 E0,2026-09-20,Liverpool,Curtis Jones,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Internazionale permanently
 E0,2026-09-20,Liverpool,Endo Wataru,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Muscular injury - Expected back 30 Jan
@@ -3055,7 +3055,7 @@ E0,2026-09-19,Nott'm Forest,Tyler Bindon,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u
 E0,2026-09-19,Nott'm Forest,Morgan Gibbs-White,MID,90,0,0,0.0,0.4,,,0,0.67,25,2,6.0,81.4,a,
 E0,2026-09-20,Man City,Elliot Anderson,MID,90,0,0,0.02,0.02,,,0,3.57,15,9,1.0,4.7,a,
 E0,2026-09-19,Nott'm Forest,Callum Hudson-Odoi,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
-E0,2026-09-19,Nott'm Forest,Dan Ndoye,MID,58,0,0,0.2,0.05,,,0,0.63,3,1,16.0,25.3,d,Thigh injury - 25% chance of playing
+E0,2026-09-19,Nott'm Forest,Dan Ndoye,MID,58,0,0,0.2,0.05,,,0,0.63,3,1,16.0,25.3,d,Hip injury - 25% chance of playing
 E0,2026-09-19,Nott'm Forest,Omari Hutchinson,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined AC Milan on loan for the rest of the season
 E0,2026-09-19,Nott'm Forest,Dilane Bakwa,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Lille on loan for the rest of the season
 E0,2026-09-19,Nott'm Forest,James McAtee,MID,82,0,0,0.21,0.04,,,0,0.67,17,4,18.0,27.0,a,
@@ -3113,14 +3113,14 @@ E0,2026-09-20,Sunderland,Jenson Seelt,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Ha
 E0,2026-09-20,Sunderland,Leo Fuhr Hjelde,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined KV Mechelen on loan for the rest of the season
 E0,2026-09-20,Sunderland,Luke O'Nien,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-09-20,Sunderland,Arthur Masuaku,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Konyaspor permanently
-E0,2026-09-20,Sunderland,Thomas Meunier,DEF,78,0,1,0.0,0.45,,,0,1.34,5,4,2.0,12.8,d,Muscular injury - 25% chance of playing
+E0,2026-09-20,Sunderland,Thomas Meunier,DEF,78,0,1,0.0,0.45,,,0,1.34,5,4,2.0,12.8,d,Muscular injury - 50% chance of playing
 E0,2026-09-20,Sunderland,Enzo Le Fée,MID,90,0,1,0.0,0.52,,,0,2.82,33,3,2.0,72.8,a,
 E0,2026-09-20,Sunderland,Habib Diarra,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Unspecified injury - 50% chance of playing
 E0,2026-09-20,Sunderland,Granit Xhaka,MID,90,0,0,0.0,0.38,,,0,2.82,25,8,0.0,37.3,i,Calf injury - Unknown return date
 E0,2026-09-20,Sunderland,Noah Sadiki,MID,67,0,0,0.04,0.01,,,0,1.02,9,3,1.0,3.3,a,
 E0,2026-09-20,Sunderland,Simon Adingra,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Ajax on loan for the rest of the season
-E0,2026-09-20,Sunderland,Romaine Mundle,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Knee injury - Expected back 2 Jan
-E0,2026-09-20,Sunderland,Chris Rigg,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Unspecified injury - 50% chance of playing
+E0,2026-09-20,Sunderland,Romaine Mundle,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Knee injury - 50% chance of playing
+E0,2026-09-20,Sunderland,Chris Rigg,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Unspecified injury - 75% chance of playing
 E0,2026-09-20,Sunderland,Chemsdine Talbi,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Hamstring injury - Expected back 16 Jan
 E0,2026-09-20,Sunderland,Djiamgone Jocelin Ta Bi,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-09-20,Sunderland,Nilson Angulo,MID,59,0,1,0.45,0.01,,,0,0.75,13,4,13.0,11.7,a,
@@ -3148,7 +3148,7 @@ E0,2026-09-19,Hull,Konstantinos Tzolakis,GK,90,0,0,0.0,0.0,,,3,1.44,16,0,0.0,0.0
 E0,2026-09-20,Bournemouth,Juanlu Sánchez,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Ankle injury - Unknown return date
 E0,2026-09-19,Hull,Jens Hjertø-Dahl,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-09-19,Coventry,Caleb Yirenkyi,MID,90,0,0,0.0,0.01,,,0,1.08,10,5,0.0,11.7,a,
-E0,2026-09-19,Hull,Elliot Stroud,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Calf injury - Unknown return date
+E0,2026-09-19,Hull,Elliot Stroud,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Calf injury - 50% chance of playing
 E0,2026-09-20,Crystal Palace,Takehiro Tomiyasu,DEF,45,0,0,0.0,0.01,,,0,0.54,4,3,2.0,10.6,a,
 E0,2026-09-19,Tottenham,Mykhailo Mudryk,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Ankle injury - Unknown return date
 E0,2026-09-20,Liverpool,Ronald Araujo,DEF,90,0,0,0.0,0.01,,,0,0.79,28,5,2.0,2.8,a,
@@ -3316,7 +3316,7 @@ E0,2026-10-10,Bournemouth,Tyler Adams,MID,90,0,0,0.0,0.02,,,0,1.1,6,6,0.0,5.8,a,
 E0,2026-10-10,Bournemouth,David Brooks,MID,45,0,0,0.0,0.01,,,0,0.43,5,3,2.0,4.6,a,
 E0,2026-10-10,Bournemouth,Ryan Christie,MID,72,0,0,0.03,0.4,,,0,1.1,21,13,13.0,14.7,s,Suspended until 5 Jan
 E0,2026-10-10,Bournemouth,Alex Tóth,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Hamstring injury - Unknown return date
-E0,2026-10-10,Bournemouth,Amine Adli,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
+E0,2026-10-10,Bournemouth,Amine Adli,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Illness - 75% chance of playing
 E0,2026-10-10,Bournemouth,Junior Kroupi,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-10-10,Bournemouth,Francisco Evanilson de Lima Barbosa,FWD,90,1,0,0.61,0.1,,,0,1.1,41,8,38.0,8.2,a,
 E0,2026-10-10,Bournemouth,Enes Ünal,FWD,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Getafe permanently
@@ -3469,10 +3469,10 @@ E0,2026-10-11,Everton,Jordan Pickford,GK,90,0,0,0.0,0.0,,,2,1.33,9,0,0.0,0.0,a,
 E0,2026-10-11,Everton,Mark Travers,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-10-11,Everton,Tom King,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-10-11,Everton,James Tarkowski,DEF,90,0,0,0.0,0.01,,,0,1.33,20,17,0.0,1.9,a,
-E0,2026-10-11,Everton,Jarrad Branthwaite,DEF,90,0,0,0.05,0.02,,,0,1.33,13,10,11.0,14.5,a,
+E0,2026-10-11,Everton,Jarrad Branthwaite,DEF,90,0,0,0.05,0.02,,,0,1.33,13,10,11.0,14.5,d,Leg injury - 75% chance of playing
 E0,2026-10-11,Everton,Michael Keane,DEF,90,0,0,0.01,0.01,,,0,1.33,7,7,9.0,0.7,a,
 E0,2026-10-11,Everton,Jake O'Brien,DEF,12,0,0,0.0,0.01,,,0,0.1,2,0,0.0,1.2,a,
-E0,2026-10-11,Everton,Vitalii Mykolenko,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
+E0,2026-10-11,Everton,Vitalii Mykolenko,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,s,Suspended until 16 Jan
 E0,2026-10-11,Everton,Nathan Patterson,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Torino permanently
 E0,2026-10-11,Everton,Adam Aznou,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Malaga on loan for the rest of the season
 E0,2026-10-11,Everton,Kiernan Dewsbury-Hall,MID,90,1,1,0.4,0.06,,,0,1.33,60,10,37.0,47.3,a,
@@ -3506,7 +3506,7 @@ E0,2026-10-10,Fulham,Kevin Santos Lopes de Macedo,MID,14,0,0,0.15,0.0,,,0,0.52,6
 E0,2026-10-10,Fulham,Oscar Bobb,MID,75,0,0,0.49,0.04,,,0,0.63,11,5,8.0,12.6,i,Groin injury - Expected back 16 Jan
 E0,2026-10-10,Fulham,Sander Berge,MID,90,0,0,0.19,0.03,,,0,1.15,16,9,19.0,13.4,a,
 E0,2026-10-10,Fulham,Tom Cairney,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
-E0,2026-10-10,Ipswich,Saša Lukić,MID,90,0,0,0.0,0.05,,,0,1.81,16,13,4.0,28.6,d,Unspecified injury - 75% chance of playing
+E0,2026-10-10,Ipswich,Saša Lukić,MID,90,0,0,0.0,0.05,,,0,1.81,16,13,4.0,28.6,d,Hamstring injury - 50% chance of playing
 E0,2026-10-10,Fulham,Josh King,MID,75,0,0,0.0,0.28,,,0,0.63,13,3,6.0,24.5,i,Ankle injury - Expected back 16 Jan
 E0,2026-10-10,Fulham,Ryan Sessegnon,DEF,90,1,0,0.13,0.02,,,0,1.15,17,5,15.0,11.4,i,Thigh injury - Unknown return date
 E0,2026-10-10,Fulham,Harrison Reed,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
@@ -3519,7 +3519,7 @@ E0,2026-10-11,Hull,Thimothée Lo-Tutala,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,H
 E0,2026-10-11,Hull,John Egan,DEF,90,0,0,0.04,0.16,,,0,1.68,0,6,6.0,13.6,a,
 E0,2026-10-11,Hull,Charlie Hughes,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-10-11,Hull,Semi Ajayi,DEF,90,0,0,0.0,0.02,,,0,1.68,4,7,0.0,0.6,a,
-E0,2026-10-11,Hull,Lewie Coyle,DEF,90,0,0,0.0,0.0,,,0,1.68,2,2,2.0,1.8,d,Concussion - 75% chance of playing
+E0,2026-10-11,Hull,Lewie Coyle,DEF,90,0,0,0.0,0.0,,,0,1.68,2,2,2.0,1.8,a,
 E0,2026-10-11,Hull,Cody Drameh,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Genoa permanently
 E0,2026-10-11,Hull,Ryan Giles,DEF,63,0,0,0.0,0.0,,,0,1.39,3,0,0.0,11.4,a,
 E0,2026-10-11,Hull,Matty Jacob,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Newport County on loan until January
@@ -3595,9 +3595,9 @@ E0,2026-10-11,Liverpool,Freddie Woodman,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-10-11,Liverpool,Armin Pecsi,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined TSV Hartberg on loan for the rest of the season
 E0,2026-10-11,Liverpool,Vitezslav Jaros,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Knee injury - Unknown return date
 E0,2026-10-11,Liverpool,Harvey Davies,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
-E0,2026-10-11,Liverpool,Virgil van Dijk,DEF,90,0,0,0.0,0.01,,,0,1.28,-3,4,2.0,0.9,d,Knee injury - 50% chance of playing
+E0,2026-10-11,Liverpool,Virgil van Dijk,DEF,90,0,0,0.0,0.01,,,0,1.28,-3,4,2.0,0.9,d,Knee injury - 25% chance of playing
 E0,2026-10-11,Liverpool,Jeremie Frimpong,DEF,15,0,0,0.0,0.0,,,0,0.57,-1,0,0.0,0.0,a,
-E0,2026-10-11,Liverpool,Milos Kerkez,DEF,90,0,0,0.0,0.02,,,0,1.28,1,8,0.0,1.3,a,
+E0,2026-10-11,Liverpool,Milos Kerkez,DEF,90,0,0,0.0,0.02,,,0,1.28,1,8,0.0,1.3,d,Illness - 75% chance of playing
 E0,2026-10-11,Liverpool,Joe Gomez,DEF,2,0,0,0.0,0.0,,,0,0.19,3,1,0.0,0.1,a,
 E0,2026-10-11,Liverpool,Conor Bradley,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Knee injury - Unknown return date
 E0,2026-10-11,Liverpool,Wellity Lucky,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
@@ -3610,7 +3610,7 @@ E0,2026-10-11,Liverpool,Cody Gakpo,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Unspe
 E0,2026-10-11,Liverpool,Dominik Szoboszlai,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-10-11,Liverpool,Rio Ngumoha,MID,15,0,0,0.0,0.0,,,0,0.57,3,0,0.0,0.0,a,
 E0,2026-10-11,Liverpool,Federico Chiesa,MID,2,0,0,0.0,0.0,,,0,0.19,3,0,0.0,0.0,a,
-E0,2026-10-11,Liverpool,Ryan Gravenberch,MID,61,0,0,0.07,0.02,,,0,0.42,8,8,16.0,22.6,i,Foot injury - Unknown return date
+E0,2026-10-11,Liverpool,Ryan Gravenberch,MID,61,0,0,0.07,0.02,,,0,0.42,8,8,16.0,22.6,d,Foot injury - 50% chance of playing
 E0,2026-10-11,Liverpool,Alexis Mac Allister,MID,90,0,0,0.27,0.01,,,0,1.28,8,8,17.0,24.0,a,
 E0,2026-10-11,Liverpool,Curtis Jones,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Internazionale permanently
 E0,2026-10-11,Liverpool,Endo Wataru,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Muscular injury - Expected back 30 Jan
@@ -3722,7 +3722,7 @@ E0,2026-10-11,Nott'm Forest,Tyler Bindon,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u
 E0,2026-10-11,Nott'm Forest,Morgan Gibbs-White,MID,90,0,0,0.09,0.45,,,0,2.41,23,8,18.0,48.3,a,
 E0,2026-10-11,Man City,Elliot Anderson,MID,90,0,1,0.1,0.07,,,0,0.94,34,8,8.0,23.8,a,
 E0,2026-10-11,Nott'm Forest,Callum Hudson-Odoi,MID,18,0,0,0.0,0.02,,,0,0.26,4,0,0.0,1.9,a,
-E0,2026-10-11,Nott'm Forest,Dan Ndoye,MID,71,1,0,0.69,0.04,,,0,2.16,24,0,66.0,12.3,d,Thigh injury - 25% chance of playing
+E0,2026-10-11,Nott'm Forest,Dan Ndoye,MID,71,1,0,0.69,0.04,,,0,2.16,24,0,66.0,12.3,d,Hip injury - 25% chance of playing
 E0,2026-10-11,Nott'm Forest,Omari Hutchinson,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined AC Milan on loan for the rest of the season
 E0,2026-10-11,Nott'm Forest,Dilane Bakwa,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Lille on loan for the rest of the season
 E0,2026-10-11,Nott'm Forest,James McAtee,MID,90,0,0,0.05,0.05,,,0,2.41,15,15,6.0,32.4,a,
@@ -3780,14 +3780,14 @@ E0,2026-10-10,Sunderland,Jenson Seelt,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Ha
 E0,2026-10-10,Sunderland,Leo Fuhr Hjelde,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined KV Mechelen on loan for the rest of the season
 E0,2026-10-10,Sunderland,Luke O'Nien,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-10-10,Sunderland,Arthur Masuaku,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Konyaspor permanently
-E0,2026-10-10,Sunderland,Thomas Meunier,DEF,33,0,0,0.15,0.0,,,0,0.46,0,0,9.0,1.7,d,Muscular injury - 25% chance of playing
+E0,2026-10-10,Sunderland,Thomas Meunier,DEF,33,0,0,0.15,0.0,,,0,0.46,0,0,9.0,1.7,d,Muscular injury - 50% chance of playing
 E0,2026-10-10,Sunderland,Enzo Le Fée,MID,80,0,0,0.02,0.25,,,0,1.27,14,4,2.0,47.6,a,
 E0,2026-10-10,Sunderland,Habib Diarra,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Unspecified injury - 50% chance of playing
 E0,2026-10-10,Sunderland,Granit Xhaka,MID,90,0,0,0.09,0.05,,,0,1.41,12,8,11.0,10.9,i,Calf injury - Unknown return date
 E0,2026-10-10,Sunderland,Noah Sadiki,MID,90,0,0,0.0,0.04,,,0,1.41,25,8,6.0,48.2,a,
 E0,2026-10-10,Sunderland,Simon Adingra,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Ajax on loan for the rest of the season
-E0,2026-10-10,Sunderland,Romaine Mundle,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Knee injury - Expected back 2 Jan
-E0,2026-10-10,Sunderland,Chris Rigg,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Unspecified injury - 50% chance of playing
+E0,2026-10-10,Sunderland,Romaine Mundle,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Knee injury - 50% chance of playing
+E0,2026-10-10,Sunderland,Chris Rigg,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Unspecified injury - 75% chance of playing
 E0,2026-10-10,Sunderland,Chemsdine Talbi,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Hamstring injury - Expected back 16 Jan
 E0,2026-10-10,Sunderland,Djiamgone Jocelin Ta Bi,MID,17,0,0,0.0,0.03,,,0,0.47,4,0,2.0,1.6,a,
 E0,2026-10-10,Sunderland,Nilson Angulo,MID,72,0,0,0.0,0.0,,,0,0.95,8,3,4.0,0.8,a,
@@ -3815,7 +3815,7 @@ E0,2026-10-11,Hull,Konstantinos Tzolakis,GK,90,0,0,0.0,0.0,,,4,1.68,14,0,0.0,0.0
 E0,2026-10-10,Bournemouth,Juanlu Sánchez,DEF,18,0,0,0.0,0.0,,,0,0.0,4,1,0.0,1.0,i,Ankle injury - Unknown return date
 E0,2026-10-11,Hull,Jens Hjertø-Dahl,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-10-12,Coventry,Caleb Yirenkyi,MID,77,0,0,0.0,0.01,,,0,1.64,15,13,0.0,1.8,a,
-E0,2026-10-11,Hull,Elliot Stroud,MID,26,0,1,0.0,0.06,,,0,0.29,15,4,4.0,11.3,i,Calf injury - Unknown return date
+E0,2026-10-11,Hull,Elliot Stroud,MID,26,0,1,0.0,0.06,,,0,0.29,15,4,4.0,11.3,d,Calf injury - 50% chance of playing
 E0,2026-10-11,Crystal Palace,Takehiro Tomiyasu,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-10-10,Tottenham,Mykhailo Mudryk,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Ankle injury - Unknown return date
 E0,2026-10-11,Liverpool,Ronald Araujo,DEF,74,0,0,0.0,0.01,,,0,0.72,1,6,0.0,11.7,a,
@@ -3983,7 +3983,7 @@ E0,2026-10-18,Bournemouth,Tyler Adams,MID,88,0,0,0.12,0.02,,,0,0.07,12,11,6.0,3.
 E0,2026-10-18,Bournemouth,David Brooks,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-10-18,Bournemouth,Ryan Christie,MID,90,0,0,0.3,0.21,,,0,0.07,15,8,26.0,43.2,s,Suspended until 5 Jan
 E0,2026-10-18,Bournemouth,Alex Tóth,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Hamstring injury - Unknown return date
-E0,2026-10-18,Bournemouth,Amine Adli,MID,11,0,0,0.17,0.01,,,0,0.02,2,0,4.0,2.2,a,
+E0,2026-10-18,Bournemouth,Amine Adli,MID,11,0,0,0.17,0.01,,,0,0.02,2,0,4.0,2.2,d,Illness - 75% chance of playing
 E0,2026-10-18,Bournemouth,Junior Kroupi,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-10-18,Bournemouth,Francisco Evanilson de Lima Barbosa,FWD,78,1,1,1.11,0.35,,,0,0.05,51,6,50.0,28.6,a,
 E0,2026-10-18,Bournemouth,Enes Ünal,FWD,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Getafe permanently
@@ -4136,10 +4136,10 @@ E0,2026-10-17,Everton,Jordan Pickford,GK,90,0,0,0.0,0.0,,,4,1.47,11,0,0.0,0.0,a,
 E0,2026-10-17,Everton,Mark Travers,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-10-17,Everton,Tom King,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-10-17,Everton,James Tarkowski,DEF,90,0,0,0.0,0.05,,,0,1.47,3,7,2.0,11.8,a,
-E0,2026-10-17,Everton,Jarrad Branthwaite,DEF,90,0,0,0.06,0.01,,,0,1.47,5,8,4.0,1.2,a,
+E0,2026-10-17,Everton,Jarrad Branthwaite,DEF,90,0,0,0.06,0.01,,,0,1.47,5,8,4.0,1.2,d,Leg injury - 75% chance of playing
 E0,2026-10-17,Everton,Michael Keane,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-10-17,Everton,Jake O'Brien,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
-E0,2026-10-17,Everton,Vitalii Mykolenko,DEF,90,0,0,0.0,0.21,,,0,1.47,17,4,6.0,28.7,a,
+E0,2026-10-17,Everton,Vitalii Mykolenko,DEF,90,0,0,0.0,0.21,,,0,1.47,17,4,6.0,28.7,s,Suspended until 16 Jan
 E0,2026-10-17,Everton,Nathan Patterson,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Torino permanently
 E0,2026-10-17,Everton,Adam Aznou,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Malaga on loan for the rest of the season
 E0,2026-10-17,Everton,Kiernan Dewsbury-Hall,MID,90,0,0,0.0,0.09,,,0,1.47,18,7,2.0,32.3,a,
@@ -4173,7 +4173,7 @@ E0,2026-10-17,Fulham,Kevin Santos Lopes de Macedo,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,
 E0,2026-10-17,Fulham,Oscar Bobb,MID,77,0,0,0.25,0.16,,,0,0.11,17,6,40.0,38.8,i,Groin injury - Expected back 16 Jan
 E0,2026-10-17,Fulham,Sander Berge,MID,90,0,1,0.02,0.09,,,0,0.16,19,6,15.0,25.2,a,
 E0,2026-10-17,Fulham,Tom Cairney,MID,12,0,0,0.03,0.0,,,0,0.05,6,3,7.0,2.6,a,
-E0,2026-10-17,Ipswich,Saša Lukić,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Unspecified injury - 75% chance of playing
+E0,2026-10-17,Ipswich,Saša Lukić,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Hamstring injury - 50% chance of playing
 E0,2026-10-17,Fulham,Josh King,MID,77,0,0,0.19,0.32,,,0,0.11,19,4,49.0,51.2,i,Ankle injury - Expected back 16 Jan
 E0,2026-10-17,Fulham,Ryan Sessegnon,DEF,12,0,0,0.0,0.0,,,0,0.05,-6,2,2.0,0.3,i,Thigh injury - Unknown return date
 E0,2026-10-17,Fulham,Harrison Reed,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
@@ -4186,7 +4186,7 @@ E0,2026-10-17,Hull,Thimothée Lo-Tutala,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,H
 E0,2026-10-17,Hull,John Egan,DEF,90,0,0,0.0,0.0,,,0,1.38,12,12,0.0,0.1,a,
 E0,2026-10-17,Hull,Charlie Hughes,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-10-17,Hull,Semi Ajayi,DEF,90,0,0,0.0,0.0,,,0,1.38,5,7,0.0,0.4,a,
-E0,2026-10-17,Hull,Lewie Coyle,DEF,90,0,0,0.05,0.0,,,0,1.38,2,6,4.0,0.7,d,Concussion - 75% chance of playing
+E0,2026-10-17,Hull,Lewie Coyle,DEF,90,0,0,0.05,0.0,,,0,1.38,2,6,4.0,0.7,a,
 E0,2026-10-17,Hull,Cody Drameh,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Genoa permanently
 E0,2026-10-17,Hull,Ryan Giles,DEF,22,0,0,0.0,0.0,,,0,0.58,3,3,0.0,0.0,a,
 E0,2026-10-17,Hull,Matty Jacob,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Newport County on loan until January
@@ -4262,9 +4262,9 @@ E0,2026-10-17,Liverpool,Freddie Woodman,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-10-17,Liverpool,Armin Pecsi,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined TSV Hartberg on loan for the rest of the season
 E0,2026-10-17,Liverpool,Vitezslav Jaros,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Knee injury - Unknown return date
 E0,2026-10-17,Liverpool,Harvey Davies,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
-E0,2026-10-17,Liverpool,Virgil van Dijk,DEF,90,0,0,0.06,0.01,,,0,0.88,15,13,4.0,11.8,d,Knee injury - 50% chance of playing
+E0,2026-10-17,Liverpool,Virgil van Dijk,DEF,90,0,0,0.06,0.01,,,0,0.88,15,13,4.0,11.8,d,Knee injury - 25% chance of playing
 E0,2026-10-17,Liverpool,Jeremie Frimpong,DEF,6,0,0,0.0,0.01,,,0,0.0,4,1,0.0,10.5,a,
-E0,2026-10-17,Liverpool,Milos Kerkez,DEF,90,0,0,0.0,0.01,,,0,0.88,14,7,0.0,14.7,a,
+E0,2026-10-17,Liverpool,Milos Kerkez,DEF,90,0,0,0.0,0.01,,,0,0.88,14,7,0.0,14.7,d,Illness - 75% chance of playing
 E0,2026-10-17,Liverpool,Joe Gomez,DEF,11,0,0,0.0,0.0,,,0,0.0,5,5,0.0,0.0,a,
 E0,2026-10-17,Liverpool,Conor Bradley,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Knee injury - Unknown return date
 E0,2026-10-17,Liverpool,Wellity Lucky,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
@@ -4277,7 +4277,7 @@ E0,2026-10-17,Liverpool,Cody Gakpo,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Unspe
 E0,2026-10-17,Liverpool,Dominik Szoboszlai,MID,31,0,0,0.1,0.24,,,0,0.22,3,6,1.0,5.3,a,
 E0,2026-10-17,Liverpool,Rio Ngumoha,MID,38,0,0,0.03,0.07,,,0,0.33,10,4,11.0,15.4,a,
 E0,2026-10-17,Liverpool,Federico Chiesa,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
-E0,2026-10-17,Liverpool,Ryan Gravenberch,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Foot injury - Unknown return date
+E0,2026-10-17,Liverpool,Ryan Gravenberch,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Foot injury - 50% chance of playing
 E0,2026-10-17,Liverpool,Alexis Mac Allister,MID,90,0,0,0.21,0.35,,,0,0.88,17,9,11.0,26.8,a,
 E0,2026-10-17,Liverpool,Curtis Jones,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Internazionale permanently
 E0,2026-10-17,Liverpool,Endo Wataru,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Muscular injury - Expected back 30 Jan
@@ -4389,7 +4389,7 @@ E0,2026-10-18,Nott'm Forest,Tyler Bindon,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u
 E0,2026-10-18,Nott'm Forest,Morgan Gibbs-White,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-10-17,Man City,Elliot Anderson,MID,13,0,0,0.0,0.0,,,0,0.9,7,5,2.0,1.4,a,
 E0,2026-10-18,Nott'm Forest,Callum Hudson-Odoi,MID,5,0,0,0.0,0.06,,,0,0.0,4,2,0.0,10.5,a,
-E0,2026-10-18,Nott'm Forest,Dan Ndoye,MID,72,0,0,0.13,0.0,,,0,0.95,3,3,9.0,0.8,d,Thigh injury - 25% chance of playing
+E0,2026-10-18,Nott'm Forest,Dan Ndoye,MID,72,0,0,0.13,0.0,,,0,0.95,3,3,9.0,0.8,d,Hip injury - 25% chance of playing
 E0,2026-10-18,Nott'm Forest,Omari Hutchinson,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined AC Milan on loan for the rest of the season
 E0,2026-10-18,Nott'm Forest,Dilane Bakwa,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Lille on loan for the rest of the season
 E0,2026-10-18,Nott'm Forest,James McAtee,MID,84,0,0,0.12,0.07,,,0,1.14,10,9,2.0,25.5,a,
@@ -4447,14 +4447,14 @@ E0,2026-10-18,Sunderland,Jenson Seelt,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Ha
 E0,2026-10-18,Sunderland,Leo Fuhr Hjelde,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined KV Mechelen on loan for the rest of the season
 E0,2026-10-18,Sunderland,Luke O'Nien,DEF,31,0,0,0.0,0.0,,,0,1.09,7,5,0.0,0.1,a,
 E0,2026-10-18,Sunderland,Arthur Masuaku,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Konyaspor permanently
-E0,2026-10-18,Sunderland,Thomas Meunier,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Muscular injury - 25% chance of playing
+E0,2026-10-18,Sunderland,Thomas Meunier,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Muscular injury - 50% chance of playing
 E0,2026-10-18,Sunderland,Enzo Le Fée,MID,90,0,0,0.01,0.01,,,0,4.23,14,12,1.0,2.8,a,
 E0,2026-10-18,Sunderland,Habib Diarra,MID,31,0,0,0.0,0.0,,,0,1.09,4,2,2.0,1.5,d,Unspecified injury - 50% chance of playing
 E0,2026-10-18,Sunderland,Granit Xhaka,MID,90,0,0,0.0,0.11,,,0,4.23,18,10,0.0,37.3,i,Calf injury - Unknown return date
 E0,2026-10-18,Sunderland,Noah Sadiki,MID,90,0,0,0.0,0.02,,,0,4.23,13,4,0.0,3.2,a,
 E0,2026-10-18,Sunderland,Simon Adingra,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Ajax on loan for the rest of the season
-E0,2026-10-18,Sunderland,Romaine Mundle,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Knee injury - Expected back 2 Jan
-E0,2026-10-18,Sunderland,Chris Rigg,MID,64,0,0,0.0,0.0,,,0,3.63,8,8,0.0,6.0,d,Unspecified injury - 50% chance of playing
+E0,2026-10-18,Sunderland,Romaine Mundle,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Knee injury - 50% chance of playing
+E0,2026-10-18,Sunderland,Chris Rigg,MID,64,0,0,0.0,0.0,,,0,3.63,8,8,0.0,6.0,d,Unspecified injury - 75% chance of playing
 E0,2026-10-18,Sunderland,Chemsdine Talbi,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Hamstring injury - Expected back 16 Jan
 E0,2026-10-18,Sunderland,Djiamgone Jocelin Ta Bi,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-10-18,Sunderland,Nilson Angulo,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
@@ -4482,7 +4482,7 @@ E0,2026-10-17,Hull,Konstantinos Tzolakis,GK,90,0,0,0.0,0.0,,,5,1.38,21,0,0.0,0.0
 E0,2026-10-18,Bournemouth,Juanlu Sánchez,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Ankle injury - Unknown return date
 E0,2026-10-17,Hull,Jens Hjertø-Dahl,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-10-19,Coventry,Caleb Yirenkyi,MID,59,0,0,0.0,0.01,,,0,0.63,0,8,2.0,10.8,a,
-E0,2026-10-17,Hull,Elliot Stroud,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Calf injury - Unknown return date
+E0,2026-10-17,Hull,Elliot Stroud,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Calf injury - 50% chance of playing
 E0,2026-10-18,Crystal Palace,Takehiro Tomiyasu,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-10-19,Tottenham,Mykhailo Mudryk,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Ankle injury - Unknown return date
 E0,2026-10-17,Liverpool,Ronald Araujo,DEF,45,0,0,0.0,0.0,,,0,0.55,-3,2,0.0,0.7,a,
@@ -4651,7 +4651,7 @@ E0,2026-10-25,Bournemouth,Tyler Adams,MID,90,0,0,0.0,0.02,,,0,1.17,11,13,0.0,11.
 E0,2026-10-25,Bournemouth,David Brooks,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-10-25,Bournemouth,Ryan Christie,MID,15,0,0,0.0,0.0,,,0,0.52,10,11,0.0,0.8,s,Suspended until 5 Jan
 E0,2026-10-25,Bournemouth,Alex Tóth,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Hamstring injury - Unknown return date
-E0,2026-10-25,Bournemouth,Amine Adli,MID,3,0,0,0.0,0.0,,,0,0.15,3,0,0.0,0.0,a,
+E0,2026-10-25,Bournemouth,Amine Adli,MID,3,0,0,0.0,0.0,,,0,0.15,3,0,0.0,0.0,d,Illness - 75% chance of playing
 E0,2026-10-25,Bournemouth,Junior Kroupi,MID,3,0,0,0.0,0.0,,,0,0.15,4,2,4.0,0.1,a,
 E0,2026-10-25,Bournemouth,Francisco Evanilson de Lima Barbosa,FWD,86,1,0,0.52,0.01,,,0,1.02,33,9,23.0,20.0,a,
 E0,2026-10-25,Bournemouth,Enes Ünal,FWD,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Getafe permanently
@@ -4804,10 +4804,10 @@ E0,2026-10-24,Everton,Jordan Pickford,GK,90,0,0,0.0,0.01,,,2,1.96,7,0,0.0,0.0,a,
 E0,2026-10-24,Everton,Mark Travers,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-10-24,Everton,Tom King,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-10-24,Everton,James Tarkowski,DEF,90,0,0,0.0,0.01,,,0,1.96,8,10,0.0,1.9,a,
-E0,2026-10-24,Everton,Jarrad Branthwaite,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
+E0,2026-10-24,Everton,Jarrad Branthwaite,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Leg injury - 75% chance of playing
 E0,2026-10-24,Everton,Michael Keane,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-10-24,Everton,Jake O'Brien,DEF,90,0,0,0.0,0.0,,,0,1.96,2,13,4.0,0.5,a,
-E0,2026-10-24,Everton,Vitalii Mykolenko,DEF,73,0,0,0.0,0.01,,,0,1.91,-4,6,2.0,2.2,a,
+E0,2026-10-24,Everton,Vitalii Mykolenko,DEF,73,0,0,0.0,0.01,,,0,1.91,-4,6,2.0,2.2,s,Suspended until 16 Jan
 E0,2026-10-24,Everton,Nathan Patterson,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Torino permanently
 E0,2026-10-24,Everton,Adam Aznou,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Malaga on loan for the rest of the season
 E0,2026-10-24,Everton,Kiernan Dewsbury-Hall,MID,85,0,0,0.06,0.02,,,0,1.91,13,4,4.0,18.0,a,
@@ -4841,7 +4841,7 @@ E0,2026-10-24,Fulham,Kevin Santos Lopes de Macedo,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,
 E0,2026-10-24,Fulham,Oscar Bobb,MID,80,1,0,0.06,0.18,,,0,0.45,39,2,29.0,54.6,i,Groin injury - Expected back 16 Jan
 E0,2026-10-24,Fulham,Sander Berge,MID,27,0,0,0.0,0.02,,,0,0.12,13,5,0.0,11.8,a,
 E0,2026-10-24,Fulham,Tom Cairney,MID,9,0,0,0.0,0.0,,,0,0.06,3,0,0.0,1.2,a,
-E0,2026-10-23,Ipswich,Saša Lukić,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Unspecified injury - 75% chance of playing
+E0,2026-10-23,Ipswich,Saša Lukić,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Hamstring injury - 50% chance of playing
 E0,2026-10-24,Fulham,Josh King,MID,80,0,1,0.13,0.08,,,0,0.45,24,3,21.0,26.4,i,Ankle injury - Expected back 16 Jan
 E0,2026-10-24,Fulham,Ryan Sessegnon,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Thigh injury - Unknown return date
 E0,2026-10-24,Fulham,Harrison Reed,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
@@ -4854,7 +4854,7 @@ E0,2026-10-25,Hull,Thimothée Lo-Tutala,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,H
 E0,2026-10-25,Hull,John Egan,DEF,90,0,0,0.05,0.0,,,0,1.74,7,10,9.0,0.3,a,
 E0,2026-10-25,Hull,Charlie Hughes,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-10-25,Hull,Semi Ajayi,DEF,90,0,0,0.0,0.0,,,0,1.74,15,12,0.0,10.2,a,
-E0,2026-10-25,Hull,Lewie Coyle,DEF,64,0,0,0.0,0.01,,,0,1.4,10,7,0.0,5.8,d,Concussion - 75% chance of playing
+E0,2026-10-25,Hull,Lewie Coyle,DEF,64,0,0,0.0,0.01,,,0,1.4,10,7,0.0,5.8,a,
 E0,2026-10-25,Hull,Cody Drameh,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Genoa permanently
 E0,2026-10-25,Hull,Ryan Giles,DEF,64,0,0,0.0,0.02,,,0,1.4,2,3,6.0,4.8,a,
 E0,2026-10-25,Hull,Matty Jacob,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Newport County on loan until January
@@ -4930,9 +4930,9 @@ E0,2026-10-25,Liverpool,Freddie Woodman,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-10-25,Liverpool,Armin Pecsi,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined TSV Hartberg on loan for the rest of the season
 E0,2026-10-25,Liverpool,Vitezslav Jaros,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Knee injury - Unknown return date
 E0,2026-10-25,Liverpool,Harvey Davies,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
-E0,2026-10-25,Liverpool,Virgil van Dijk,DEF,90,0,0,0.0,0.01,,,0,1.32,27,13,0.0,0.6,d,Knee injury - 50% chance of playing
+E0,2026-10-25,Liverpool,Virgil van Dijk,DEF,90,0,0,0.0,0.01,,,0,1.32,27,13,0.0,0.6,d,Knee injury - 25% chance of playing
 E0,2026-10-25,Liverpool,Jeremie Frimpong,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
-E0,2026-10-25,Liverpool,Milos Kerkez,DEF,87,0,0,0.0,0.02,,,0,1.25,23,3,8.0,13.6,a,
+E0,2026-10-25,Liverpool,Milos Kerkez,DEF,87,0,0,0.0,0.02,,,0,1.25,23,3,8.0,13.6,d,Illness - 75% chance of playing
 E0,2026-10-25,Liverpool,Joe Gomez,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-10-25,Liverpool,Conor Bradley,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Knee injury - Unknown return date
 E0,2026-10-25,Liverpool,Wellity Lucky,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
@@ -4945,7 +4945,7 @@ E0,2026-10-25,Liverpool,Cody Gakpo,MID,90,0,0,0.56,0.04,,,0,1.32,11,6,67.0,23.5,
 E0,2026-10-25,Liverpool,Dominik Szoboszlai,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-10-25,Liverpool,Rio Ngumoha,MID,13,0,0,0.0,0.0,,,0,0.27,3,2,0.0,1.5,a,
 E0,2026-10-25,Liverpool,Federico Chiesa,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
-E0,2026-10-25,Liverpool,Ryan Gravenberch,MID,90,0,0,0.0,0.07,,,0,1.32,11,11,2.0,3.5,i,Foot injury - Unknown return date
+E0,2026-10-25,Liverpool,Ryan Gravenberch,MID,90,0,0,0.0,0.07,,,0,1.32,11,11,2.0,3.5,d,Foot injury - 50% chance of playing
 E0,2026-10-25,Liverpool,Alexis Mac Allister,MID,90,0,0,0.05,0.02,,,0,1.32,12,11,9.0,14.6,a,
 E0,2026-10-25,Liverpool,Curtis Jones,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Internazionale permanently
 E0,2026-10-25,Liverpool,Endo Wataru,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Muscular injury - Expected back 30 Jan
@@ -5057,7 +5057,7 @@ E0,2026-10-23,Nott'm Forest,Tyler Bindon,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u
 E0,2026-10-23,Nott'm Forest,Morgan Gibbs-White,MID,90,0,0,0.76,0.17,,,0,0.46,15,6,10.0,46.0,a,
 E0,2026-10-24,Man City,Elliot Anderson,MID,90,0,0,0.0,0.25,,,0,0.61,21,11,0.0,37.3,a,
 E0,2026-10-23,Nott'm Forest,Callum Hudson-Odoi,MID,21,0,0,0.11,0.0,,,0,0.05,5,2,4.0,1.3,a,
-E0,2026-10-23,Nott'm Forest,Dan Ndoye,MID,68,0,0,0.25,0.34,,,0,0.4,5,1,20.0,11.3,d,Thigh injury - 25% chance of playing
+E0,2026-10-23,Nott'm Forest,Dan Ndoye,MID,68,0,0,0.25,0.34,,,0,0.4,5,1,20.0,11.3,d,Hip injury - 25% chance of playing
 E0,2026-10-23,Nott'm Forest,Omari Hutchinson,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined AC Milan on loan for the rest of the season
 E0,2026-10-23,Nott'm Forest,Dilane Bakwa,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Lille on loan for the rest of the season
 E0,2026-10-23,Nott'm Forest,James McAtee,MID,90,0,0,0.02,0.11,,,0,0.46,23,22,7.0,4.6,a,
@@ -5115,14 +5115,14 @@ E0,2026-10-25,Sunderland,Jenson Seelt,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Ha
 E0,2026-10-25,Sunderland,Leo Fuhr Hjelde,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined KV Mechelen on loan for the rest of the season
 E0,2026-10-25,Sunderland,Luke O'Nien,DEF,90,0,0,0.15,0.01,,,0,0.76,26,17,15.0,10.7,a,
 E0,2026-10-25,Sunderland,Arthur Masuaku,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Konyaspor permanently
-E0,2026-10-25,Sunderland,Thomas Meunier,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Muscular injury - 25% chance of playing
+E0,2026-10-25,Sunderland,Thomas Meunier,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Muscular injury - 50% chance of playing
 E0,2026-10-25,Sunderland,Enzo Le Fée,MID,78,0,0,0.1,0.17,,,0,0.36,14,3,6.0,56.5,a,
 E0,2026-10-25,Sunderland,Habib Diarra,MID,11,0,0,0.0,0.0,,,0,0.39,3,1,0.0,0.5,d,Unspecified injury - 50% chance of playing
 E0,2026-10-25,Sunderland,Granit Xhaka,MID,90,0,0,0.0,0.06,,,0,0.76,17,9,2.0,28.0,i,Calf injury - Unknown return date
 E0,2026-10-25,Sunderland,Noah Sadiki,MID,90,0,0,0.0,0.01,,,0,0.76,12,8,2.0,24.2,a,
 E0,2026-10-25,Sunderland,Simon Adingra,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Ajax on loan for the rest of the season
-E0,2026-10-25,Sunderland,Romaine Mundle,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Knee injury - Expected back 2 Jan
-E0,2026-10-25,Sunderland,Chris Rigg,MID,90,0,0,0.07,0.02,,,0,0.76,12,8,9.0,18.5,d,Unspecified injury - 50% chance of playing
+E0,2026-10-25,Sunderland,Romaine Mundle,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Knee injury - 50% chance of playing
+E0,2026-10-25,Sunderland,Chris Rigg,MID,90,0,0,0.07,0.02,,,0,0.76,12,8,9.0,18.5,d,Unspecified injury - 75% chance of playing
 E0,2026-10-25,Sunderland,Chemsdine Talbi,MID,11,0,0,0.1,0.0,,,0,0.39,3,1,5.0,0.8,i,Hamstring injury - Expected back 16 Jan
 E0,2026-10-25,Sunderland,Djiamgone Jocelin Ta Bi,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-10-25,Sunderland,Nilson Angulo,MID,78,0,0,0.16,0.11,,,0,0.36,17,6,21.0,3.4,a,
@@ -5150,7 +5150,7 @@ E0,2026-10-25,Hull,Konstantinos Tzolakis,GK,90,0,0,0.0,0.0,,,5,1.74,22,0,0.0,0.0
 E0,2026-10-25,Bournemouth,Juanlu Sánchez,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Ankle injury - Unknown return date
 E0,2026-10-25,Hull,Jens Hjertø-Dahl,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-10-24,Coventry,Caleb Yirenkyi,MID,66,0,0,0.0,0.0,,,0,0.41,8,6,0.0,1.8,a,
-E0,2026-10-25,Hull,Elliot Stroud,MID,90,0,0,0.0,0.03,,,0,1.74,13,12,4.0,13.3,i,Calf injury - Unknown return date
+E0,2026-10-25,Hull,Elliot Stroud,MID,90,0,0,0.0,0.03,,,0,1.74,13,12,4.0,13.3,d,Calf injury - 50% chance of playing
 E0,2026-10-25,Crystal Palace,Takehiro Tomiyasu,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-10-24,Tottenham,Mykhailo Mudryk,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Ankle injury - Unknown return date
 E0,2026-10-25,Liverpool,Ronald Araujo,DEF,90,0,0,0.06,0.01,,,0,1.32,29,11,17.0,1.5,a,
@@ -5320,7 +5320,7 @@ E0,2026-10-31,Bournemouth,Tyler Adams,MID,90,0,0,0.01,0.01,,,0,0.71,6,10,1.0,2.9
 E0,2026-10-31,Bournemouth,David Brooks,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-10-31,Bournemouth,Ryan Christie,MID,67,0,0,0.07,0.03,,,0,0.47,16,15,2.0,13.3,s,Suspended until 5 Jan
 E0,2026-10-31,Bournemouth,Alex Tóth,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Hamstring injury - Unknown return date
-E0,2026-10-31,Bournemouth,Amine Adli,MID,2,1,0,0.32,0.0,,,0,0.13,26,1,17.0,0.1,a,
+E0,2026-10-31,Bournemouth,Amine Adli,MID,2,1,0,0.32,0.0,,,0,0.13,26,1,17.0,0.1,d,Illness - 75% chance of playing
 E0,2026-10-31,Bournemouth,Junior Kroupi,MID,22,0,1,0.0,0.28,,,0,0.24,21,3,0.0,23.8,a,
 E0,2026-10-31,Bournemouth,Francisco Evanilson de Lima Barbosa,FWD,75,1,0,0.49,0.03,,,0,0.55,42,6,19.0,12.7,a,
 E0,2026-10-31,Bournemouth,Enes Ünal,FWD,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Getafe permanently
@@ -5473,10 +5473,10 @@ E0,2026-11-02,Everton,Jordan Pickford,GK,90,0,0,0.0,0.0,,,2,1.29,29,0,0.0,0.0,a,
 E0,2026-11-02,Everton,Mark Travers,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-11-02,Everton,Tom King,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-11-02,Everton,James Tarkowski,DEF,90,0,0,0.0,0.0,,,0,1.29,26,9,4.0,10.6,a,
-E0,2026-11-02,Everton,Jarrad Branthwaite,DEF,81,0,0,0.07,0.08,,,0,0.79,31,7,37.0,10.9,a,
+E0,2026-11-02,Everton,Jarrad Branthwaite,DEF,81,0,0,0.07,0.08,,,0,0.79,31,7,37.0,10.9,d,Leg injury - 75% chance of playing
 E0,2026-11-02,Everton,Michael Keane,DEF,8,0,0,0.0,0.0,,,0,0.5,3,0,2.0,0.1,a,
 E0,2026-11-02,Everton,Jake O'Brien,DEF,90,0,0,0.2,0.08,,,0,1.29,20,5,40.0,16.3,a,
-E0,2026-11-02,Everton,Vitalii Mykolenko,DEF,90,0,0,0.0,0.04,,,0,1.29,27,7,2.0,6.1,a,
+E0,2026-11-02,Everton,Vitalii Mykolenko,DEF,90,0,0,0.0,0.04,,,0,1.29,27,7,2.0,6.1,s,Suspended until 16 Jan
 E0,2026-11-02,Everton,Nathan Patterson,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Torino permanently
 E0,2026-11-02,Everton,Adam Aznou,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Malaga on loan for the rest of the season
 E0,2026-11-02,Everton,Kiernan Dewsbury-Hall,MID,90,0,0,0.15,0.28,,,0,1.29,29,7,12.0,47.6,a,
@@ -5510,7 +5510,7 @@ E0,2026-10-31,Fulham,Kevin Santos Lopes de Macedo,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,
 E0,2026-10-31,Fulham,Oscar Bobb,MID,78,0,0,0.4,0.15,,,0,1.43,14,3,32.0,20.3,i,Groin injury - Expected back 16 Jan
 E0,2026-10-31,Fulham,Sander Berge,MID,90,0,0,0.0,0.02,,,0,1.83,12,10,2.0,4.7,a,
 E0,2026-10-31,Fulham,Tom Cairney,MID,15,0,0,0.0,0.07,,,0,0.42,1,3,0.0,14.4,a,
-E0,2026-10-31,Ipswich,Saša Lukić,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Unspecified injury - 75% chance of playing
+E0,2026-10-31,Ipswich,Saša Lukić,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Hamstring injury - 50% chance of playing
 E0,2026-10-31,Fulham,Josh King,MID,78,0,0,0.0,0.2,,,0,1.43,9,6,10.0,18.6,i,Ankle injury - Expected back 16 Jan
 E0,2026-10-31,Fulham,Ryan Sessegnon,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Thigh injury - Unknown return date
 E0,2026-10-31,Fulham,Harrison Reed,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
@@ -5523,7 +5523,7 @@ E0,2026-10-31,Hull,Thimothée Lo-Tutala,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,H
 E0,2026-10-31,Hull,John Egan,DEF,45,0,0,0.12,0.0,,,0,0.46,0,6,13.0,0.3,a,
 E0,2026-10-31,Hull,Charlie Hughes,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-10-31,Hull,Semi Ajayi,DEF,90,0,0,0.0,0.01,,,0,1.06,3,11,2.0,0.5,a,
-E0,2026-10-31,Hull,Lewie Coyle,DEF,76,0,0,0.06,0.01,,,0,0.8,-1,2,3.0,0.8,d,Concussion - 75% chance of playing
+E0,2026-10-31,Hull,Lewie Coyle,DEF,76,0,0,0.06,0.01,,,0,0.8,-1,2,3.0,0.8,a,
 E0,2026-10-31,Hull,Cody Drameh,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Genoa permanently
 E0,2026-10-31,Hull,Ryan Giles,DEF,90,0,0,0.0,0.03,,,0,1.06,1,5,0.0,1.1,a,
 E0,2026-10-31,Hull,Matty Jacob,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Newport County on loan until January
@@ -5599,9 +5599,9 @@ E0,2026-11-01,Liverpool,Freddie Woodman,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-11-01,Liverpool,Armin Pecsi,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined TSV Hartberg on loan for the rest of the season
 E0,2026-11-01,Liverpool,Vitezslav Jaros,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Knee injury - Unknown return date
 E0,2026-11-01,Liverpool,Harvey Davies,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
-E0,2026-11-01,Liverpool,Virgil van Dijk,DEF,90,0,0,0.05,0.11,,,0,0.98,6,7,12.0,23.9,d,Knee injury - 50% chance of playing
+E0,2026-11-01,Liverpool,Virgil van Dijk,DEF,90,0,0,0.05,0.11,,,0,0.98,6,7,12.0,23.9,d,Knee injury - 25% chance of playing
 E0,2026-11-01,Liverpool,Jeremie Frimpong,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
-E0,2026-11-01,Liverpool,Milos Kerkez,DEF,80,0,0,0.12,0.18,,,0,0.98,14,7,8.0,48.0,a,
+E0,2026-11-01,Liverpool,Milos Kerkez,DEF,80,0,0,0.12,0.18,,,0,0.98,14,7,8.0,48.0,d,Illness - 75% chance of playing
 E0,2026-11-01,Liverpool,Joe Gomez,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-11-01,Liverpool,Conor Bradley,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Knee injury - Unknown return date
 E0,2026-11-01,Liverpool,Wellity Lucky,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
@@ -5614,7 +5614,7 @@ E0,2026-11-01,Liverpool,Cody Gakpo,MID,66,0,0,0.04,0.11,,,0,0.88,7,4,9.0,16.3,d,
 E0,2026-11-01,Liverpool,Dominik Szoboszlai,MID,32,0,0,0.0,0.05,,,0,0.13,10,7,2.0,13.1,a,
 E0,2026-11-01,Liverpool,Rio Ngumoha,MID,23,0,0,0.08,0.09,,,0,0.1,5,2,12.0,3.3,a,
 E0,2026-11-01,Liverpool,Federico Chiesa,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
-E0,2026-11-01,Liverpool,Ryan Gravenberch,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Foot injury - Unknown return date
+E0,2026-11-01,Liverpool,Ryan Gravenberch,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Foot injury - 50% chance of playing
 E0,2026-11-01,Liverpool,Alexis Mac Allister,MID,90,0,0,0.11,0.15,,,0,0.98,6,11,13.0,21.5,a,
 E0,2026-11-01,Liverpool,Curtis Jones,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Internazionale permanently
 E0,2026-11-01,Liverpool,Endo Wataru,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Muscular injury - Expected back 30 Jan
@@ -5726,7 +5726,7 @@ E0,2026-10-31,Nott'm Forest,Tyler Bindon,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u
 E0,2026-10-31,Nott'm Forest,Morgan Gibbs-White,MID,90,0,0,0.13,0.24,,,0,0.46,11,1,12.0,18.9,a,
 E0,2026-10-31,Man City,Elliot Anderson,MID,90,0,0,0.0,0.22,,,0,1.0,27,13,10.0,44.5,a,
 E0,2026-10-31,Nott'm Forest,Callum Hudson-Odoi,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
-E0,2026-10-31,Nott'm Forest,Dan Ndoye,MID,64,0,0,0.01,0.03,,,0,0.15,8,4,9.0,13.3,d,Thigh injury - 25% chance of playing
+E0,2026-10-31,Nott'm Forest,Dan Ndoye,MID,64,0,0,0.01,0.03,,,0,0.15,8,4,9.0,13.3,d,Hip injury - 25% chance of playing
 E0,2026-10-31,Nott'm Forest,Omari Hutchinson,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined AC Milan on loan for the rest of the season
 E0,2026-10-31,Nott'm Forest,Dilane Bakwa,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Lille on loan for the rest of the season
 E0,2026-10-31,Nott'm Forest,James McAtee,MID,90,0,0,0.15,0.4,,,0,0.46,15,12,15.0,28.8,a,
@@ -5784,14 +5784,14 @@ E0,2026-10-31,Sunderland,Jenson Seelt,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Ha
 E0,2026-10-31,Sunderland,Leo Fuhr Hjelde,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined KV Mechelen on loan for the rest of the season
 E0,2026-10-31,Sunderland,Luke O'Nien,DEF,90,0,1,0.17,0.12,,,0,0.69,14,7,21.0,25.9,a,
 E0,2026-10-31,Sunderland,Arthur Masuaku,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Konyaspor permanently
-E0,2026-10-31,Sunderland,Thomas Meunier,DEF,15,0,0,0.0,0.03,,,0,0.24,6,1,2.0,11.2,d,Muscular injury - 25% chance of playing
+E0,2026-10-31,Sunderland,Thomas Meunier,DEF,15,0,0,0.0,0.03,,,0,0.24,6,1,2.0,11.2,d,Muscular injury - 50% chance of playing
 E0,2026-10-31,Sunderland,Enzo Le Fée,MID,90,1,0,0.85,0.03,,,0,0.69,32,11,28.0,8.0,a,
 E0,2026-10-31,Sunderland,Habib Diarra,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Unspecified injury - 50% chance of playing
 E0,2026-10-31,Sunderland,Granit Xhaka,MID,90,0,0,0.0,0.28,,,0,0.69,19,16,0.0,40.2,i,Calf injury - Unknown return date
 E0,2026-10-31,Sunderland,Noah Sadiki,MID,74,0,0,0.0,0.02,,,0,0.45,14,6,2.0,3.8,a,
 E0,2026-10-31,Sunderland,Simon Adingra,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Ajax on loan for the rest of the season
-E0,2026-10-31,Sunderland,Romaine Mundle,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Knee injury - Expected back 2 Jan
-E0,2026-10-31,Sunderland,Chris Rigg,MID,56,0,0,0.17,0.02,,,0,0.41,12,4,11.0,13.5,d,Unspecified injury - 50% chance of playing
+E0,2026-10-31,Sunderland,Romaine Mundle,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Knee injury - 50% chance of playing
+E0,2026-10-31,Sunderland,Chris Rigg,MID,56,0,0,0.17,0.02,,,0,0.41,12,4,11.0,13.5,d,Unspecified injury - 75% chance of playing
 E0,2026-10-31,Sunderland,Chemsdine Talbi,MID,33,0,0,0.12,0.0,,,0,0.28,2,0,7.0,1.3,i,Hamstring injury - Expected back 16 Jan
 E0,2026-10-31,Sunderland,Djiamgone Jocelin Ta Bi,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-10-31,Sunderland,Nilson Angulo,MID,56,0,0,0.03,0.02,,,0,0.41,6,2,9.0,1.6,a,
@@ -5819,7 +5819,7 @@ E0,2026-10-31,Hull,Konstantinos Tzolakis,GK,90,0,0,0.0,0.0,,,1,1.06,4,0,0.0,0.0,
 E0,2026-10-31,Bournemouth,Juanlu Sánchez,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Ankle injury - Unknown return date
 E0,2026-10-31,Hull,Jens Hjertø-Dahl,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-10-31,Coventry,Caleb Yirenkyi,MID,90,0,0,0.12,0.01,,,0,1.82,5,6,1.0,3.5,a,
-E0,2026-10-31,Hull,Elliot Stroud,MID,59,0,0,0.0,0.0,,,0,0.61,2,8,2.0,0.4,i,Calf injury - Unknown return date
+E0,2026-10-31,Hull,Elliot Stroud,MID,59,0,0,0.0,0.0,,,0,0.61,2,8,2.0,0.4,d,Calf injury - 50% chance of playing
 E0,2026-10-31,Crystal Palace,Takehiro Tomiyasu,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-10-31,Tottenham,Mykhailo Mudryk,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Ankle injury - Unknown return date
 E0,2026-11-01,Liverpool,Ronald Araujo,DEF,80,0,0,0.19,0.01,,,0,0.98,9,12,17.0,2.4,a,
@@ -5990,7 +5990,7 @@ E0,2026-11-08,Bournemouth,Tyler Adams,MID,90,0,0,0.0,0.01,,,0,1.26,13,15,0.0,1.3
 E0,2026-11-08,Bournemouth,David Brooks,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-11-08,Bournemouth,Ryan Christie,MID,66,0,1,0.13,0.01,,,0,0.12,18,6,13.0,2.4,s,Suspended until 5 Jan
 E0,2026-11-08,Bournemouth,Alex Tóth,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Hamstring injury - Unknown return date
-E0,2026-11-08,Bournemouth,Amine Adli,MID,5,0,0,0.0,0.06,,,0,0.14,7,2,0.0,10.6,a,
+E0,2026-11-08,Bournemouth,Amine Adli,MID,5,0,0,0.0,0.06,,,0,0.14,7,2,0.0,10.6,d,Illness - 75% chance of playing
 E0,2026-11-08,Bournemouth,Junior Kroupi,MID,22,0,0,0.0,0.01,,,0,1.14,3,2,0.0,3.9,a,
 E0,2026-11-08,Bournemouth,Francisco Evanilson de Lima Barbosa,FWD,84,1,0,0.85,0.04,,,0,1.11,39,9,48.0,18.4,a,
 E0,2026-11-08,Bournemouth,Enes Ünal,FWD,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Getafe permanently
@@ -6143,10 +6143,10 @@ E0,2026-11-06,Everton,Jordan Pickford,GK,90,0,0,0.0,0.01,,,3,1.21,13,0,0.0,0.0,a
 E0,2026-11-06,Everton,Mark Travers,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-11-06,Everton,Tom King,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-11-06,Everton,James Tarkowski,DEF,90,0,0,0.0,0.0,,,0,1.21,7,4,0.0,0.5,a,
-E0,2026-11-06,Everton,Jarrad Branthwaite,DEF,88,0,0,0.0,0.1,,,0,1.05,11,11,8.0,11.1,a,
+E0,2026-11-06,Everton,Jarrad Branthwaite,DEF,88,0,0,0.0,0.1,,,0,1.05,11,11,8.0,11.1,d,Leg injury - 75% chance of playing
 E0,2026-11-06,Everton,Michael Keane,DEF,1,0,0,0.0,0.0,,,0,0.16,3,1,0.0,0.0,a,
 E0,2026-11-06,Everton,Jake O'Brien,DEF,17,0,0,0.0,0.0,,,0,0.23,3,1,0.0,0.1,a,
-E0,2026-11-06,Everton,Vitalii Mykolenko,DEF,90,0,1,0.14,0.19,,,0,1.21,33,11,19.0,31.3,a,
+E0,2026-11-06,Everton,Vitalii Mykolenko,DEF,90,0,1,0.14,0.19,,,0,1.21,33,11,19.0,31.3,s,Suspended until 16 Jan
 E0,2026-11-06,Everton,Nathan Patterson,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Torino permanently
 E0,2026-11-06,Everton,Adam Aznou,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Malaga on loan for the rest of the season
 E0,2026-11-06,Everton,Kiernan Dewsbury-Hall,MID,90,1,0,0.18,0.11,,,0,1.21,41,9,33.0,20.3,a,
@@ -6180,7 +6180,7 @@ E0,2026-11-07,Fulham,Kevin Santos Lopes de Macedo,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,
 E0,2026-11-07,Fulham,Oscar Bobb,MID,76,0,0,0.09,0.04,,,0,0.84,9,4,49.0,4.5,i,Groin injury - Expected back 16 Jan
 E0,2026-11-07,Fulham,Sander Berge,MID,90,0,0,0.06,0.01,,,0,1.14,19,18,5.0,5.3,a,
 E0,2026-11-07,Fulham,Tom Cairney,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
-E0,2026-11-08,Ipswich,Saša Lukić,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Unspecified injury - 75% chance of playing
+E0,2026-11-08,Ipswich,Saša Lukić,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Hamstring injury - 50% chance of playing
 E0,2026-11-07,Fulham,Josh King,MID,71,0,0,0.15,0.02,,,0,0.76,9,1,15.0,5.7,i,Ankle injury - Expected back 16 Jan
 E0,2026-11-07,Fulham,Ryan Sessegnon,DEF,13,0,0,0.03,0.0,,,0,0.3,4,2,9.0,0.3,i,Thigh injury - Unknown return date
 E0,2026-11-07,Fulham,Harrison Reed,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
@@ -6193,7 +6193,7 @@ E0,2026-11-07,Hull,Thimothée Lo-Tutala,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,H
 E0,2026-11-07,Hull,John Egan,DEF,90,0,0,0.06,0.0,,,0,1.26,4,9,9.0,0.3,a,
 E0,2026-11-07,Hull,Charlie Hughes,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-11-07,Hull,Semi Ajayi,DEF,68,0,0,0.12,0.0,,,0,0.52,28,8,23.0,0.7,a,
-E0,2026-11-07,Hull,Lewie Coyle,DEF,60,0,0,0.0,0.0,,,0,0.52,14,1,0.0,0.2,d,Concussion - 75% chance of playing
+E0,2026-11-07,Hull,Lewie Coyle,DEF,60,0,0,0.0,0.0,,,0,0.52,14,1,0.0,0.2,a,
 E0,2026-11-07,Hull,Cody Drameh,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Genoa permanently
 E0,2026-11-07,Hull,Ryan Giles,DEF,15,0,0,0.0,0.02,,,0,0.49,6,2,0.0,4.5,a,
 E0,2026-11-07,Hull,Matty Jacob,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Newport County on loan until January
@@ -6269,9 +6269,9 @@ E0,2026-11-08,Liverpool,Freddie Woodman,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-11-08,Liverpool,Armin Pecsi,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined TSV Hartberg on loan for the rest of the season
 E0,2026-11-08,Liverpool,Vitezslav Jaros,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Knee injury - Unknown return date
 E0,2026-11-08,Liverpool,Harvey Davies,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
-E0,2026-11-08,Liverpool,Virgil van Dijk,DEF,90,0,0,0.06,0.1,,,0,2.6,10,11,8.0,11.8,d,Knee injury - 50% chance of playing
+E0,2026-11-08,Liverpool,Virgil van Dijk,DEF,90,0,0,0.06,0.1,,,0,2.6,10,11,8.0,11.8,d,Knee injury - 25% chance of playing
 E0,2026-11-08,Liverpool,Jeremie Frimpong,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
-E0,2026-11-08,Liverpool,Milos Kerkez,DEF,90,0,0,0.0,0.02,,,0,2.6,8,4,0.0,2.5,a,
+E0,2026-11-08,Liverpool,Milos Kerkez,DEF,90,0,0,0.0,0.02,,,0,2.6,8,4,0.0,2.5,d,Illness - 75% chance of playing
 E0,2026-11-08,Liverpool,Joe Gomez,DEF,1,0,0,0.0,0.0,,,0,0.86,-1,0,0.0,0.0,a,
 E0,2026-11-08,Liverpool,Conor Bradley,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Knee injury - Unknown return date
 E0,2026-11-08,Liverpool,Wellity Lucky,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
@@ -6284,7 +6284,7 @@ E0,2026-11-08,Liverpool,Cody Gakpo,MID,75,0,0,0.0,0.05,,,0,1.0,10,5,6.0,11.8,d,U
 E0,2026-11-08,Liverpool,Dominik Szoboszlai,MID,68,0,1,0.02,0.49,,,0,0.97,31,7,1.0,90.1,a,
 E0,2026-11-08,Liverpool,Rio Ngumoha,MID,14,0,0,0.03,0.0,,,0,1.6,5,1,19.0,0.3,a,
 E0,2026-11-08,Liverpool,Federico Chiesa,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
-E0,2026-11-08,Liverpool,Ryan Gravenberch,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Foot injury - Unknown return date
+E0,2026-11-08,Liverpool,Ryan Gravenberch,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Foot injury - 50% chance of playing
 E0,2026-11-08,Liverpool,Alexis Mac Allister,MID,90,1,0,0.22,0.04,,,0,2.6,31,14,28.0,2.8,a,
 E0,2026-11-08,Liverpool,Curtis Jones,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Internazionale permanently
 E0,2026-11-08,Liverpool,Endo Wataru,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Muscular injury - Expected back 30 Jan
@@ -6396,7 +6396,7 @@ E0,2026-11-07,Nott'm Forest,Tyler Bindon,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u
 E0,2026-11-07,Nott'm Forest,Morgan Gibbs-White,MID,90,0,1,0.0,0.08,,,0,1.76,24,9,2.0,37.3,a,
 E0,2026-11-07,Man City,Elliot Anderson,MID,90,0,0,0.09,0.24,,,0,1.06,18,11,21.0,9.2,a,
 E0,2026-11-07,Nott'm Forest,Callum Hudson-Odoi,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
-E0,2026-11-07,Nott'm Forest,Dan Ndoye,MID,25,0,0,0.0,0.02,,,0,0.12,0,1,0.0,0.4,d,Thigh injury - 25% chance of playing
+E0,2026-11-07,Nott'm Forest,Dan Ndoye,MID,25,0,0,0.0,0.02,,,0,0.12,0,1,0.0,0.4,d,Hip injury - 25% chance of playing
 E0,2026-11-07,Nott'm Forest,Omari Hutchinson,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined AC Milan on loan for the rest of the season
 E0,2026-11-07,Nott'm Forest,Dilane Bakwa,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Lille on loan for the rest of the season
 E0,2026-11-07,Nott'm Forest,James McAtee,MID,64,0,0,0.21,0.0,,,0,1.64,4,7,8.0,0.4,a,
@@ -6454,14 +6454,14 @@ E0,2026-11-08,Sunderland,Jenson Seelt,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Ha
 E0,2026-11-08,Sunderland,Leo Fuhr Hjelde,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined KV Mechelen on loan for the rest of the season
 E0,2026-11-08,Sunderland,Luke O'Nien,DEF,90,0,0,0.0,0.0,,,0,0.66,16,4,0.0,0.3,a,
 E0,2026-11-08,Sunderland,Arthur Masuaku,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Konyaspor permanently
-E0,2026-11-08,Sunderland,Thomas Meunier,DEF,90,0,0,0.0,0.0,,,0,0.66,20,7,0.0,1.2,d,Muscular injury - 25% chance of playing
+E0,2026-11-08,Sunderland,Thomas Meunier,DEF,90,0,0,0.0,0.0,,,0,0.66,20,7,0.0,1.2,d,Muscular injury - 50% chance of playing
 E0,2026-11-08,Sunderland,Enzo Le Fée,MID,87,1,0,0.79,0.06,,,0,0.57,33,8,17.0,14.5,a,
 E0,2026-11-08,Sunderland,Habib Diarra,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Unspecified injury - 50% chance of playing
 E0,2026-11-08,Sunderland,Granit Xhaka,MID,3,0,0,0.0,0.0,,,0,0.0,3,0,0.0,0.0,i,Calf injury - Unknown return date
 E0,2026-11-08,Sunderland,Noah Sadiki,MID,90,0,0,0.0,0.08,,,0,0.66,14,12,2.0,4.3,a,
 E0,2026-11-08,Sunderland,Simon Adingra,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Ajax on loan for the rest of the season
-E0,2026-11-08,Sunderland,Romaine Mundle,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Knee injury - Expected back 2 Jan
-E0,2026-11-08,Sunderland,Chris Rigg,MID,2,0,0,0.0,0.0,,,0,0.08,3,0,0.0,0.3,d,Unspecified injury - 50% chance of playing
+E0,2026-11-08,Sunderland,Romaine Mundle,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Knee injury - 50% chance of playing
+E0,2026-11-08,Sunderland,Chris Rigg,MID,2,0,0,0.0,0.0,,,0,0.08,3,0,0.0,0.3,d,Unspecified injury - 75% chance of playing
 E0,2026-11-08,Sunderland,Chemsdine Talbi,MID,87,0,0,0.05,0.34,,,0,0.57,11,4,4.0,29.8,i,Hamstring injury - Expected back 16 Jan
 E0,2026-11-08,Sunderland,Djiamgone Jocelin Ta Bi,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-11-08,Sunderland,Nilson Angulo,MID,2,0,0,0.0,0.0,,,0,0.08,1,3,0.0,0.0,a,
@@ -6489,7 +6489,7 @@ E0,2026-11-07,Hull,Konstantinos Tzolakis,GK,90,0,0,0.0,0.0,,,9,1.26,33,0,0.0,0.0
 E0,2026-11-08,Bournemouth,Juanlu Sánchez,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Ankle injury - Unknown return date
 E0,2026-11-07,Hull,Jens Hjertø-Dahl,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-11-06,Coventry,Caleb Yirenkyi,MID,90,0,0,0.0,0.02,,,0,1.43,15,11,2.0,3.3,a,
-E0,2026-11-07,Hull,Elliot Stroud,MID,74,0,0,0.05,0.0,,,0,0.77,3,7,18.0,1.3,i,Calf injury - Unknown return date
+E0,2026-11-07,Hull,Elliot Stroud,MID,74,0,0,0.05,0.0,,,0,0.77,3,7,18.0,1.3,d,Calf injury - 50% chance of playing
 E0,2026-11-08,Crystal Palace,Takehiro Tomiyasu,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-11-07,Tottenham,Mykhailo Mudryk,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Ankle injury - Unknown return date
 E0,2026-11-08,Liverpool,Ronald Araujo,DEF,90,0,0,0.8,0.05,,,0,1.74,13,11,37.0,1.3,a,
@@ -6662,7 +6662,7 @@ E0,2026-11-21,Bournemouth,Tyler Adams,MID,68,0,0,0.02,0.0,,,0,0.81,13,11,1.0,11.
 E0,2026-11-21,Bournemouth,David Brooks,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-11-21,Bournemouth,Ryan Christie,MID,68,0,0,0.04,0.05,,,0,0.81,13,4,2.0,12.4,s,Suspended until 5 Jan
 E0,2026-11-21,Bournemouth,Alex Tóth,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Hamstring injury - Unknown return date
-E0,2026-11-21,Bournemouth,Amine Adli,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
+E0,2026-11-21,Bournemouth,Amine Adli,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Illness - 75% chance of playing
 E0,2026-11-21,Bournemouth,Junior Kroupi,MID,21,0,0,0.0,0.01,,,0,1.18,1,1,2.0,0.9,a,
 E0,2026-11-21,Bournemouth,Francisco Evanilson de Lima Barbosa,FWD,90,1,0,1.12,0.02,,,0,1.99,32,2,58.0,25.9,a,
 E0,2026-11-21,Bournemouth,Enes Ünal,FWD,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Getafe permanently
@@ -6815,10 +6815,10 @@ E0,2026-11-23,Everton,Jordan Pickford,GK,90,0,0,0.0,0.0,,,3,2.57,1,0,0.0,0.0,a,
 E0,2026-11-23,Everton,Mark Travers,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-11-23,Everton,Tom King,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-11-23,Everton,James Tarkowski,DEF,39,0,0,0.0,0.0,,,0,0.85,-22,5,0.0,0.2,a,
-E0,2026-11-23,Everton,Jarrad Branthwaite,DEF,90,0,0,0.0,0.0,,,0,2.57,-4,17,0.0,0.3,a,
+E0,2026-11-23,Everton,Jarrad Branthwaite,DEF,90,0,0,0.0,0.0,,,0,2.57,-4,17,0.0,0.3,d,Leg injury - 75% chance of playing
 E0,2026-11-23,Everton,Michael Keane,DEF,21,0,0,0.0,0.0,,,0,1.01,1,6,0.0,0.0,a,
 E0,2026-11-23,Everton,Jake O'Brien,DEF,90,0,0,0.0,0.0,,,0,2.57,-4,11,0.0,0.3,a,
-E0,2026-11-23,Everton,Vitalii Mykolenko,DEF,90,0,0,0.0,0.0,,,0,2.57,-9,11,0.0,0.3,a,
+E0,2026-11-23,Everton,Vitalii Mykolenko,DEF,90,0,0,0.0,0.0,,,0,2.57,-9,11,0.0,0.3,s,Suspended until 16 Jan
 E0,2026-11-23,Everton,Nathan Patterson,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Torino permanently
 E0,2026-11-23,Everton,Adam Aznou,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Malaga on loan for the rest of the season
 E0,2026-11-23,Everton,Kiernan Dewsbury-Hall,MID,68,0,0,0.02,0.0,,,0,1.56,7,8,7.0,3.5,a,
@@ -6852,7 +6852,7 @@ E0,2026-11-21,Fulham,Kevin Santos Lopes de Macedo,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,
 E0,2026-11-21,Fulham,Oscar Bobb,MID,76,0,1,0.3,0.05,,,0,1.81,20,8,37.0,17.4,i,Groin injury - Expected back 16 Jan
 E0,2026-11-21,Fulham,Sander Berge,MID,90,0,0,0.0,0.05,,,0,1.87,19,14,6.0,13.9,a,
 E0,2026-11-21,Fulham,Tom Cairney,MID,7,0,0,0.0,0.0,,,0,0.0,3,0,0.0,0.2,a,
-E0,2026-11-21,Ipswich,Saša Lukić,MID,90,0,0,0.0,0.01,,,0,2.65,23,16,0.0,11.6,d,Unspecified injury - 75% chance of playing
+E0,2026-11-21,Ipswich,Saša Lukić,MID,90,0,0,0.0,0.01,,,0,2.65,23,16,0.0,11.6,d,Hamstring injury - 50% chance of playing
 E0,2026-11-21,Fulham,Josh King,MID,69,0,0,0.0,0.01,,,0,1.81,8,8,4.0,2.2,i,Ankle injury - Expected back 16 Jan
 E0,2026-11-21,Fulham,Ryan Sessegnon,DEF,82,0,0,0.0,0.0,,,0,1.87,2,6,2.0,1.1,i,Thigh injury - Unknown return date
 E0,2026-11-21,Fulham,Harrison Reed,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
@@ -6865,7 +6865,7 @@ E0,2026-11-22,Hull,Thimothée Lo-Tutala,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,H
 E0,2026-11-22,Hull,John Egan,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-11-22,Hull,Charlie Hughes,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-11-22,Hull,Semi Ajayi,DEF,90,0,0,0.0,0.0,,,0,2.23,22,6,0.0,10.1,a,
-E0,2026-11-22,Hull,Lewie Coyle,DEF,83,0,0,0.0,0.0,,,0,2.23,23,4,0.0,0.4,d,Concussion - 75% chance of playing
+E0,2026-11-22,Hull,Lewie Coyle,DEF,83,0,0,0.0,0.0,,,0,2.23,23,4,0.0,0.4,a,
 E0,2026-11-22,Hull,Cody Drameh,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Genoa permanently
 E0,2026-11-22,Hull,Ryan Giles,DEF,23,0,0,0.0,0.0,,,0,0.3,5,3,0.0,0.3,a,
 E0,2026-11-22,Hull,Matty Jacob,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Newport County on loan until January
@@ -6941,9 +6941,9 @@ E0,2026-11-22,Liverpool,Freddie Woodman,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-11-22,Liverpool,Armin Pecsi,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined TSV Hartberg on loan for the rest of the season
 E0,2026-11-22,Liverpool,Vitezslav Jaros,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Knee injury - Unknown return date
 E0,2026-11-22,Liverpool,Harvey Davies,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
-E0,2026-11-22,Liverpool,Virgil van Dijk,DEF,90,0,0,0.22,0.02,,,0,0.65,24,7,23.0,2.9,d,Knee injury - 50% chance of playing
+E0,2026-11-22,Liverpool,Virgil van Dijk,DEF,90,0,0,0.22,0.02,,,0,0.65,24,7,23.0,2.9,d,Knee injury - 25% chance of playing
 E0,2026-11-22,Liverpool,Jeremie Frimpong,DEF,12,0,0,0.0,0.01,,,0,0.47,3,0,0.0,0.8,a,
-E0,2026-11-22,Liverpool,Milos Kerkez,DEF,90,0,0,0.0,0.06,,,0,0.65,31,4,8.0,9.8,a,
+E0,2026-11-22,Liverpool,Milos Kerkez,DEF,90,0,0,0.0,0.06,,,0,0.65,31,4,8.0,9.8,d,Illness - 75% chance of playing
 E0,2026-11-22,Liverpool,Joe Gomez,DEF,5,0,0,0.0,0.0,,,0,0.33,3,0,0.0,0.1,a,
 E0,2026-11-22,Liverpool,Conor Bradley,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Knee injury - Unknown return date
 E0,2026-11-22,Liverpool,Wellity Lucky,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
@@ -6956,7 +6956,7 @@ E0,2026-11-22,Liverpool,Cody Gakpo,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Unspe
 E0,2026-11-22,Liverpool,Dominik Szoboszlai,MID,90,1,0,0.34,0.15,,,0,0.65,43,10,33.0,47.7,a,
 E0,2026-11-22,Liverpool,Rio Ngumoha,MID,77,1,1,0.71,1.05,,,0,0.18,52,9,62.0,48.6,a,
 E0,2026-11-22,Liverpool,Federico Chiesa,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
-E0,2026-11-22,Liverpool,Ryan Gravenberch,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Foot injury - Unknown return date
+E0,2026-11-22,Liverpool,Ryan Gravenberch,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Foot injury - 50% chance of playing
 E0,2026-11-22,Liverpool,Alexis Mac Allister,MID,71,0,0,0.12,0.06,,,0,0.18,17,9,9.0,26.5,a,
 E0,2026-11-22,Liverpool,Curtis Jones,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Internazionale permanently
 E0,2026-11-22,Liverpool,Endo Wataru,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Muscular injury - Expected back 30 Jan
@@ -7068,7 +7068,7 @@ E0,2026-11-21,Nott'm Forest,Tyler Bindon,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u
 E0,2026-11-21,Nott'm Forest,Morgan Gibbs-White,MID,90,0,0,0.23,0.25,,,0,2.89,16,5,11.0,48.8,a,
 E0,2026-11-21,Man City,Elliot Anderson,MID,90,1,0,0.17,0.35,,,0,0.74,44,9,28.0,45.6,a,
 E0,2026-11-21,Nott'm Forest,Callum Hudson-Odoi,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
-E0,2026-11-21,Nott'm Forest,Dan Ndoye,MID,45,0,0,0.03,0.0,,,0,2.12,1,2,2.0,1.8,d,Thigh injury - 25% chance of playing
+E0,2026-11-21,Nott'm Forest,Dan Ndoye,MID,45,0,0,0.03,0.0,,,0,2.12,1,2,2.0,1.8,d,Hip injury - 25% chance of playing
 E0,2026-11-21,Nott'm Forest,Omari Hutchinson,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined AC Milan on loan for the rest of the season
 E0,2026-11-21,Nott'm Forest,Dilane Bakwa,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Lille on loan for the rest of the season
 E0,2026-11-21,Nott'm Forest,James McAtee,MID,71,0,0,0.36,0.18,,,0,2.53,14,13,14.0,22.4,a,
@@ -7126,14 +7126,14 @@ E0,2026-11-21,Sunderland,Jenson Seelt,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Ha
 E0,2026-11-21,Sunderland,Leo Fuhr Hjelde,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined KV Mechelen on loan for the rest of the season
 E0,2026-11-21,Sunderland,Luke O'Nien,DEF,90,0,0,0.0,0.0,,,0,1.03,22,3,2.0,0.3,a,
 E0,2026-11-21,Sunderland,Arthur Masuaku,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Konyaspor permanently
-E0,2026-11-21,Sunderland,Thomas Meunier,DEF,90,0,0,0.0,0.05,,,0,1.03,21,4,2.0,1.9,d,Muscular injury - 25% chance of playing
+E0,2026-11-21,Sunderland,Thomas Meunier,DEF,90,0,0,0.0,0.05,,,0,1.03,21,4,2.0,1.9,d,Muscular injury - 50% chance of playing
 E0,2026-11-21,Sunderland,Enzo Le Fée,MID,90,0,0,0.09,0.08,,,0,1.03,21,9,10.0,25.8,a,
 E0,2026-11-21,Sunderland,Habib Diarra,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Unspecified injury - 50% chance of playing
 E0,2026-11-21,Sunderland,Granit Xhaka,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Calf injury - Unknown return date
 E0,2026-11-21,Sunderland,Noah Sadiki,MID,90,0,0,0.0,0.03,,,0,1.03,9,7,0.0,13.1,a,
 E0,2026-11-21,Sunderland,Simon Adingra,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Ajax on loan for the rest of the season
-E0,2026-11-21,Sunderland,Romaine Mundle,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Knee injury - Expected back 2 Jan
-E0,2026-11-21,Sunderland,Chris Rigg,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Unspecified injury - 50% chance of playing
+E0,2026-11-21,Sunderland,Romaine Mundle,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Knee injury - 50% chance of playing
+E0,2026-11-21,Sunderland,Chris Rigg,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Unspecified injury - 75% chance of playing
 E0,2026-11-21,Sunderland,Chemsdine Talbi,MID,90,0,0,0.08,0.04,,,0,1.03,9,8,13.0,1.7,i,Hamstring injury - Expected back 16 Jan
 E0,2026-11-21,Sunderland,Djiamgone Jocelin Ta Bi,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-11-21,Sunderland,Nilson Angulo,MID,13,0,0,0.0,0.02,,,0,0.24,-2,0,2.0,20.8,a,
@@ -7161,7 +7161,7 @@ E0,2026-11-22,Hull,Konstantinos Tzolakis,GK,90,0,0,0.0,0.0,,,7,2.23,44,0,0.0,0.0
 E0,2026-11-21,Bournemouth,Juanlu Sánchez,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Ankle injury - Unknown return date
 E0,2026-11-22,Hull,Jens Hjertø-Dahl,MID,22,0,0,0.13,0.01,,,0,0.3,2,0,5.0,10.4,a,
 E0,2026-11-21,Coventry,Caleb Yirenkyi,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
-E0,2026-11-22,Hull,Elliot Stroud,MID,67,0,0,0.0,0.0,,,0,1.94,13,14,0.0,0.2,i,Calf injury - Unknown return date
+E0,2026-11-22,Hull,Elliot Stroud,MID,67,0,0,0.0,0.0,,,0,1.94,13,14,0.0,0.2,d,Calf injury - 50% chance of playing
 E0,2026-11-21,Crystal Palace,Takehiro Tomiyasu,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-11-21,Tottenham,Mykhailo Mudryk,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Ankle injury - Unknown return date
 E0,2026-11-22,Liverpool,Ronald Araujo,DEF,84,0,0,0.0,0.2,,,0,0.32,25,6,2.0,6.2,a,
@@ -7336,7 +7336,7 @@ E0,2026-11-29,Bournemouth,Tyler Adams,MID,90,0,0,0.0,0.03,,,0,1.6,14,10,2.0,5.0,
 E0,2026-11-29,Bournemouth,David Brooks,MID,13,0,0,0.0,0.01,,,0,0.51,5,1,0.0,0.6,a,
 E0,2026-11-29,Bournemouth,Ryan Christie,MID,59,0,0,0.0,0.12,,,0,0.85,9,6,2.0,15.9,s,Suspended until 5 Jan
 E0,2026-11-29,Bournemouth,Alex Tóth,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Hamstring injury - Unknown return date
-E0,2026-11-29,Bournemouth,Amine Adli,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
+E0,2026-11-29,Bournemouth,Amine Adli,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Illness - 75% chance of playing
 E0,2026-11-29,Bournemouth,Junior Kroupi,MID,59,0,0,0.6,0.02,,,0,0.85,-1,1,17.0,5.1,a,
 E0,2026-11-29,Bournemouth,Francisco Evanilson de Lima Barbosa,FWD,84,0,1,0.04,0.16,,,0,1.09,26,2,6.0,23.3,a,
 E0,2026-11-29,Bournemouth,Enes Ünal,FWD,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Getafe permanently
@@ -7489,10 +7489,10 @@ E0,2026-11-29,Everton,Jordan Pickford,GK,90,0,0,0.0,0.0,,,2,1.59,9,0,0.0,0.0,a,
 E0,2026-11-29,Everton,Mark Travers,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-11-29,Everton,Tom King,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-11-29,Everton,James Tarkowski,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
-E0,2026-11-29,Everton,Jarrad Branthwaite,DEF,90,0,0,0.04,0.0,,,0,1.59,7,12,8.0,0.0,a,
+E0,2026-11-29,Everton,Jarrad Branthwaite,DEF,90,0,0,0.04,0.0,,,0,1.59,7,12,8.0,0.0,d,Leg injury - 75% chance of playing
 E0,2026-11-29,Everton,Michael Keane,DEF,90,0,0,0.0,0.0,,,0,1.59,5,6,2.0,0.3,a,
 E0,2026-11-29,Everton,Jake O'Brien,DEF,90,0,0,0.02,0.0,,,0,1.59,9,10,19.0,1.7,a,
-E0,2026-11-29,Everton,Vitalii Mykolenko,DEF,90,0,0,0.02,0.05,,,0,1.59,3,10,1.0,20.6,a,
+E0,2026-11-29,Everton,Vitalii Mykolenko,DEF,90,0,0,0.02,0.05,,,0,1.59,3,10,1.0,20.6,s,Suspended until 16 Jan
 E0,2026-11-29,Everton,Nathan Patterson,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Torino permanently
 E0,2026-11-29,Everton,Adam Aznou,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Malaga on loan for the rest of the season
 E0,2026-11-29,Everton,Kiernan Dewsbury-Hall,MID,88,0,1,0.21,0.03,,,0,1.57,24,10,19.0,18.7,a,
@@ -7526,7 +7526,7 @@ E0,2026-11-29,Fulham,Kevin Santos Lopes de Macedo,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,
 E0,2026-11-29,Fulham,Oscar Bobb,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Groin injury - Expected back 16 Jan
 E0,2026-11-29,Fulham,Sander Berge,MID,90,0,0,0.14,0.01,,,0,1.85,17,10,34.0,4.5,a,
 E0,2026-11-29,Fulham,Tom Cairney,MID,11,0,0,0.0,0.07,,,0,0.11,4,1,0.0,19.6,a,
-E0,2026-11-28,Ipswich,Saša Lukić,MID,90,0,0,0.0,0.01,,,0,2.21,14,12,0.0,12.9,d,Unspecified injury - 75% chance of playing
+E0,2026-11-28,Ipswich,Saša Lukić,MID,90,0,0,0.0,0.01,,,0,2.21,14,12,0.0,12.9,d,Hamstring injury - 50% chance of playing
 E0,2026-11-29,Fulham,Josh King,MID,90,0,1,0.21,0.01,,,0,1.85,24,4,30.0,2.1,i,Ankle injury - Expected back 16 Jan
 E0,2026-11-29,Fulham,Ryan Sessegnon,DEF,59,0,0,0.0,0.07,,,0,1.3,-2,4,6.0,21.4,i,Thigh injury - Unknown return date
 E0,2026-11-29,Fulham,Harrison Reed,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
@@ -7539,7 +7539,7 @@ E0,2026-11-29,Hull,Thimothée Lo-Tutala,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,H
 E0,2026-11-29,Hull,John Egan,DEF,90,0,0,0.03,0.04,,,0,1.14,-3,8,3.0,10.5,a,
 E0,2026-11-29,Hull,Charlie Hughes,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-11-29,Hull,Semi Ajayi,DEF,90,0,0,0.0,0.01,,,0,1.14,2,10,0.0,0.7,a,
-E0,2026-11-29,Hull,Lewie Coyle,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Concussion - 75% chance of playing
+E0,2026-11-29,Hull,Lewie Coyle,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-11-29,Hull,Cody Drameh,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Genoa permanently
 E0,2026-11-29,Hull,Ryan Giles,DEF,13,0,0,0.0,0.0,,,0,0.61,-5,1,0.0,0.3,a,
 E0,2026-11-29,Hull,Matty Jacob,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Newport County on loan until January
@@ -7615,9 +7615,9 @@ E0,2026-11-29,Liverpool,Freddie Woodman,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-11-29,Liverpool,Armin Pecsi,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined TSV Hartberg on loan for the rest of the season
 E0,2026-11-29,Liverpool,Vitezslav Jaros,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Knee injury - Unknown return date
 E0,2026-11-29,Liverpool,Harvey Davies,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
-E0,2026-11-29,Liverpool,Virgil van Dijk,DEF,90,0,0,0.04,0.11,,,0,0.71,12,12,6.0,11.8,d,Knee injury - 50% chance of playing
+E0,2026-11-29,Liverpool,Virgil van Dijk,DEF,90,0,0,0.04,0.11,,,0,0.71,12,12,6.0,11.8,d,Knee injury - 25% chance of playing
 E0,2026-11-29,Liverpool,Jeremie Frimpong,DEF,73,0,0,0.05,0.28,,,0,0.59,8,5,9.0,42.4,a,
-E0,2026-11-29,Liverpool,Milos Kerkez,DEF,90,0,0,0.0,0.08,,,0,0.71,24,7,0.0,9.1,a,
+E0,2026-11-29,Liverpool,Milos Kerkez,DEF,90,0,0,0.0,0.08,,,0,0.71,24,7,0.0,9.1,d,Illness - 75% chance of playing
 E0,2026-11-29,Liverpool,Joe Gomez,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-11-29,Liverpool,Conor Bradley,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Knee injury - Unknown return date
 E0,2026-11-29,Liverpool,Wellity Lucky,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
@@ -7630,7 +7630,7 @@ E0,2026-11-29,Liverpool,Cody Gakpo,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Unspe
 E0,2026-11-29,Liverpool,Dominik Szoboszlai,MID,90,1,0,0.07,0.21,,,0,0.71,42,7,19.0,76.5,a,
 E0,2026-11-29,Liverpool,Rio Ngumoha,MID,58,0,0,0.07,0.05,,,0,0.35,3,0,16.0,13.3,a,
 E0,2026-11-29,Liverpool,Federico Chiesa,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
-E0,2026-11-29,Liverpool,Ryan Gravenberch,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Foot injury - Unknown return date
+E0,2026-11-29,Liverpool,Ryan Gravenberch,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Foot injury - 50% chance of playing
 E0,2026-11-29,Liverpool,Alexis Mac Allister,MID,90,0,0,0.19,0.19,,,0,0.71,14,11,13.0,8.1,a,
 E0,2026-11-29,Liverpool,Curtis Jones,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Internazionale permanently
 E0,2026-11-29,Liverpool,Endo Wataru,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Muscular injury - Expected back 30 Jan
@@ -7742,7 +7742,7 @@ E0,2026-11-27,Nott'm Forest,Tyler Bindon,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u
 E0,2026-11-27,Nott'm Forest,Morgan Gibbs-White,MID,90,2,0,1.01,0.06,,,0,1.19,39,4,39.0,16.3,a,
 E0,2026-11-29,Man City,Elliot Anderson,MID,90,0,0,0.06,0.05,,,0,1.95,15,8,4.0,17.2,a,
 E0,2026-11-27,Nott'm Forest,Callum Hudson-Odoi,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
-E0,2026-11-27,Nott'm Forest,Dan Ndoye,MID,18,0,0,0.0,0.0,,,0,0.25,4,5,0.0,0.6,d,Thigh injury - 25% chance of playing
+E0,2026-11-27,Nott'm Forest,Dan Ndoye,MID,18,0,0,0.0,0.0,,,0,0.25,4,5,0.0,0.6,d,Hip injury - 25% chance of playing
 E0,2026-11-27,Nott'm Forest,Omari Hutchinson,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined AC Milan on loan for the rest of the season
 E0,2026-11-27,Nott'm Forest,Dilane Bakwa,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Lille on loan for the rest of the season
 E0,2026-11-27,Nott'm Forest,James McAtee,MID,90,0,0,0.15,0.02,,,0,1.13,25,14,24.0,5.9,a,
@@ -7800,14 +7800,14 @@ E0,2026-11-29,Sunderland,Jenson Seelt,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Ha
 E0,2026-11-29,Sunderland,Leo Fuhr Hjelde,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined KV Mechelen on loan for the rest of the season
 E0,2026-11-29,Sunderland,Luke O'Nien,DEF,90,0,0,0.0,0.14,,,0,1.4,9,11,0.0,10.5,a,
 E0,2026-11-29,Sunderland,Arthur Masuaku,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Konyaspor permanently
-E0,2026-11-29,Sunderland,Thomas Meunier,DEF,11,0,0,0.0,0.0,,,0,0.0,-14,2,0.0,0.1,d,Muscular injury - 25% chance of playing
+E0,2026-11-29,Sunderland,Thomas Meunier,DEF,11,0,0,0.0,0.0,,,0,0.0,-14,2,0.0,0.1,d,Muscular injury - 50% chance of playing
 E0,2026-11-29,Sunderland,Enzo Le Fée,MID,68,0,0,0.07,0.01,,,0,1.29,8,4,2.0,4.2,a,
 E0,2026-11-29,Sunderland,Habib Diarra,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Unspecified injury - 50% chance of playing
 E0,2026-11-29,Sunderland,Granit Xhaka,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Calf injury - Unknown return date
 E0,2026-11-29,Sunderland,Noah Sadiki,MID,81,0,0,0.05,0.02,,,0,1.4,8,5,4.0,3.5,a,
 E0,2026-11-29,Sunderland,Simon Adingra,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Ajax on loan for the rest of the season
-E0,2026-11-29,Sunderland,Romaine Mundle,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Knee injury - Expected back 2 Jan
-E0,2026-11-29,Sunderland,Chris Rigg,MID,21,0,0,0.1,0.0,,,0,0.1,3,0,2.0,0.2,d,Unspecified injury - 50% chance of playing
+E0,2026-11-29,Sunderland,Romaine Mundle,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Knee injury - 50% chance of playing
+E0,2026-11-29,Sunderland,Chris Rigg,MID,21,0,0,0.1,0.0,,,0,0.1,3,0,2.0,0.2,d,Unspecified injury - 75% chance of playing
 E0,2026-11-29,Sunderland,Chemsdine Talbi,MID,75,0,0,0.06,0.02,,,0,1.4,5,2,4.0,3.2,i,Hamstring injury - Expected back 16 Jan
 E0,2026-11-29,Sunderland,Djiamgone Jocelin Ta Bi,MID,8,0,0,0.0,0.0,,,0,0.0,3,1,0.0,0.0,a,
 E0,2026-11-29,Sunderland,Nilson Angulo,MID,14,0,0,0.0,0.05,,,0,0.0,2,2,0.0,0.3,a,
@@ -7835,7 +7835,7 @@ E0,2026-11-29,Hull,Konstantinos Tzolakis,GK,90,0,0,0.0,0.0,,,2,1.14,10,0,0.0,10.
 E0,2026-11-29,Bournemouth,Juanlu Sánchez,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Ankle injury - Unknown return date
 E0,2026-11-29,Hull,Jens Hjertø-Dahl,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-11-28,Coventry,Caleb Yirenkyi,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
-E0,2026-11-29,Hull,Elliot Stroud,MID,90,0,0,0.07,0.17,,,0,1.14,16,9,21.0,22.0,i,Calf injury - Unknown return date
+E0,2026-11-29,Hull,Elliot Stroud,MID,90,0,0,0.07,0.17,,,0,1.14,16,9,21.0,22.0,d,Calf injury - 50% chance of playing
 E0,2026-11-29,Crystal Palace,Takehiro Tomiyasu,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-11-29,Tottenham,Mykhailo Mudryk,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Ankle injury - Unknown return date
 E0,2026-11-29,Liverpool,Ronald Araujo,DEF,16,0,0,0.04,0.0,,,0,0.12,3,1,6.0,10.8,a,
@@ -8011,7 +8011,7 @@ E0,2026-12-02,Bournemouth,Tyler Adams,MID,90,0,0,0.0,0.01,,,0,1.2,17,17,0.0,2.3,
 E0,2026-12-02,Bournemouth,David Brooks,MID,22,0,0,0.17,0.14,,,0,0.31,4,3,25.0,10.8,a,
 E0,2026-12-02,Bournemouth,Ryan Christie,MID,22,0,0,0.0,0.02,,,0,0.31,3,4,0.0,1.3,s,Suspended until 5 Jan
 E0,2026-12-02,Bournemouth,Alex Tóth,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Hamstring injury - Unknown return date
-E0,2026-12-02,Bournemouth,Amine Adli,MID,67,0,0,0.17,0.36,,,0,0.89,20,6,18.0,39.3,a,
+E0,2026-12-02,Bournemouth,Amine Adli,MID,67,0,0,0.17,0.36,,,0,0.89,20,6,18.0,39.3,d,Illness - 75% chance of playing
 E0,2026-12-02,Bournemouth,Junior Kroupi,MID,61,0,0,0.67,0.05,,,0,0.87,-1,3,39.0,2.6,a,
 E0,2026-12-02,Bournemouth,Francisco Evanilson de Lima Barbosa,FWD,78,0,0,0.1,0.03,,,0,1.17,5,4,8.0,4.1,a,
 E0,2026-12-02,Bournemouth,Enes Ünal,FWD,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Getafe permanently
@@ -8164,10 +8164,10 @@ E0,2026-12-02,Everton,Jordan Pickford,GK,90,0,0,0.0,0.0,,,1,1.66,3,0,0.0,0.0,a,
 E0,2026-12-02,Everton,Mark Travers,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-02,Everton,Tom King,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-02,Everton,James Tarkowski,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
-E0,2026-12-02,Everton,Jarrad Branthwaite,DEF,90,0,0,0.58,0.01,,,0,1.66,10,17,14.0,30.2,a,
+E0,2026-12-02,Everton,Jarrad Branthwaite,DEF,90,0,0,0.58,0.01,,,0,1.66,10,17,14.0,30.2,d,Leg injury - 75% chance of playing
 E0,2026-12-02,Everton,Michael Keane,DEF,23,0,0,0.0,0.01,,,0,1.07,-1,3,0.0,0.1,a,
 E0,2026-12-02,Everton,Jake O'Brien,DEF,81,1,0,0.29,0.0,,,0,1.6,24,11,33.0,0.6,a,
-E0,2026-12-02,Everton,Vitalii Mykolenko,DEF,90,0,0,0.0,0.14,,,0,1.66,9,6,4.0,20.1,a,
+E0,2026-12-02,Everton,Vitalii Mykolenko,DEF,90,0,0,0.0,0.14,,,0,1.66,9,6,4.0,20.1,s,Suspended until 16 Jan
 E0,2026-12-02,Everton,Nathan Patterson,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Torino permanently
 E0,2026-12-02,Everton,Adam Aznou,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Malaga on loan for the rest of the season
 E0,2026-12-02,Everton,Kiernan Dewsbury-Hall,MID,90,0,0,0.14,0.03,,,0,1.66,13,10,31.0,18.2,a,
@@ -8201,7 +8201,7 @@ E0,2026-12-03,Fulham,Kevin Santos Lopes de Macedo,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,
 E0,2026-12-03,Fulham,Oscar Bobb,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Groin injury - Expected back 16 Jan
 E0,2026-12-03,Fulham,Sander Berge,MID,90,0,0,0.09,0.02,,,0,0.49,19,10,5.0,3.8,a,
 E0,2026-12-03,Fulham,Tom Cairney,MID,6,0,0,0.0,0.01,,,0,0.0,3,0,0.0,2.5,a,
-E0,2026-12-01,Ipswich,Saša Lukić,MID,85,0,0,0.0,0.02,,,0,1.49,13,10,2.0,13.0,d,Unspecified injury - 75% chance of playing
+E0,2026-12-01,Ipswich,Saša Lukić,MID,85,0,0,0.0,0.02,,,0,1.49,13,10,2.0,13.0,d,Hamstring injury - 50% chance of playing
 E0,2026-12-03,Fulham,Josh King,MID,70,0,0,0.16,0.01,,,0,0.31,6,4,6.0,3.4,i,Ankle injury - Expected back 16 Jan
 E0,2026-12-03,Fulham,Ryan Sessegnon,DEF,83,0,0,0.1,0.02,,,0,0.49,9,3,26.0,12.4,i,Thigh injury - Unknown return date
 E0,2026-12-03,Fulham,Harrison Reed,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
@@ -8214,7 +8214,7 @@ E0,2026-12-02,Hull,Thimothée Lo-Tutala,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,H
 E0,2026-12-02,Hull,John Egan,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-02,Hull,Charlie Hughes,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-02,Hull,Semi Ajayi,DEF,90,0,0,0.12,0.0,,,0,1.09,19,12,11.0,10.2,a,
-E0,2026-12-02,Hull,Lewie Coyle,DEF,75,0,0,0.07,0.01,,,0,1.01,5,2,18.0,1.4,d,Concussion - 75% chance of playing
+E0,2026-12-02,Hull,Lewie Coyle,DEF,75,0,0,0.07,0.01,,,0,1.01,5,2,18.0,1.4,a,
 E0,2026-12-02,Hull,Cody Drameh,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Genoa permanently
 E0,2026-12-02,Hull,Ryan Giles,DEF,45,0,0,0.0,0.02,,,0,0.41,6,3,0.0,15.3,a,
 E0,2026-12-02,Hull,Matty Jacob,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Newport County on loan until January
@@ -8290,9 +8290,9 @@ E0,2026-12-02,Liverpool,Freddie Woodman,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-02,Liverpool,Armin Pecsi,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined TSV Hartberg on loan for the rest of the season
 E0,2026-12-02,Liverpool,Vitezslav Jaros,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Knee injury - Unknown return date
 E0,2026-12-02,Liverpool,Harvey Davies,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
-E0,2026-12-02,Liverpool,Virgil van Dijk,DEF,90,0,0,0.07,0.06,,,0,0.72,11,8,41.0,4.6,d,Knee injury - 50% chance of playing
+E0,2026-12-02,Liverpool,Virgil van Dijk,DEF,90,0,0,0.07,0.06,,,0,0.72,11,8,41.0,4.6,d,Knee injury - 25% chance of playing
 E0,2026-12-02,Liverpool,Jeremie Frimpong,DEF,5,0,0,0.0,0.0,,,0,0.09,3,1,0.0,0.6,a,
-E0,2026-12-02,Liverpool,Milos Kerkez,DEF,27,0,0,0.0,0.04,,,0,0.13,10,6,2.0,15.6,a,
+E0,2026-12-02,Liverpool,Milos Kerkez,DEF,27,0,0,0.0,0.04,,,0,0.13,10,6,2.0,15.6,d,Illness - 75% chance of playing
 E0,2026-12-02,Liverpool,Joe Gomez,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-02,Liverpool,Conor Bradley,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Knee injury - Unknown return date
 E0,2026-12-02,Liverpool,Wellity Lucky,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
@@ -8305,7 +8305,7 @@ E0,2026-12-02,Liverpool,Cody Gakpo,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Unspe
 E0,2026-12-02,Liverpool,Dominik Szoboszlai,MID,90,0,0,0.19,0.31,,,0,0.72,16,6,20.0,40.0,a,
 E0,2026-12-02,Liverpool,Rio Ngumoha,MID,62,0,0,0.0,0.57,,,0,0.59,18,3,18.0,28.4,a,
 E0,2026-12-02,Liverpool,Federico Chiesa,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
-E0,2026-12-02,Liverpool,Ryan Gravenberch,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Foot injury - Unknown return date
+E0,2026-12-02,Liverpool,Ryan Gravenberch,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Foot injury - 50% chance of playing
 E0,2026-12-02,Liverpool,Alexis Mac Allister,MID,27,0,1,0.11,0.02,,,0,0.13,20,5,4.0,14.8,a,
 E0,2026-12-02,Liverpool,Curtis Jones,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Internazionale permanently
 E0,2026-12-02,Liverpool,Endo Wataru,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Muscular injury - Expected back 30 Jan
@@ -8417,7 +8417,7 @@ E0,2026-12-02,Nott'm Forest,Tyler Bindon,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u
 E0,2026-12-02,Nott'm Forest,Morgan Gibbs-White,MID,90,0,1,0.53,0.24,,,0,1.96,32,4,30.0,65.4,a,
 E0,2026-12-02,Man City,Elliot Anderson,MID,74,0,0,0.05,0.03,,,0,0.42,15,8,3.0,8.3,a,
 E0,2026-12-02,Nott'm Forest,Callum Hudson-Odoi,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
-E0,2026-12-02,Nott'm Forest,Dan Ndoye,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Thigh injury - 25% chance of playing
+E0,2026-12-02,Nott'm Forest,Dan Ndoye,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Hip injury - 25% chance of playing
 E0,2026-12-02,Nott'm Forest,Omari Hutchinson,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined AC Milan on loan for the rest of the season
 E0,2026-12-02,Nott'm Forest,Dilane Bakwa,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Lille on loan for the rest of the season
 E0,2026-12-02,Nott'm Forest,James McAtee,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
@@ -8475,14 +8475,14 @@ E0,2026-12-02,Sunderland,Jenson Seelt,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Ha
 E0,2026-12-02,Sunderland,Leo Fuhr Hjelde,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined KV Mechelen on loan for the rest of the season
 E0,2026-12-02,Sunderland,Luke O'Nien,DEF,90,0,0,0.0,0.0,,,0,2.68,4,12,0.0,0.2,a,
 E0,2026-12-02,Sunderland,Arthur Masuaku,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Konyaspor permanently
-E0,2026-12-02,Sunderland,Thomas Meunier,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Muscular injury - 25% chance of playing
+E0,2026-12-02,Sunderland,Thomas Meunier,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Muscular injury - 50% chance of playing
 E0,2026-12-02,Sunderland,Enzo Le Fée,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-02,Sunderland,Habib Diarra,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Unspecified injury - 50% chance of playing
 E0,2026-12-02,Sunderland,Granit Xhaka,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Calf injury - Unknown return date
 E0,2026-12-02,Sunderland,Noah Sadiki,MID,90,0,0,0.1,0.02,,,0,2.68,12,18,4.0,21.8,a,
 E0,2026-12-02,Sunderland,Simon Adingra,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Ajax on loan for the rest of the season
-E0,2026-12-02,Sunderland,Romaine Mundle,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Knee injury - Expected back 2 Jan
-E0,2026-12-02,Sunderland,Chris Rigg,MID,90,0,0,0.08,0.2,,,0,2.68,8,12,6.0,16.0,d,Unspecified injury - 50% chance of playing
+E0,2026-12-02,Sunderland,Romaine Mundle,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Knee injury - 50% chance of playing
+E0,2026-12-02,Sunderland,Chris Rigg,MID,90,0,0,0.08,0.2,,,0,2.68,8,12,6.0,16.0,d,Unspecified injury - 75% chance of playing
 E0,2026-12-02,Sunderland,Chemsdine Talbi,MID,73,0,0,0.02,0.07,,,0,1.46,12,8,6.0,15.8,i,Hamstring injury - Expected back 16 Jan
 E0,2026-12-02,Sunderland,Djiamgone Jocelin Ta Bi,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-02,Sunderland,Nilson Angulo,MID,16,0,0,0.0,0.0,,,0,1.22,5,1,2.0,0.2,a,
@@ -8510,7 +8510,7 @@ E0,2026-12-02,Hull,Konstantinos Tzolakis,GK,90,0,0,0.0,0.0,,,3,1.09,13,0,0.0,10.
 E0,2026-12-02,Bournemouth,Juanlu Sánchez,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Ankle injury - Unknown return date
 E0,2026-12-02,Hull,Jens Hjertø-Dahl,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-01,Coventry,Caleb Yirenkyi,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
-E0,2026-12-02,Hull,Elliot Stroud,MID,45,0,0,0.0,0.01,,,0,0.68,7,7,0.0,1.1,i,Calf injury - Unknown return date
+E0,2026-12-02,Hull,Elliot Stroud,MID,45,0,0,0.0,0.01,,,0,0.68,7,7,0.0,1.1,d,Calf injury - 50% chance of playing
 E0,2026-12-02,Crystal Palace,Takehiro Tomiyasu,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-03,Tottenham,Mykhailo Mudryk,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Ankle injury - Unknown return date
 E0,2026-12-02,Liverpool,Ronald Araujo,DEF,84,0,0,0.07,0.02,,,0,0.63,8,5,12.0,2.3,a,
@@ -8688,7 +8688,7 @@ E0,2026-12-05,Bournemouth,Tyler Adams,MID,62,0,0,0.0,0.02,,,0,0.36,12,7,4.0,7.0,
 E0,2026-12-05,Bournemouth,David Brooks,MID,19,0,0,0.0,0.04,,,0,0.0,7,3,2.0,2.4,a,
 E0,2026-12-05,Bournemouth,Ryan Christie,MID,27,0,0,0.0,0.01,,,0,0.47,5,0,0.0,1.7,s,Suspended until 5 Jan
 E0,2026-12-05,Bournemouth,Alex Tóth,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Hamstring injury - Unknown return date
-E0,2026-12-05,Bournemouth,Amine Adli,MID,14,0,0,0.08,0.03,,,0,0.0,3,1,5.0,14.4,a,
+E0,2026-12-05,Bournemouth,Amine Adli,MID,14,0,0,0.08,0.03,,,0,0.0,3,1,5.0,14.4,d,Illness - 75% chance of playing
 E0,2026-12-05,Bournemouth,Junior Kroupi,MID,27,0,0,0.26,0.01,,,0,0.47,0,0,9.0,1.2,a,
 E0,2026-12-05,Bournemouth,Francisco Evanilson de Lima Barbosa,FWD,90,0,0,0.24,0.11,,,0,0.82,10,3,40.0,27.3,a,
 E0,2026-12-05,Bournemouth,Enes Ünal,FWD,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Getafe permanently
@@ -8841,10 +8841,10 @@ E0,2026-12-06,Everton,Jordan Pickford,GK,90,0,0,0.0,0.0,,,4,1.63,10,0,0.0,0.0,a,
 E0,2026-12-06,Everton,Mark Travers,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-06,Everton,Tom King,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-06,Everton,James Tarkowski,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
-E0,2026-12-06,Everton,Jarrad Branthwaite,DEF,90,0,1,0.21,0.01,,,0,1.63,17,11,16.0,1.5,a,
+E0,2026-12-06,Everton,Jarrad Branthwaite,DEF,90,0,1,0.21,0.01,,,0,1.63,17,11,16.0,1.5,d,Leg injury - 75% chance of playing
 E0,2026-12-06,Everton,Michael Keane,DEF,90,0,0,0.17,0.0,,,0,1.63,3,8,17.0,0.4,a,
 E0,2026-12-06,Everton,Jake O'Brien,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
-E0,2026-12-06,Everton,Vitalii Mykolenko,DEF,90,0,0,0.03,0.01,,,0,1.63,6,4,2.0,3.1,a,
+E0,2026-12-06,Everton,Vitalii Mykolenko,DEF,90,0,0,0.03,0.01,,,0,1.63,6,4,2.0,3.1,s,Suspended until 16 Jan
 E0,2026-12-06,Everton,Nathan Patterson,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Torino permanently
 E0,2026-12-06,Everton,Adam Aznou,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Malaga on loan for the rest of the season
 E0,2026-12-06,Everton,Kiernan Dewsbury-Hall,MID,90,1,0,1.0,0.22,,,0,1.63,47,5,80.0,48.0,a,
@@ -8878,7 +8878,7 @@ E0,2026-12-06,Fulham,Kevin Santos Lopes de Macedo,MID,76,0,0,0.08,0.31,,,0,2.51,
 E0,2026-12-06,Fulham,Oscar Bobb,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Groin injury - Expected back 16 Jan
 E0,2026-12-06,Fulham,Sander Berge,MID,90,0,0,0.16,0.02,,,0,2.57,17,10,12.0,16.2,a,
 E0,2026-12-06,Fulham,Tom Cairney,MID,31,0,0,0.02,0.03,,,0,1.05,8,2,3.0,5.7,a,
-E0,2026-12-05,Ipswich,Saša Lukić,MID,74,0,0,0.0,0.02,,,0,0.55,12,5,0.0,3.0,d,Unspecified injury - 75% chance of playing
+E0,2026-12-05,Ipswich,Saša Lukić,MID,74,0,0,0.0,0.02,,,0,0.55,12,5,0.0,3.0,d,Hamstring injury - 50% chance of playing
 E0,2026-12-06,Fulham,Josh King,MID,28,0,0,0.0,0.0,,,0,0.51,3,1,0.0,0.1,i,Ankle injury - Expected back 16 Jan
 E0,2026-12-06,Fulham,Ryan Sessegnon,DEF,13,0,0,0.04,0.0,,,0,0.06,5,1,7.0,3.4,i,Thigh injury - Unknown return date
 E0,2026-12-06,Fulham,Harrison Reed,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
@@ -8891,7 +8891,7 @@ E0,2026-12-05,Hull,Thimothée Lo-Tutala,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,H
 E0,2026-12-05,Hull,John Egan,DEF,90,0,0,0.0,0.0,,,0,1.46,24,10,2.0,0.2,a,
 E0,2026-12-05,Hull,Charlie Hughes,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-05,Hull,Semi Ajayi,DEF,90,0,0,0.21,0.0,,,0,1.46,24,13,21.0,0.3,a,
-E0,2026-12-05,Hull,Lewie Coyle,DEF,19,0,0,0.0,0.0,,,0,0.8,5,5,0.0,0.0,d,Concussion - 75% chance of playing
+E0,2026-12-05,Hull,Lewie Coyle,DEF,19,0,0,0.0,0.0,,,0,0.8,5,5,0.0,0.0,a,
 E0,2026-12-05,Hull,Cody Drameh,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Genoa permanently
 E0,2026-12-05,Hull,Ryan Giles,DEF,88,0,0,0.0,0.17,,,0,1.14,22,7,0.0,25.3,a,
 E0,2026-12-05,Hull,Matty Jacob,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Newport County on loan until January
@@ -8967,9 +8967,9 @@ E0,2026-12-05,Liverpool,Freddie Woodman,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-05,Liverpool,Armin Pecsi,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined TSV Hartberg on loan for the rest of the season
 E0,2026-12-05,Liverpool,Vitezslav Jaros,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Knee injury - Unknown return date
 E0,2026-12-05,Liverpool,Harvey Davies,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
-E0,2026-12-05,Liverpool,Virgil van Dijk,DEF,90,0,0,0.0,0.01,,,0,2.76,6,6,0.0,10.6,d,Knee injury - 50% chance of playing
+E0,2026-12-05,Liverpool,Virgil van Dijk,DEF,90,0,0,0.0,0.01,,,0,2.76,6,6,0.0,10.6,d,Knee injury - 25% chance of playing
 E0,2026-12-05,Liverpool,Jeremie Frimpong,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
-E0,2026-12-05,Liverpool,Milos Kerkez,DEF,90,0,0,0.0,0.05,,,0,2.76,2,4,0.0,10.7,a,
+E0,2026-12-05,Liverpool,Milos Kerkez,DEF,90,0,0,0.0,0.05,,,0,2.76,2,4,0.0,10.7,d,Illness - 75% chance of playing
 E0,2026-12-05,Liverpool,Joe Gomez,DEF,7,0,0,0.1,0.0,,,0,0.09,-2,0,4.0,0.1,a,
 E0,2026-12-05,Liverpool,Conor Bradley,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Knee injury - Unknown return date
 E0,2026-12-05,Liverpool,Wellity Lucky,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
@@ -8982,7 +8982,7 @@ E0,2026-12-05,Liverpool,Cody Gakpo,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Unspe
 E0,2026-12-05,Liverpool,Dominik Szoboszlai,MID,90,0,0,0.3,0.04,,,0,2.76,14,5,15.0,8.3,a,
 E0,2026-12-05,Liverpool,Rio Ngumoha,MID,7,0,0,0.0,0.01,,,0,0.09,6,1,0.0,0.8,a,
 E0,2026-12-05,Liverpool,Federico Chiesa,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
-E0,2026-12-05,Liverpool,Ryan Gravenberch,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Foot injury - Unknown return date
+E0,2026-12-05,Liverpool,Ryan Gravenberch,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Foot injury - 50% chance of playing
 E0,2026-12-05,Liverpool,Alexis Mac Allister,MID,63,0,0,0.0,0.01,,,0,1.1,10,9,0.0,2.7,a,
 E0,2026-12-05,Liverpool,Curtis Jones,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Internazionale permanently
 E0,2026-12-05,Liverpool,Endo Wataru,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Muscular injury - Expected back 30 Jan
@@ -9094,7 +9094,7 @@ E0,2026-12-05,Nott'm Forest,Tyler Bindon,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u
 E0,2026-12-05,Nott'm Forest,Morgan Gibbs-White,MID,90,0,0,0.54,0.22,,,0,1.56,19,6,33.0,53.3,a,
 E0,2026-12-05,Man City,Elliot Anderson,MID,90,0,0,0.0,0.04,,,0,2.22,19,11,2.0,24.4,a,
 E0,2026-12-05,Nott'm Forest,Callum Hudson-Odoi,MID,11,0,0,0.09,0.01,,,0,0.03,7,2,11.0,0.5,a,
-E0,2026-12-05,Nott'm Forest,Dan Ndoye,MID,56,0,0,0.32,0.02,,,0,0.9,6,6,25.0,0.8,d,Thigh injury - 25% chance of playing
+E0,2026-12-05,Nott'm Forest,Dan Ndoye,MID,56,0,0,0.32,0.02,,,0,0.9,6,6,25.0,0.8,d,Hip injury - 25% chance of playing
 E0,2026-12-05,Nott'm Forest,Omari Hutchinson,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined AC Milan on loan for the rest of the season
 E0,2026-12-05,Nott'm Forest,Dilane Bakwa,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Lille on loan for the rest of the season
 E0,2026-12-05,Nott'm Forest,James McAtee,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
@@ -9152,14 +9152,14 @@ E0,2026-12-06,Sunderland,Jenson Seelt,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Ha
 E0,2026-12-06,Sunderland,Leo Fuhr Hjelde,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined KV Mechelen on loan for the rest of the season
 E0,2026-12-06,Sunderland,Luke O'Nien,DEF,90,0,0,0.0,0.0,,,0,1.28,23,14,4.0,0.1,a,
 E0,2026-12-06,Sunderland,Arthur Masuaku,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Konyaspor permanently
-E0,2026-12-06,Sunderland,Thomas Meunier,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Muscular injury - 25% chance of playing
+E0,2026-12-06,Sunderland,Thomas Meunier,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Muscular injury - 50% chance of playing
 E0,2026-12-06,Sunderland,Enzo Le Fée,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-06,Sunderland,Habib Diarra,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Unspecified injury - 50% chance of playing
 E0,2026-12-06,Sunderland,Granit Xhaka,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Calf injury - Unknown return date
 E0,2026-12-06,Sunderland,Noah Sadiki,MID,90,0,0,0.0,0.05,,,0,1.28,10,13,2.0,6.8,a,
 E0,2026-12-06,Sunderland,Simon Adingra,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Ajax on loan for the rest of the season
-E0,2026-12-06,Sunderland,Romaine Mundle,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Knee injury - Expected back 2 Jan
-E0,2026-12-06,Sunderland,Chris Rigg,MID,90,0,0,0.0,0.01,,,0,1.28,11,9,0.0,21.2,d,Unspecified injury - 50% chance of playing
+E0,2026-12-06,Sunderland,Romaine Mundle,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Knee injury - 50% chance of playing
+E0,2026-12-06,Sunderland,Chris Rigg,MID,90,0,0,0.0,0.01,,,0,1.28,11,9,0.0,21.2,d,Unspecified injury - 75% chance of playing
 E0,2026-12-06,Sunderland,Chemsdine Talbi,MID,62,0,0,0.11,0.02,,,0,0.74,7,3,4.0,1.2,i,Hamstring injury - Expected back 16 Jan
 E0,2026-12-06,Sunderland,Djiamgone Jocelin Ta Bi,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-06,Sunderland,Nilson Angulo,MID,27,0,0,0.0,0.0,,,0,0.54,5,1,2.0,0.6,a,
@@ -9187,7 +9187,7 @@ E0,2026-12-05,Hull,Konstantinos Tzolakis,GK,90,0,0,0.0,0.0,,,8,1.46,45,0,0.0,0.0
 E0,2026-12-05,Bournemouth,Juanlu Sánchez,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Ankle injury - Unknown return date
 E0,2026-12-05,Hull,Jens Hjertø-Dahl,MID,26,0,0,0.0,0.0,,,0,0.8,3,1,0.0,0.0,a,
 E0,2026-12-05,Coventry,Caleb Yirenkyi,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
-E0,2026-12-05,Hull,Elliot Stroud,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Calf injury - Unknown return date
+E0,2026-12-05,Hull,Elliot Stroud,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Calf injury - 50% chance of playing
 E0,2026-12-05,Crystal Palace,Takehiro Tomiyasu,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-06,Tottenham,Mykhailo Mudryk,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Ankle injury - Unknown return date
 E0,2026-12-05,Liverpool,Ronald Araujo,DEF,82,0,0,0.0,0.06,,,0,2.68,4,15,4.0,15.1,a,
@@ -9367,7 +9367,7 @@ E0,2026-12-13,Bournemouth,Tyler Adams,MID,90,0,0,0.0,0.39,,,0,3.71,9,12,2.0,16.4
 E0,2026-12-13,Bournemouth,David Brooks,MID,18,0,0,0.15,0.0,,,0,0.91,4,2,4.0,2.8,a,
 E0,2026-12-13,Bournemouth,Ryan Christie,MID,26,0,0,0.11,0.01,,,0,0.98,1,5,8.0,3.5,s,Suspended until 5 Jan
 E0,2026-12-13,Bournemouth,Alex Tóth,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Hamstring injury - Unknown return date
-E0,2026-12-13,Bournemouth,Amine Adli,MID,18,0,0,0.04,0.02,,,0,0.91,4,1,8.0,25.4,a,
+E0,2026-12-13,Bournemouth,Amine Adli,MID,18,0,0,0.04,0.02,,,0,0.91,4,1,8.0,25.4,d,Illness - 75% chance of playing
 E0,2026-12-13,Bournemouth,Junior Kroupi,MID,26,0,0,0.06,0.05,,,0,0.98,2,0,3.0,1.6,a,
 E0,2026-12-13,Bournemouth,Francisco Evanilson de Lima Barbosa,FWD,71,0,0,0.12,0.01,,,0,2.8,10,3,5.0,24.6,a,
 E0,2026-12-13,Bournemouth,Enes Ünal,FWD,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Getafe permanently
@@ -9520,10 +9520,10 @@ E0,2026-12-13,Everton,Jordan Pickford,GK,90,0,0,0.0,0.05,,,4,2.05,13,0,0.0,0.0,a
 E0,2026-12-13,Everton,Mark Travers,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-13,Everton,Tom King,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-13,Everton,James Tarkowski,DEF,90,0,0,0.0,0.03,,,0,2.05,10,19,2.0,3.6,a,
-E0,2026-12-13,Everton,Jarrad Branthwaite,DEF,90,0,0,0.0,0.01,,,0,2.05,4,11,6.0,11.3,a,
+E0,2026-12-13,Everton,Jarrad Branthwaite,DEF,90,0,0,0.0,0.01,,,0,2.05,4,11,6.0,11.3,d,Leg injury - 75% chance of playing
 E0,2026-12-13,Everton,Michael Keane,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-13,Everton,Jake O'Brien,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
-E0,2026-12-13,Everton,Vitalii Mykolenko,DEF,90,0,0,0.0,0.02,,,0,2.05,6,5,0.0,10.4,a,
+E0,2026-12-13,Everton,Vitalii Mykolenko,DEF,90,0,0,0.0,0.02,,,0,2.05,6,5,0.0,10.4,s,Suspended until 16 Jan
 E0,2026-12-13,Everton,Nathan Patterson,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Torino permanently
 E0,2026-12-13,Everton,Adam Aznou,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Malaga on loan for the rest of the season
 E0,2026-12-13,Everton,Kiernan Dewsbury-Hall,MID,90,0,0,0.02,0.05,,,0,2.05,11,3,11.0,25.0,a,
@@ -9557,7 +9557,7 @@ E0,2026-12-12,Fulham,Kevin Santos Lopes de Macedo,MID,76,0,0,0.01,0.01,,,0,1.5,1
 E0,2026-12-12,Fulham,Oscar Bobb,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Groin injury - Expected back 16 Jan
 E0,2026-12-12,Fulham,Sander Berge,MID,90,0,0,0.32,0.33,,,0,1.78,18,8,17.0,36.9,a,
 E0,2026-12-12,Fulham,Tom Cairney,MID,23,0,0,0.0,0.1,,,0,0.55,8,1,4.0,57.7,a,
-E0,2026-12-12,Ipswich,Saša Lukić,MID,45,0,0,0.0,0.0,,,0,0.95,4,6,0.0,0.9,d,Unspecified injury - 75% chance of playing
+E0,2026-12-12,Ipswich,Saša Lukić,MID,45,0,0,0.0,0.0,,,0,0.95,4,6,0.0,0.9,d,Hamstring injury - 50% chance of playing
 E0,2026-12-12,Fulham,Josh King,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Ankle injury - Expected back 16 Jan
 E0,2026-12-12,Fulham,Ryan Sessegnon,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Thigh injury - Unknown return date
 E0,2026-12-12,Fulham,Harrison Reed,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
@@ -9570,7 +9570,7 @@ E0,2026-12-14,Hull,Thimothée Lo-Tutala,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,H
 E0,2026-12-14,Hull,John Egan,DEF,90,0,0,0.0,0.0,,,0,1.63,21,12,0.0,0.1,a,
 E0,2026-12-14,Hull,Charlie Hughes,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-14,Hull,Semi Ajayi,DEF,90,0,0,0.0,0.0,,,0,1.63,26,11,0.0,0.3,a,
-E0,2026-12-14,Hull,Lewie Coyle,DEF,77,0,0,0.02,0.04,,,0,1.04,21,5,1.0,14.3,d,Concussion - 75% chance of playing
+E0,2026-12-14,Hull,Lewie Coyle,DEF,77,0,0,0.02,0.04,,,0,1.04,21,5,1.0,14.3,a,
 E0,2026-12-14,Hull,Cody Drameh,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Genoa permanently
 E0,2026-12-14,Hull,Ryan Giles,DEF,67,0,1,0.0,0.14,,,0,0.7,27,4,0.0,14.5,a,
 E0,2026-12-14,Hull,Matty Jacob,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Newport County on loan until January
@@ -9646,9 +9646,9 @@ E0,2026-12-12,Liverpool,Freddie Woodman,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-12,Liverpool,Armin Pecsi,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined TSV Hartberg on loan for the rest of the season
 E0,2026-12-12,Liverpool,Vitezslav Jaros,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Knee injury - Unknown return date
 E0,2026-12-12,Liverpool,Harvey Davies,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
-E0,2026-12-12,Liverpool,Virgil van Dijk,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Knee injury - 50% chance of playing
+E0,2026-12-12,Liverpool,Virgil van Dijk,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Knee injury - 25% chance of playing
 E0,2026-12-12,Liverpool,Jeremie Frimpong,DEF,10,0,0,0.0,0.33,,,0,0.03,4,0,2.0,14.6,a,
-E0,2026-12-12,Liverpool,Milos Kerkez,DEF,90,0,0,0.08,0.01,,,0,1.16,30,8,11.0,3.2,a,
+E0,2026-12-12,Liverpool,Milos Kerkez,DEF,90,0,0,0.08,0.01,,,0,1.16,30,8,11.0,3.2,d,Illness - 75% chance of playing
 E0,2026-12-12,Liverpool,Joe Gomez,DEF,79,0,0,0.0,0.01,,,0,1.13,17,4,0.0,1.6,a,
 E0,2026-12-12,Liverpool,Conor Bradley,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Knee injury - Unknown return date
 E0,2026-12-12,Liverpool,Wellity Lucky,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
@@ -9661,7 +9661,7 @@ E0,2026-12-12,Liverpool,Cody Gakpo,MID,90,0,0,0.27,0.12,,,0,1.16,6,7,30.0,34.8,d
 E0,2026-12-12,Liverpool,Dominik Szoboszlai,MID,90,0,0,0.53,0.13,,,0,1.16,12,7,33.0,51.1,a,
 E0,2026-12-12,Liverpool,Rio Ngumoha,MID,27,0,0,0.0,0.02,,,0,0.52,6,3,0.0,12.0,a,
 E0,2026-12-12,Liverpool,Federico Chiesa,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
-E0,2026-12-12,Liverpool,Ryan Gravenberch,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Foot injury - Unknown return date
+E0,2026-12-12,Liverpool,Ryan Gravenberch,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Foot injury - 50% chance of playing
 E0,2026-12-12,Liverpool,Alexis Mac Allister,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-12,Liverpool,Curtis Jones,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Internazionale permanently
 E0,2026-12-12,Liverpool,Endo Wataru,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Muscular injury - Expected back 30 Jan
@@ -9773,7 +9773,7 @@ E0,2026-12-13,Nott'm Forest,Tyler Bindon,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u
 E0,2026-12-13,Nott'm Forest,Morgan Gibbs-White,MID,90,0,0,0.21,0.21,,,0,2.27,18,10,26.0,33.2,a,
 E0,2026-12-12,Man City,Elliot Anderson,MID,90,0,1,0.03,0.54,,,0,1.51,32,7,15.0,39.3,a,
 E0,2026-12-13,Nott'm Forest,Callum Hudson-Odoi,MID,20,0,0,0.01,0.01,,,0,0.51,6,3,9.0,11.8,a,
-E0,2026-12-13,Nott'm Forest,Dan Ndoye,MID,69,1,1,0.62,0.01,,,0,1.76,44,4,50.0,22.0,d,Thigh injury - 25% chance of playing
+E0,2026-12-13,Nott'm Forest,Dan Ndoye,MID,69,1,1,0.62,0.01,,,0,1.76,44,4,50.0,22.0,d,Hip injury - 25% chance of playing
 E0,2026-12-13,Nott'm Forest,Omari Hutchinson,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined AC Milan on loan for the rest of the season
 E0,2026-12-13,Nott'm Forest,Dilane Bakwa,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Lille on loan for the rest of the season
 E0,2026-12-13,Nott'm Forest,James McAtee,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
@@ -9831,14 +9831,14 @@ E0,2026-12-13,Sunderland,Jenson Seelt,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Ha
 E0,2026-12-13,Sunderland,Leo Fuhr Hjelde,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined KV Mechelen on loan for the rest of the season
 E0,2026-12-13,Sunderland,Luke O'Nien,DEF,90,1,0,1.0,0.01,,,0,2.08,17,10,48.0,1.9,a,
 E0,2026-12-13,Sunderland,Arthur Masuaku,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Konyaspor permanently
-E0,2026-12-13,Sunderland,Thomas Meunier,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Muscular injury - 25% chance of playing
+E0,2026-12-13,Sunderland,Thomas Meunier,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Muscular injury - 50% chance of playing
 E0,2026-12-13,Sunderland,Enzo Le Fée,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-13,Sunderland,Habib Diarra,MID,13,0,0,0.04,0.01,,,0,0.13,3,3,3.0,1.0,d,Unspecified injury - 50% chance of playing
 E0,2026-12-13,Sunderland,Granit Xhaka,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Calf injury - Unknown return date
 E0,2026-12-13,Sunderland,Noah Sadiki,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-13,Sunderland,Simon Adingra,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Ajax on loan for the rest of the season
-E0,2026-12-13,Sunderland,Romaine Mundle,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Knee injury - Expected back 2 Jan
-E0,2026-12-13,Sunderland,Chris Rigg,MID,90,0,0,0.0,0.0,,,0,2.08,11,8,2.0,2.2,d,Unspecified injury - 50% chance of playing
+E0,2026-12-13,Sunderland,Romaine Mundle,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Knee injury - 50% chance of playing
+E0,2026-12-13,Sunderland,Chris Rigg,MID,90,0,0,0.0,0.0,,,0,2.08,11,8,2.0,2.2,d,Unspecified injury - 75% chance of playing
 E0,2026-12-13,Sunderland,Chemsdine Talbi,MID,39,0,0,0.0,0.0,,,0,0.34,3,0,2.0,0.3,i,Hamstring injury - Expected back 16 Jan
 E0,2026-12-13,Sunderland,Djiamgone Jocelin Ta Bi,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-13,Sunderland,Nilson Angulo,MID,76,0,0,0.0,0.03,,,0,1.95,11,6,0.0,11.8,a,
@@ -9866,7 +9866,7 @@ E0,2026-12-14,Hull,Konstantinos Tzolakis,GK,90,0,0,0.0,0.0,,,5,1.63,38,0,0.0,0.0
 E0,2026-12-13,Bournemouth,Juanlu Sánchez,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Ankle injury - Unknown return date
 E0,2026-12-14,Hull,Jens Hjertø-Dahl,MID,12,0,0,0.0,0.0,,,0,0.59,5,1,0.0,0.1,a,
 E0,2026-12-13,Coventry,Caleb Yirenkyi,MID,17,0,0,0.0,0.0,,,0,1.45,4,2,0.0,10.6,a,
-E0,2026-12-14,Hull,Elliot Stroud,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Calf injury - Unknown return date
+E0,2026-12-14,Hull,Elliot Stroud,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Calf injury - 50% chance of playing
 E0,2026-12-13,Crystal Palace,Takehiro Tomiyasu,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-14,Tottenham,Mykhailo Mudryk,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Ankle injury - Unknown return date
 E0,2026-12-12,Liverpool,Ronald Araujo,DEF,90,0,0,0.16,0.01,,,0,1.16,24,12,8.0,10.6,a,
@@ -10050,7 +10050,7 @@ E0,2026-12-19,Bournemouth,Tyler Adams,MID,90,0,0,0.02,0.07,,,0,1.24,24,17,7.0,18
 E0,2026-12-19,Bournemouth,David Brooks,MID,9,0,0,0.28,0.0,,,0,0.36,-1,1,7.0,0.5,a,
 E0,2026-12-19,Bournemouth,Ryan Christie,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,s,Suspended until 5 Jan
 E0,2026-12-19,Bournemouth,Alex Tóth,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Hamstring injury - Unknown return date
-E0,2026-12-19,Bournemouth,Amine Adli,MID,64,0,0,0.15,0.04,,,0,0.84,14,4,22.0,27.3,a,
+E0,2026-12-19,Bournemouth,Amine Adli,MID,64,0,0,0.15,0.04,,,0,0.84,14,4,22.0,27.3,d,Illness - 75% chance of playing
 E0,2026-12-19,Bournemouth,Junior Kroupi,MID,25,0,0,0.14,0.02,,,0,0.4,9,2,30.0,1.1,a,
 E0,2026-12-19,Bournemouth,Francisco Evanilson de Lima Barbosa,FWD,64,0,0,0.04,0.04,,,0,0.84,8,4,9.0,12.0,a,
 E0,2026-12-19,Bournemouth,Enes Ünal,FWD,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Getafe permanently
@@ -10203,10 +10203,10 @@ E0,2026-12-20,Everton,Jordan Pickford,GK,90,0,0,0.0,0.04,,,3,2.67,5,0,0.0,0.0,a,
 E0,2026-12-20,Everton,Mark Travers,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-20,Everton,Tom King,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-20,Everton,James Tarkowski,DEF,90,0,0,0.0,0.07,,,0,2.67,17,11,4.0,21.3,a,
-E0,2026-12-20,Everton,Jarrad Branthwaite,DEF,90,0,0,0.0,0.01,,,0,2.67,11,10,2.0,1.0,a,
+E0,2026-12-20,Everton,Jarrad Branthwaite,DEF,90,0,0,0.0,0.01,,,0,2.67,11,10,2.0,1.0,d,Leg injury - 75% chance of playing
 E0,2026-12-20,Everton,Michael Keane,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-20,Everton,Jake O'Brien,DEF,45,0,0,0.0,0.0,,,0,0.74,3,3,0.0,1.2,a,
-E0,2026-12-20,Everton,Vitalii Mykolenko,DEF,83,0,0,0.0,0.06,,,0,2.67,12,7,0.0,15.9,a,
+E0,2026-12-20,Everton,Vitalii Mykolenko,DEF,83,0,0,0.0,0.06,,,0,2.67,12,7,0.0,15.9,s,Suspended until 16 Jan
 E0,2026-12-20,Everton,Nathan Patterson,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Torino permanently
 E0,2026-12-20,Everton,Adam Aznou,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Malaga on loan for the rest of the season
 E0,2026-12-20,Everton,Kiernan Dewsbury-Hall,MID,90,0,0,0.09,0.02,,,0,2.67,15,11,4.0,5.3,a,
@@ -10240,7 +10240,7 @@ E0,2026-12-19,Fulham,Kevin Santos Lopes de Macedo,MID,8,0,0,0.0,0.0,,,0,1.28,4,0
 E0,2026-12-19,Fulham,Oscar Bobb,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Groin injury - Expected back 16 Jan
 E0,2026-12-19,Fulham,Sander Berge,MID,90,0,0,0.17,0.06,,,0,3.93,10,11,6.0,15.9,a,
 E0,2026-12-19,Fulham,Tom Cairney,MID,45,0,0,0.0,0.07,,,0,0.94,11,3,0.0,4.3,a,
-E0,2026-12-20,Ipswich,Saša Lukić,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Unspecified injury - 75% chance of playing
+E0,2026-12-20,Ipswich,Saša Lukić,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Hamstring injury - 50% chance of playing
 E0,2026-12-19,Fulham,Josh King,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Ankle injury - Expected back 16 Jan
 E0,2026-12-19,Fulham,Ryan Sessegnon,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Thigh injury - Unknown return date
 E0,2026-12-19,Fulham,Harrison Reed,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
@@ -10253,7 +10253,7 @@ E0,2026-12-19,Hull,Thimothée Lo-Tutala,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,H
 E0,2026-12-19,Hull,John Egan,DEF,82,0,0,0.0,0.0,,,0,2.06,-3,5,2.0,10.2,a,
 E0,2026-12-19,Hull,Charlie Hughes,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-19,Hull,Semi Ajayi,DEF,90,0,0,0.0,0.07,,,0,2.19,0,3,2.0,0.6,a,
-E0,2026-12-19,Hull,Lewie Coyle,DEF,45,0,0,0.0,0.02,,,0,0.78,4,3,0.0,4.1,d,Concussion - 75% chance of playing
+E0,2026-12-19,Hull,Lewie Coyle,DEF,45,0,0,0.0,0.02,,,0,0.78,4,3,0.0,4.1,a,
 E0,2026-12-19,Hull,Cody Drameh,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Genoa permanently
 E0,2026-12-19,Hull,Ryan Giles,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-19,Hull,Matty Jacob,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Newport County on loan until January
@@ -10329,9 +10329,9 @@ E0,2026-12-19,Liverpool,Freddie Woodman,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-19,Liverpool,Armin Pecsi,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined TSV Hartberg on loan for the rest of the season
 E0,2026-12-19,Liverpool,Vitezslav Jaros,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Knee injury - Unknown return date
 E0,2026-12-19,Liverpool,Harvey Davies,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
-E0,2026-12-19,Liverpool,Virgil van Dijk,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Knee injury - 50% chance of playing
+E0,2026-12-19,Liverpool,Virgil van Dijk,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Knee injury - 25% chance of playing
 E0,2026-12-19,Liverpool,Jeremie Frimpong,DEF,12,0,0,0.05,0.01,,,0,0.49,2,2,4.0,1.0,a,
-E0,2026-12-19,Liverpool,Milos Kerkez,DEF,90,0,0,0.0,0.03,,,0,1.34,7,5,0.0,13.0,a,
+E0,2026-12-19,Liverpool,Milos Kerkez,DEF,90,0,0,0.0,0.03,,,0,1.34,7,5,0.0,13.0,d,Illness - 75% chance of playing
 E0,2026-12-19,Liverpool,Joe Gomez,DEF,2,0,0,0.0,0.0,,,0,0.17,3,0,0.0,0.2,a,
 E0,2026-12-19,Liverpool,Conor Bradley,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Knee injury - Unknown return date
 E0,2026-12-19,Liverpool,Wellity Lucky,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
@@ -10344,7 +10344,7 @@ E0,2026-12-19,Liverpool,Cody Gakpo,MID,87,2,0,0.47,0.49,,,0,1.17,60,6,52.0,24.8,
 E0,2026-12-19,Liverpool,Dominik Szoboszlai,MID,77,0,0,0.01,0.09,,,0,0.84,15,4,1.0,41.9,a,
 E0,2026-12-19,Liverpool,Rio Ngumoha,MID,2,0,0,0.0,0.01,,,0,0.17,3,0,0.0,0.3,a,
 E0,2026-12-19,Liverpool,Federico Chiesa,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
-E0,2026-12-19,Liverpool,Ryan Gravenberch,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Foot injury - Unknown return date
+E0,2026-12-19,Liverpool,Ryan Gravenberch,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Foot injury - 50% chance of playing
 E0,2026-12-19,Liverpool,Alexis Mac Allister,MID,90,0,0,0.25,0.41,,,0,1.34,21,13,28.0,20.7,a,
 E0,2026-12-19,Liverpool,Curtis Jones,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Internazionale permanently
 E0,2026-12-19,Liverpool,Endo Wataru,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Muscular injury - Expected back 30 Jan
@@ -10456,7 +10456,7 @@ E0,2026-12-20,Nott'm Forest,Tyler Bindon,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u
 E0,2026-12-20,Nott'm Forest,Morgan Gibbs-White,MID,90,0,0,0.06,0.33,,,0,0.81,27,4,27.0,63.6,a,
 E0,2026-12-19,Man City,Elliot Anderson,MID,82,0,0,0.06,0.15,,,0,0.17,19,14,13.0,21.7,a,
 E0,2026-12-20,Nott'm Forest,Callum Hudson-Odoi,MID,13,0,0,0.0,0.0,,,0,0.35,-1,1,0.0,0.6,a,
-E0,2026-12-20,Nott'm Forest,Dan Ndoye,MID,76,1,0,0.92,0.03,,,0,0.46,25,1,46.0,3.1,d,Thigh injury - 25% chance of playing
+E0,2026-12-20,Nott'm Forest,Dan Ndoye,MID,76,1,0,0.92,0.03,,,0,0.46,25,1,46.0,3.1,d,Hip injury - 25% chance of playing
 E0,2026-12-20,Nott'm Forest,Omari Hutchinson,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined AC Milan on loan for the rest of the season
 E0,2026-12-20,Nott'm Forest,Dilane Bakwa,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Lille on loan for the rest of the season
 E0,2026-12-20,Nott'm Forest,James McAtee,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
@@ -10514,14 +10514,14 @@ E0,2026-12-20,Sunderland,Jenson Seelt,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Ha
 E0,2026-12-20,Sunderland,Leo Fuhr Hjelde,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined KV Mechelen on loan for the rest of the season
 E0,2026-12-20,Sunderland,Luke O'Nien,DEF,90,0,0,0.0,0.02,,,0,0.86,12,8,2.0,12.1,a,
 E0,2026-12-20,Sunderland,Arthur Masuaku,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Konyaspor permanently
-E0,2026-12-20,Sunderland,Thomas Meunier,DEF,89,0,0,0.01,0.01,,,0,0.86,2,2,3.0,15.8,d,Muscular injury - 25% chance of playing
+E0,2026-12-20,Sunderland,Thomas Meunier,DEF,89,0,0,0.01,0.01,,,0,0.86,2,2,3.0,15.8,d,Muscular injury - 50% chance of playing
 E0,2026-12-20,Sunderland,Enzo Le Fée,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-20,Sunderland,Habib Diarra,MID,76,0,0,0.17,0.46,,,0,0.86,10,3,21.0,1.9,d,Unspecified injury - 50% chance of playing
 E0,2026-12-20,Sunderland,Granit Xhaka,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Calf injury - Unknown return date
 E0,2026-12-20,Sunderland,Noah Sadiki,MID,27,0,0,0.05,0.02,,,0,0.09,3,0,7.0,1.4,a,
 E0,2026-12-20,Sunderland,Simon Adingra,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Ajax on loan for the rest of the season
-E0,2026-12-20,Sunderland,Romaine Mundle,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Knee injury - Expected back 2 Jan
-E0,2026-12-20,Sunderland,Chris Rigg,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Unspecified injury - 50% chance of playing
+E0,2026-12-20,Sunderland,Romaine Mundle,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Knee injury - 50% chance of playing
+E0,2026-12-20,Sunderland,Chris Rigg,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Unspecified injury - 75% chance of playing
 E0,2026-12-20,Sunderland,Chemsdine Talbi,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Hamstring injury - Expected back 16 Jan
 E0,2026-12-20,Sunderland,Djiamgone Jocelin Ta Bi,MID,13,0,0,0.0,0.0,,,0,0.0,5,1,2.0,10.6,a,
 E0,2026-12-20,Sunderland,Nilson Angulo,MID,90,0,0,0.04,0.0,,,0,0.86,5,5,11.0,2.3,a,
@@ -10549,7 +10549,7 @@ E0,2026-12-19,Hull,Konstantinos Tzolakis,GK,90,0,0,0.0,0.0,,,2,2.19,3,0,0.0,0.0,
 E0,2026-12-19,Bournemouth,Juanlu Sánchez,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Ankle injury - Unknown return date
 E0,2026-12-19,Hull,Jens Hjertø-Dahl,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-19,Coventry,Caleb Yirenkyi,MID,45,0,0,0.0,0.0,,,0,0.86,0,3,0.0,0.3,a,
-E0,2026-12-19,Hull,Elliot Stroud,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Calf injury - Unknown return date
+E0,2026-12-19,Hull,Elliot Stroud,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Calf injury - 50% chance of playing
 E0,2026-12-20,Crystal Palace,Takehiro Tomiyasu,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-19,Tottenham,Mykhailo Mudryk,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Ankle injury - Unknown return date
 E0,2026-12-19,Liverpool,Ronald Araujo,DEF,90,0,0,0.0,0.01,,,0,1.34,5,7,2.0,1.6,a,
@@ -10736,7 +10736,7 @@ E0,2026-12-26,Bournemouth,Tyler Adams,MID,90,0,0,0.0,0.18,,,0,1.34,17,14,0.0,16.
 E0,2026-12-26,Bournemouth,David Brooks,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-26,Bournemouth,Ryan Christie,MID,9,0,0,0.05,0.04,,,0,0.22,3,0,5.0,2.3,s,Suspended until 5 Jan
 E0,2026-12-26,Bournemouth,Alex Tóth,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Hamstring injury - Unknown return date
-E0,2026-12-26,Bournemouth,Amine Adli,MID,28,0,0,0.05,0.02,,,0,0.22,3,3,7.0,12.7,a,
+E0,2026-12-26,Bournemouth,Amine Adli,MID,28,0,0,0.05,0.02,,,0,0.22,3,3,7.0,12.7,d,Illness - 75% chance of playing
 E0,2026-12-26,Bournemouth,Junior Kroupi,MID,62,0,0,0.14,0.03,,,0,1.11,7,4,17.0,1.8,a,
 E0,2026-12-26,Bournemouth,Francisco Evanilson de Lima Barbosa,FWD,27,0,0,0.17,0.02,,,0,0.22,6,1,32.0,10.8,a,
 E0,2026-12-26,Bournemouth,Enes Ünal,FWD,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Getafe permanently
@@ -10889,10 +10889,10 @@ E0,2026-12-26,Everton,Jordan Pickford,GK,90,0,0,0.0,0.0,,,3,1.04,12,0,0.0,0.1,a,
 E0,2026-12-26,Everton,Mark Travers,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-26,Everton,Tom King,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-26,Everton,James Tarkowski,DEF,90,0,0,0.05,0.01,,,0,1.04,-2,8,15.0,1.9,a,
-E0,2026-12-26,Everton,Jarrad Branthwaite,DEF,90,0,0,0.21,0.03,,,0,1.04,12,12,9.0,13.4,a,
+E0,2026-12-26,Everton,Jarrad Branthwaite,DEF,90,0,0,0.21,0.03,,,0,1.04,12,12,9.0,13.4,d,Leg injury - 75% chance of playing
 E0,2026-12-26,Everton,Michael Keane,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-26,Everton,Jake O'Brien,DEF,45,0,0,0.07,0.01,,,0,0.15,-2,3,68.0,0.8,a,
-E0,2026-12-26,Everton,Vitalii Mykolenko,DEF,90,0,0,0.08,0.2,,,0,1.04,9,5,9.0,27.3,a,
+E0,2026-12-26,Everton,Vitalii Mykolenko,DEF,90,0,0,0.08,0.2,,,0,1.04,9,5,9.0,27.3,s,Suspended until 16 Jan
 E0,2026-12-26,Everton,Nathan Patterson,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Torino permanently
 E0,2026-12-26,Everton,Adam Aznou,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Malaga on loan for the rest of the season
 E0,2026-12-26,Everton,Kiernan Dewsbury-Hall,MID,90,0,0,0.04,0.89,,,0,1.04,22,5,7.0,64.2,a,
@@ -10926,7 +10926,7 @@ E0,2026-12-26,Fulham,Kevin Santos Lopes de Macedo,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,
 E0,2026-12-26,Fulham,Oscar Bobb,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Groin injury - Expected back 16 Jan
 E0,2026-12-26,Fulham,Sander Berge,MID,90,0,0,0.03,0.02,,,0,3.49,24,14,7.0,2.5,a,
 E0,2026-12-26,Fulham,Tom Cairney,MID,45,0,0,0.03,0.04,,,0,2.05,16,2,9.0,7.8,a,
-E0,2026-12-26,Ipswich,Saša Lukić,MID,90,0,0,0.0,0.01,,,0,1.05,9,9,0.0,2.8,d,Unspecified injury - 75% chance of playing
+E0,2026-12-26,Ipswich,Saša Lukić,MID,90,0,0,0.0,0.01,,,0,1.05,9,9,0.0,2.8,d,Hamstring injury - 50% chance of playing
 E0,2026-12-26,Fulham,Josh King,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Ankle injury - Expected back 16 Jan
 E0,2026-12-26,Fulham,Ryan Sessegnon,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Thigh injury - Unknown return date
 E0,2026-12-26,Fulham,Harrison Reed,MID,45,0,0,0.0,0.02,,,0,1.44,5,4,0.0,4.8,a,
@@ -10939,7 +10939,7 @@ E0,2026-12-26,Hull,Thimothée Lo-Tutala,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,H
 E0,2026-12-26,Hull,John Egan,DEF,90,1,0,1.21,0.0,,,0,2.91,17,7,37.0,10.3,a,
 E0,2026-12-26,Hull,Charlie Hughes,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-26,Hull,Semi Ajayi,DEF,90,0,0,0.0,0.01,,,0,2.91,5,12,0.0,0.3,a,
-E0,2026-12-26,Hull,Lewie Coyle,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Concussion - 75% chance of playing
+E0,2026-12-26,Hull,Lewie Coyle,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-26,Hull,Cody Drameh,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Genoa permanently
 E0,2026-12-26,Hull,Ryan Giles,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-26,Hull,Matty Jacob,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Newport County on loan until January
@@ -11015,9 +11015,9 @@ E0,2026-12-26,Liverpool,Freddie Woodman,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-26,Liverpool,Armin Pecsi,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined TSV Hartberg on loan for the rest of the season
 E0,2026-12-26,Liverpool,Vitezslav Jaros,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Knee injury - Unknown return date
 E0,2026-12-26,Liverpool,Harvey Davies,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
-E0,2026-12-26,Liverpool,Virgil van Dijk,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Knee injury - 50% chance of playing
+E0,2026-12-26,Liverpool,Virgil van Dijk,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Knee injury - 25% chance of playing
 E0,2026-12-26,Liverpool,Jeremie Frimpong,DEF,70,0,0,0.0,0.12,,,0,1.53,17,6,8.0,22.6,a,
-E0,2026-12-26,Liverpool,Milos Kerkez,DEF,82,0,0,0.0,0.09,,,0,1.56,12,6,0.0,14.8,a,
+E0,2026-12-26,Liverpool,Milos Kerkez,DEF,82,0,0,0.0,0.09,,,0,1.56,12,6,0.0,14.8,d,Illness - 75% chance of playing
 E0,2026-12-26,Liverpool,Joe Gomez,DEF,90,0,0,0.05,0.08,,,0,1.56,13,11,19.0,17.0,a,
 E0,2026-12-26,Liverpool,Conor Bradley,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Knee injury - Unknown return date
 E0,2026-12-26,Liverpool,Wellity Lucky,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
@@ -11030,7 +11030,7 @@ E0,2026-12-26,Liverpool,Cody Gakpo,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Unspe
 E0,2026-12-26,Liverpool,Dominik Szoboszlai,MID,90,0,1,0.36,0.55,,,0,1.56,32,12,15.0,73.9,a,
 E0,2026-12-26,Liverpool,Rio Ngumoha,MID,81,0,0,0.13,0.95,,,0,1.56,28,3,24.0,44.7,a,
 E0,2026-12-26,Liverpool,Federico Chiesa,MID,8,0,0,0.0,0.03,,,0,0.0,6,0,10.0,8.8,a,
-E0,2026-12-26,Liverpool,Ryan Gravenberch,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Foot injury - Unknown return date
+E0,2026-12-26,Liverpool,Ryan Gravenberch,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Foot injury - 50% chance of playing
 E0,2026-12-26,Liverpool,Alexis Mac Allister,MID,90,1,0,0.57,0.06,,,0,1.56,30,9,47.0,17.1,a,
 E0,2026-12-26,Liverpool,Curtis Jones,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Internazionale permanently
 E0,2026-12-26,Liverpool,Endo Wataru,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Muscular injury - Expected back 30 Jan
@@ -11142,7 +11142,7 @@ E0,2026-12-27,Nott'm Forest,Tyler Bindon,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u
 E0,2026-12-27,Nott'm Forest,Morgan Gibbs-White,MID,90,0,0,0.75,0.21,,,0,0.62,12,5,23.0,40.2,a,
 E0,2026-12-26,Man City,Elliot Anderson,MID,90,0,0,0.0,0.19,,,0,0.97,20,12,4.0,43.4,a,
 E0,2026-12-27,Nott'm Forest,Callum Hudson-Odoi,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
-E0,2026-12-27,Nott'm Forest,Dan Ndoye,MID,65,0,0,0.03,0.2,,,0,0.48,17,5,11.0,17.7,d,Thigh injury - 25% chance of playing
+E0,2026-12-27,Nott'm Forest,Dan Ndoye,MID,65,0,0,0.03,0.2,,,0,0.48,17,5,11.0,17.7,d,Hip injury - 25% chance of playing
 E0,2026-12-27,Nott'm Forest,Omari Hutchinson,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined AC Milan on loan for the rest of the season
 E0,2026-12-27,Nott'm Forest,Dilane Bakwa,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Lille on loan for the rest of the season
 E0,2026-12-27,Nott'm Forest,James McAtee,MID,24,0,0,0.0,0.09,,,0,0.14,7,4,0.0,25.3,a,
@@ -11200,14 +11200,14 @@ E0,2026-12-26,Sunderland,Jenson Seelt,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Ha
 E0,2026-12-26,Sunderland,Leo Fuhr Hjelde,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined KV Mechelen on loan for the rest of the season
 E0,2026-12-26,Sunderland,Luke O'Nien,DEF,90,0,1,0.02,0.03,,,0,1.41,33,7,9.0,10.5,a,
 E0,2026-12-26,Sunderland,Arthur Masuaku,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Konyaspor permanently
-E0,2026-12-26,Sunderland,Thomas Meunier,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Muscular injury - 25% chance of playing
+E0,2026-12-26,Sunderland,Thomas Meunier,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Muscular injury - 50% chance of playing
 E0,2026-12-26,Sunderland,Enzo Le Fée,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-26,Sunderland,Habib Diarra,MID,81,0,0,0.0,0.01,,,0,0.92,8,7,0.0,2.2,d,Unspecified injury - 50% chance of playing
 E0,2026-12-26,Sunderland,Granit Xhaka,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Calf injury - Unknown return date
 E0,2026-12-26,Sunderland,Noah Sadiki,MID,90,1,0,0.04,0.2,,,0,1.41,36,10,9.0,16.0,a,
 E0,2026-12-26,Sunderland,Simon Adingra,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Ajax on loan for the rest of the season
-E0,2026-12-26,Sunderland,Romaine Mundle,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Knee injury - Expected back 2 Jan
-E0,2026-12-26,Sunderland,Chris Rigg,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Unspecified injury - 50% chance of playing
+E0,2026-12-26,Sunderland,Romaine Mundle,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Knee injury - 50% chance of playing
+E0,2026-12-26,Sunderland,Chris Rigg,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Unspecified injury - 75% chance of playing
 E0,2026-12-26,Sunderland,Chemsdine Talbi,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Hamstring injury - Expected back 16 Jan
 E0,2026-12-26,Sunderland,Djiamgone Jocelin Ta Bi,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-26,Sunderland,Nilson Angulo,MID,90,1,0,0.17,0.06,,,0,1.41,37,13,30.0,16.5,a,
@@ -11235,7 +11235,7 @@ E0,2026-12-26,Hull,Konstantinos Tzolakis,GK,90,0,0,0.0,0.0,,,6,2.91,22,0,0.0,0.0
 E0,2026-12-26,Bournemouth,Juanlu Sánchez,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Ankle injury - Unknown return date
 E0,2026-12-26,Hull,Jens Hjertø-Dahl,MID,18,0,0,0.0,0.0,,,0,0.49,1,2,0.0,0.2,a,
 E0,2026-12-27,Coventry,Caleb Yirenkyi,MID,16,0,0,0.0,0.0,,,0,0.22,2,2,0.0,1.0,a,
-E0,2026-12-26,Hull,Elliot Stroud,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Calf injury - Unknown return date
+E0,2026-12-26,Hull,Elliot Stroud,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Calf injury - 50% chance of playing
 E0,2026-12-27,Crystal Palace,Takehiro Tomiyasu,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-26,Tottenham,Mykhailo Mudryk,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Ankle injury - Unknown return date
 E0,2026-12-26,Liverpool,Ronald Araujo,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
@@ -11427,7 +11427,7 @@ E0,2026-12-30,Bournemouth,Tyler Adams,MID,90,0,0,0.02,0.04,,,0,0.65,21,16,2.0,28
 E0,2026-12-30,Bournemouth,David Brooks,MID,28,1,0,0.86,0.01,,,0,0.38,23,2,25.0,3.8,a,
 E0,2026-12-30,Bournemouth,Ryan Christie,MID,61,0,0,0.04,0.39,,,0,0.27,14,9,11.0,30.1,s,Suspended until 5 Jan
 E0,2026-12-30,Bournemouth,Alex Tóth,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Hamstring injury - Unknown return date
-E0,2026-12-30,Bournemouth,Amine Adli,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
+E0,2026-12-30,Bournemouth,Amine Adli,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Illness - 75% chance of playing
 E0,2026-12-30,Bournemouth,Junior Kroupi,MID,62,0,0,0.2,0.17,,,0,0.27,14,5,10.0,14.8,a,
 E0,2026-12-30,Bournemouth,Francisco Evanilson de Lima Barbosa,FWD,76,0,0,0.68,0.02,,,0,0.43,5,5,19.0,31.8,a,
 E0,2026-12-30,Bournemouth,Enes Ünal,FWD,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Getafe permanently
@@ -11580,10 +11580,10 @@ E0,2026-12-29,Everton,Jordan Pickford,GK,90,0,0,0.0,0.01,,,2,0.54,27,0,0.0,10.0,
 E0,2026-12-29,Everton,Mark Travers,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-29,Everton,Tom King,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-29,Everton,James Tarkowski,DEF,90,0,0,0.01,0.0,,,0,0.54,24,13,4.0,0.3,a,
-E0,2026-12-29,Everton,Jarrad Branthwaite,DEF,90,0,0,0.01,0.01,,,0,0.54,22,3,8.0,0.6,a,
+E0,2026-12-29,Everton,Jarrad Branthwaite,DEF,90,0,0,0.01,0.01,,,0,0.54,22,3,8.0,0.6,d,Leg injury - 75% chance of playing
 E0,2026-12-29,Everton,Michael Keane,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-29,Everton,Jake O'Brien,DEF,90,0,0,0.0,0.01,,,0,0.54,21,2,0.0,5.2,a,
-E0,2026-12-29,Everton,Vitalii Mykolenko,DEF,90,0,0,0.07,0.01,,,0,0.54,23,4,6.0,2.1,a,
+E0,2026-12-29,Everton,Vitalii Mykolenko,DEF,90,0,0,0.07,0.01,,,0,0.54,23,4,6.0,2.1,s,Suspended until 16 Jan
 E0,2026-12-29,Everton,Nathan Patterson,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Torino permanently
 E0,2026-12-29,Everton,Adam Aznou,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Malaga on loan for the rest of the season
 E0,2026-12-29,Everton,Kiernan Dewsbury-Hall,MID,90,0,0,0.11,0.08,,,0,0.54,18,10,24.0,3.3,a,
@@ -11617,7 +11617,7 @@ E0,2026-12-30,Fulham,Kevin Santos Lopes de Macedo,MID,24,0,0,0.0,0.01,,,0,0.22,4
 E0,2026-12-30,Fulham,Oscar Bobb,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Groin injury - Expected back 16 Jan
 E0,2026-12-30,Fulham,Sander Berge,MID,90,0,0,0.0,0.02,,,0,3.04,18,8,0.0,3.4,a,
 E0,2026-12-30,Fulham,Tom Cairney,MID,78,0,0,0.09,0.03,,,0,3.02,13,7,1.0,3.9,a,
-E0,2026-12-30,Ipswich,Saša Lukić,MID,73,0,0,0.0,0.01,,,0,1.88,7,4,0.0,2.5,d,Unspecified injury - 75% chance of playing
+E0,2026-12-30,Ipswich,Saša Lukić,MID,73,0,0,0.0,0.01,,,0,1.88,7,4,0.0,2.5,d,Hamstring injury - 50% chance of playing
 E0,2026-12-30,Fulham,Josh King,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Ankle injury - Expected back 16 Jan
 E0,2026-12-30,Fulham,Ryan Sessegnon,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Thigh injury - Unknown return date
 E0,2026-12-30,Fulham,Harrison Reed,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
@@ -11630,7 +11630,7 @@ E0,2026-12-29,Hull,Thimothée Lo-Tutala,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,H
 E0,2026-12-29,Hull,John Egan,DEF,68,0,0,0.0,0.0,,,0,2.08,-3,6,0.0,0.1,a,
 E0,2026-12-29,Hull,Charlie Hughes,DEF,45,0,0,0.0,0.0,,,0,0.55,0,7,0.0,1.2,a,
 E0,2026-12-29,Hull,Semi Ajayi,DEF,90,0,0,0.0,0.0,,,0,2.31,-16,6,0.0,0.0,a,
-E0,2026-12-29,Hull,Lewie Coyle,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Concussion - 75% chance of playing
+E0,2026-12-29,Hull,Lewie Coyle,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-29,Hull,Cody Drameh,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Genoa permanently
 E0,2026-12-29,Hull,Ryan Giles,DEF,90,0,0,0.0,0.06,,,0,2.31,-8,4,0.0,15.2,a,
 E0,2026-12-29,Hull,Matty Jacob,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Newport County on loan until January
@@ -11706,9 +11706,9 @@ E0,2026-12-30,Liverpool,Freddie Woodman,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-30,Liverpool,Armin Pecsi,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined TSV Hartberg on loan for the rest of the season
 E0,2026-12-30,Liverpool,Vitezslav Jaros,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Knee injury - Unknown return date
 E0,2026-12-30,Liverpool,Harvey Davies,GK,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
-E0,2026-12-30,Liverpool,Virgil van Dijk,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Knee injury - 50% chance of playing
+E0,2026-12-30,Liverpool,Virgil van Dijk,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Knee injury - 25% chance of playing
 E0,2026-12-30,Liverpool,Jeremie Frimpong,DEF,45,0,0,0.06,0.05,,,0,1.86,-1,2,10.0,5.2,a,
-E0,2026-12-30,Liverpool,Milos Kerkez,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
+E0,2026-12-30,Liverpool,Milos Kerkez,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Illness - 75% chance of playing
 E0,2026-12-30,Liverpool,Joe Gomez,DEF,21,0,0,0.0,0.02,,,0,0.07,7,6,0.0,0.8,a,
 E0,2026-12-30,Liverpool,Conor Bradley,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Knee injury - Unknown return date
 E0,2026-12-30,Liverpool,Wellity Lucky,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
@@ -11721,7 +11721,7 @@ E0,2026-12-30,Liverpool,Cody Gakpo,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Unspe
 E0,2026-12-30,Liverpool,Dominik Szoboszlai,MID,90,0,2,0.05,0.73,,,0,2.24,47,18,3.0,56.9,a,
 E0,2026-12-30,Liverpool,Rio Ngumoha,MID,45,0,1,0.01,0.05,,,0,0.39,20,1,14.0,14.5,a,
 E0,2026-12-30,Liverpool,Federico Chiesa,MID,21,1,0,0.18,0.01,,,0,0.07,28,2,19.0,2.3,a,
-E0,2026-12-30,Liverpool,Ryan Gravenberch,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Foot injury - Unknown return date
+E0,2026-12-30,Liverpool,Ryan Gravenberch,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Foot injury - 50% chance of playing
 E0,2026-12-30,Liverpool,Alexis Mac Allister,MID,90,1,0,0.68,0.03,,,0,2.24,25,9,44.0,26.3,a,
 E0,2026-12-30,Liverpool,Curtis Jones,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Internazionale permanently
 E0,2026-12-30,Liverpool,Endo Wataru,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Muscular injury - Expected back 30 Jan
@@ -11833,7 +11833,7 @@ E0,2026-12-30,Nott'm Forest,Tyler Bindon,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u
 E0,2026-12-30,Nott'm Forest,Morgan Gibbs-White,MID,90,1,0,0.47,0.2,,,0,1.49,36,4,43.0,15.3,a,
 E0,2026-12-29,Man City,Elliot Anderson,MID,90,0,0,0.02,0.08,,,0,0.85,20,6,2.0,36.8,a,
 E0,2026-12-30,Nott'm Forest,Callum Hudson-Odoi,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
-E0,2026-12-30,Nott'm Forest,Dan Ndoye,MID,16,0,0,0.0,0.0,,,0,0.49,7,2,0.0,0.0,d,Thigh injury - 25% chance of playing
+E0,2026-12-30,Nott'm Forest,Dan Ndoye,MID,16,0,0,0.0,0.0,,,0,0.49,7,2,0.0,0.0,d,Hip injury - 25% chance of playing
 E0,2026-12-30,Nott'm Forest,Omari Hutchinson,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined AC Milan on loan for the rest of the season
 E0,2026-12-30,Nott'm Forest,Dilane Bakwa,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Lille on loan for the rest of the season
 E0,2026-12-30,Nott'm Forest,James McAtee,MID,80,0,0,0.11,0.14,,,0,1.42,17,7,15.0,43.4,a,
@@ -11891,14 +11891,14 @@ E0,2026-12-30,Sunderland,Jenson Seelt,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Ha
 E0,2026-12-30,Sunderland,Leo Fuhr Hjelde,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined KV Mechelen on loan for the rest of the season
 E0,2026-12-30,Sunderland,Luke O'Nien,DEF,90,0,0,0.01,0.03,,,0,1.57,6,6,4.0,11.0,a,
 E0,2026-12-30,Sunderland,Arthur Masuaku,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Konyaspor permanently
-E0,2026-12-30,Sunderland,Thomas Meunier,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Muscular injury - 25% chance of playing
+E0,2026-12-30,Sunderland,Thomas Meunier,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Muscular injury - 50% chance of playing
 E0,2026-12-30,Sunderland,Enzo Le Fée,MID,19,0,0,0.0,0.0,,,0,0.01,6,3,2.0,0.8,a,
 E0,2026-12-30,Sunderland,Habib Diarra,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Unspecified injury - 50% chance of playing
 E0,2026-12-30,Sunderland,Granit Xhaka,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Calf injury - Unknown return date
 E0,2026-12-30,Sunderland,Noah Sadiki,MID,90,0,0,0.09,0.01,,,0,1.57,14,11,6.0,3.8,a,
 E0,2026-12-30,Sunderland,Simon Adingra,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,u,Has joined Ajax on loan for the rest of the season
-E0,2026-12-30,Sunderland,Romaine Mundle,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Knee injury - Expected back 2 Jan
-E0,2026-12-30,Sunderland,Chris Rigg,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Unspecified injury - 50% chance of playing
+E0,2026-12-30,Sunderland,Romaine Mundle,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Knee injury - 50% chance of playing
+E0,2026-12-30,Sunderland,Chris Rigg,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Unspecified injury - 75% chance of playing
 E0,2026-12-30,Sunderland,Chemsdine Talbi,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Hamstring injury - Expected back 16 Jan
 E0,2026-12-30,Sunderland,Djiamgone Jocelin Ta Bi,MID,70,0,0,0.13,0.0,,,0,1.56,1,5,11.0,2.3,a,
 E0,2026-12-30,Sunderland,Nilson Angulo,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
@@ -11926,7 +11926,7 @@ E0,2026-12-29,Hull,Konstantinos Tzolakis,GK,90,0,0,0.0,0.0,,,1,2.31,-7,0,0.0,0.0
 E0,2026-12-30,Bournemouth,Juanlu Sánchez,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Ankle injury - Unknown return date
 E0,2026-12-29,Hull,Jens Hjertø-Dahl,MID,32,0,0,0.0,0.0,,,0,0.52,3,4,4.0,1.7,a,
 E0,2026-12-30,Coventry,Caleb Yirenkyi,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
-E0,2026-12-29,Hull,Elliot Stroud,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Calf injury - Unknown return date
+E0,2026-12-29,Hull,Elliot Stroud,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,d,Calf injury - 50% chance of playing
 E0,2026-12-30,Crystal Palace,Takehiro Tomiyasu,DEF,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,a,
 E0,2026-12-29,Tottenham,Mykhailo Mudryk,MID,0,0,0,0.0,0.0,,,0,0.0,0,0,0.0,0.0,i,Ankle injury - Unknown return date
 E0,2026-12-30,Liverpool,Ronald Araujo,DEF,90,0,0,0.0,0.01,,,0,2.24,8,17,0.0,0.9,a,
